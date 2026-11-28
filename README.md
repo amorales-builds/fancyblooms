@@ -19,25 +19,26 @@ Practice Web Design and JS.
                 - [x] \(Optional) Favorite Fish
                 - [x] \(Optional) Favorite Tree
         - [x] Blog      
-        - [ ] Current 
+        - [x] Current 
             - [x] "Reading"
             - [x] "Watching"
             - [x] "Playing"
             - [x] "Listening to"
-        - [ ] Mine            
+        - [x] Mine            
             - [x] Language Progress 
                 - [x] Human Languages 
                 - [ ] Programming Languages 
                 - [ ] Conlangs
-            - [ ] Personal Projects 
+            - [x] Personal Projects 
                 - [x] Art <!-- redirect to Gallery or Comics -->
                 - [x] Programming <!-- redirect to Programming Projects -->  
                 - [x] Novels <!-- redirect to Novel Updates -->
-        - [ ] Others        
-            - [ ] \(Optional) Favorites 
+                - [x] Music <!-- idk man -->
+        - [x] Others        
+            - [x] \(Optional) Inspiration 
                 - [ ] Aesthetics      
-                - [x] YouTube Channels     
-                - [ ] Artists       
+                - [ ] YouTube Channels     
+                - [x] Artists       
                     - [x] Music     
                     - [x] Visual        
             - [x] Cool Websites <!-- more on my notion --> 
