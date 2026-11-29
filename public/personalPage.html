@@ -19,7 +19,7 @@
     </div>
     <div class="content">
       <div class="pGrid">
-        <div class="container">Cool Stuff
+        <div  id="coolStuffContainer" class="container">Cool Stuff
           <div id="stuffGrid" style="overflow-y: scroll; scrollbar-width: none;">
             <div id="currentStuff" class="stuffContainer">
               <!-- <p class="stuffTopic" style="margin-inline: -0.5vw; margin-bottom: -0.5vh; border-radius: 0;">Current:</p> -->
@@ -165,14 +165,14 @@
               <div style="display: grid; grid-template-columns: auto auto; margin-left: 0.5vh;">
                 <img id="idPic" src="/private/fancyIDpic.png" onclick="favCointaner()">
                 <div  style="margin-left: 2vh; margin-top: 1vh;">
-                  <a target="_blank" href="https://neocities.org/site/fancyblooms"><embed class="socialIcons" style="height:5.4vh; margin-left: -1.7vw; margin-bottom: -0.8vh;" src="https://happycoding.io/tutorials/html/images/neocities-1.png"></a><br>
+                  <a target="_blank" href="https://neocities.org/site/fancyblooms"><embed class="socialIcons" style="height:5.2vh; margin-left: -1.7vw; margin-bottom: -0.8vh;" src="https://happycoding.io/tutorials/html/images/neocities-1.png"></a><br>
                   <a target="_blank" href="https://github.com/amorales-builds"><embed class="socialIcons" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/GitHub_Invertocat_Logo.svg/250px-GitHub_Invertocat_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"></a><br>
                   <a target="_blank" href="https://www.instagram.com/fancycreator_/"><embed class="socialIcons" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"></a> 
                 </div>
               </div>
               <div id="idStatus">
                 <p style="margin-top: 0.8vh; margin-left: 2vh; font-size: 10px; font-weight: 600;">Status:</p>
-                <p style="text-align: center; margin-top: -2vh; color: var(--colorDark);">Coding ~</p>
+                <p id="currStatus">Anxious :/</p>
               </div>
             </div>
             <div id="idFav">
@@ -203,6 +203,7 @@
             <h2 id="blogTitle"></h2> 
             <p id="blogDate"></p>
             <p id="blogContent"></p>
+            <!-- <img src="\assets\images\pixelArtTrainPink1.png"> -->
           </div>  
         </div>
       </div>

@@ -17,9 +17,9 @@ function favColor(){
     document.getElementById("favContainer").style.backgroundBlendMode = "soft-light"
     document.getElementById("favContainer").style.borderRadius = "20px";
     document.getElementById("favContainer").style.height = "48.6vh";
-    document.getElementById("favTitle").textContent = "Iridescent";
+    document.getElementById("favTitle").textContent = "Iridescence";
     document.getElementById("favTitle").style.fontSize = "";
-    document.getElementById("favContent").textContent = "\"Iridescent\", also called Opalescent. It's also the color of bubbles, and some textiles. It's cause by wave intereference with refractions and/or combinations of light. It's like rainbows in starlight. That's why I LOVE opals. ♥";
+    document.getElementById("favContent").textContent = "\"Iridescence\", also called Opalescence. It's also the color of bubbles, and some textiles. It's cause by wave intereference with refractions and/or combinations of light. It's like rainbows in starlight. That's why I LOVE opals. ♥";
     document.getElementById("favContent").style.display = "block";
 }
 function favMammal(){
@@ -31,8 +31,8 @@ function favMammal(){
     document.getElementById("favContainer").style.borderRadius = "20px";
     document.getElementById("favContainer").style.height = "48.6vh";
     document.getElementById("favTitle").textContent = "Maned Wolf";
-    document.getElementById("favTitle").style.fontSize = "26px";
-    document.getElementById("favContent").textContent = "Not a wolf, not maned, but a secret third thing. The \"Maned Wolf\"is the only canine species in its genus Chrysocyn. Native to the South American grasslands. To me it looks like a mix between a fox and a deer. ♥";
+    document.getElementById("favTitle").style.fontSize = "22px";
+    document.getElementById("favContent").textContent = "Not a wolf, not maned, but a secret third thing. The \"Maned Wolf\" is the only canine species in its genus: Chrysocyn. Native to the South American grasslands. To me it looks like a mix between a fox and a deer. ♥";
     document.getElementById("favContent").style.display = "block";
 }
 function favFish(){
