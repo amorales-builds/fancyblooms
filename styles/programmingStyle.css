@@ -22,12 +22,16 @@
 
 
 .tabs{
-    background-color: var(--colorBlack);
+    background-color: var(--colorBlack);    
+    /* background: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWhiNWxjaTM2bDRuY3YzNjA0aTN4Z3poYjRrdTlwN210amhtcXllcCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/nSWzkAPOzY6umiQ2Wa/giphy.webp"); */
+    /* opacity: 0.5; */
 }
+
 #tabBtn{
     color: var(--colorWhite);
 }
 #tabBtn:hover{
+    padding-top: 5px;
     color: var(--colorAccent);
 }
 
@@ -64,4 +68,18 @@ body{
     width: 95vw;
     margin-left: 1.5%;
     margin-top: 3vh;
+    
+    /* cred: https://frerg.neocities.org/blog/4 */
+    /* position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: all;
+    z-index: 99999;
+    opacity: 0.90;
+    background:
+    linear-gradient(rgba(255, 255, 255, 0.025) 50%, rgba(0, 0, 0, 0.20) 50%),
+    linear-gradient(90deg, rgba(255, 0, 0, 0.042), rgba(0, 255, 0, 0.023), rgba(0, 0, 255, 0.042));
+    background-size: 100% 3px, 4px 100%; */
 }

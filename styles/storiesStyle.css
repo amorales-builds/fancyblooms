@@ -24,6 +24,14 @@
     cursor: url('https://cdn.cursors-4u.net/previews/basic-pixel-cursor-arrow-d1a2493e-64.webp') 16 16, auto !important;
 }
 
+.tabs{    
+    background: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTdtY2FrbnBzZGVtNGduMmNpcHozd3dwYTZzNDQyZmJudXN5d21hNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9KUNVkFqXftY6Ggk5B/giphy.gif");    
+    background-position: 0;
+    /* background: url("https://media0.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3a3Qxa3Y4NWI3NW45eTdtdTE5a3A0Z2ViamRnbzV1aDdzaGJ2Y3UyNiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/TxVVB6PfWMjE4/200.webp");     */
+    /* background: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWhnajBtMW4yMWt0YnlsMGxjeml3b2wxZnlhMjZ6enF1b3VzcXk2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/H7F0zSaC9ZHZC/200w.webp");  */
+    /* opacity: 0.9; */
+}
+
 #tabBtn{
     color: var(--colorWhite);
 }

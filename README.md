@@ -19,6 +19,7 @@ Practice Web Design and JS.
                 - [x] \(Optional) Favorite Fish
                 - [x] \(Optional) Favorite Tree
         - [x] Blog      
+        - [ ] Moodboard      
         - [x] Current 
             - [x] "Reading"
             - [x] "Watching"
@@ -52,10 +53,25 @@ Practice Web Design and JS.
     - [x] Art Section
         - [ ] Introduction
             - [ ] Artstagram Page
+            - [ ] AI Stance
         - [ ] Gallery
             - [ ] Full Color
-            - [ ] Sketcghes
+                - [ ] Cute
+                - [ ] Creepy
+            - [ ] Sketches
         - [ ] Comics
+            - [ ] MMtJf
+            - [ ] The Ugly Ratling
+            - [ ] Flower Walkers
+        - [ ] Art from other projects
+            - [ ] Juniper Archives
+            - [ ] Playgriind
+            - [ ] Space Prison Cafeteria
+            - [ ] CDM
+            - [ ] THD
+            - [ ] MCE
+            - [ ] UW
+            - [ ] YC
         
     - [x] Programming Section
         - [ ] Introduction
@@ -94,6 +110,10 @@ Practice Web Design and JS.
             - [ ] \(Optional) "Best of each" Section
 
 - [x] Guestbook <!-- (https://atabook.org/) -->
+
+- [ ] Mobile View
+
+- [ ] Footer
 
 - [ ] Dark/Light Mode
     - [ ] \(Optional) UI Themes <!--  cuter/cooler themes with names -->

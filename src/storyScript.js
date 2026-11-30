@@ -201,6 +201,9 @@ function collabFont() {
     document.getElementById("myStoriesContent").style.display = "none"; 
     document.getElementById("expandStories").style.display = "none"; 
     document.getElementById("topPage").style.display = "none"; 
+    document.querySelector(".tabs").style.background = "";
+    document.querySelector(".tabs").style.backgroundImage = "";
+    // document.querySelector(".tabs").style.backgroundSize = "";
     // document.getElementById("navButtonsColab").style.justifyContent = "space-between"; 
     // document.getElementById("navButtonsColab").style.justifyContent = "space-between"; 
     // document.getElementById("navMapBtn").style.visibility = "visible"; 
@@ -257,6 +260,12 @@ function pWorksFont() {
     document.getElementById("myStoriesContent").style.display = "block"; 
     document.getElementById("expandStories").style.display = "grid"; 
     document.getElementById("topPage").style.display = "grid"; 
+    // document.querySelector(".tabs").style.background = "url(https://media0.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3a3Qxa3Y4NWI3NW45eTdtdTE5a3A0Z2ViamRnbzV1aDdzaGJ2Y3UyNiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/TxVVB6PfWMjE4/200.webp)";
+    // document.querySelector(".tabs").style.background = "url(https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aHhhd2M2eTAwd2Z5bHB6MGowY2Z3Nm1qNHI1MWMwd2hpcXEwajk5NiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/O1oYxhEmjmUfZ9GSCs/200.webp)";
+    // document.querySelector(".tabs").style.background = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bjR1cW9sM3c2N3h0c2lpMzYzaHA0dW9lbmFuNTkzd2I2YjJwYzI5aCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4tafYdQiYPHXatdQ8z/giphy.webp)";
+    document.querySelector(".tabs").style.background = "var(--colorLighter)";
+    document.querySelector(".tabs").style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NnN2MDk1dXNkeHE3N2ZjeW44b2ozbW03NDZoaGs3amZmbGUwcHJ3NSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/j4lI50Qjt1YW0ySy6s/100.webp)";
+    // document.querySelector(".tabs").style.backgroundSize = "cover";
     // document.getElementById("navButtonsColab").style.justifyContent = "center"; 
     // document.getElementById("navMapBtn").style.visibility = "hidden"; 
     // document.getElementById("navReportBtn").style.visibility = "hidden"; 
@@ -303,6 +312,9 @@ function reviewsFont() {
     //root colors
 }
 
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
 document.getElementById("expandStories").addEventListener('click', async () => {   
     if(document.getElementById("contentMatter").style.width != "78vw"){
         document.getElementById("contentMatter").style.width = "78vw"; 
@@ -314,6 +326,7 @@ document.getElementById("expandStories").addEventListener('click', async () => {
         document.getElementById("expandStories").textContent = "<>";
     }
 })
+
 document.getElementById("topPage").addEventListener('click', async () => { 
     // window.scrollTo(0, 0);
     window.scrollTo({

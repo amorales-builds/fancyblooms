@@ -17,7 +17,35 @@
       <a href="/public/programmingPage.html" id="tabBtn" class="peBtn">programming</a>
       <a href="/public/personalPage.html" id="tabBtn" class="aBtn">personal</a>
     </div>
-    <h1 style="margin: 6vh;">Welcome to my Art Niche!</h1>
-    <p></p>
+    <div class="content">
+      <div id="artGrid">
+        <!-- <div id="spotlight" class="spotlight">
+          <embed style="position: absolute;  margin-inline: 6vw; z-index: -1;" src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y3k2ZW5xamk5NWkzdXZpaWVwYzh5dGZ3eHU3Z2g0NDF3eWxwMXRoNCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9dHM/r1C9LvJhzULI32yN6b/giphy.webp">
+          <embed style="position: absolute; margin-inline: 6vw; z-index: -1;  right:0;" src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y3k2ZW5xamk5NWkzdXZpaWVwYzh5dGZ3eHU3Z2g0NDF3eWxwMXRoNCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9dHM/r1C9LvJhzULI32yN6b/giphy.webp">
+          <div id="spotlightArt" class="spotlight"></div>
+        </div> -->
+        <div id="artOptions">          
+            <button id="colorBtn" class="optionBtn" onclick="gallerySelection(0)">color</button>
+            <button id="sketchesBtn" class="optionBtn" onclick="gallerySelection(1)">sketches</button>
+            <button id="comicsBtn" class="optionBtn" onclick="gallerySelection(2)">comics</button>
+        </div>
+        <div id="galleryGrid">
+          <div>
+            <!-- <button>color</button>
+            <button>sketches</button>
+            <button>comics</button> -->
+            <button id="all" class="artFilterBtn">All</button>
+            <button id="cute" class="artFilterBtn">Cute</button>
+            <button id="neutral" class="artFilterBtn">Neutral</button>
+            <button id="creepy" class="artFilterBtn">Creepy</button>
+          </div>
+          <div id="gallery"></div>
+        </div>
+      </div>
+          <button id="topPage">top</button>
+    </div>
+
+    <script src="/src/artScript.js"></script>
+
   </body>
 </html>
