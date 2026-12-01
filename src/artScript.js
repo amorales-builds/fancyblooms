@@ -12,14 +12,14 @@ const art = [
     ["/private/colorArt/gorgeousPurple.PNG", ["neutral","cute"], "So pretty!"],
     ["/private/gifs/sadGirl.GIF", ["creepy","animated"], "Really melancholic..."],
     ["/private/colorArt/fallingGirl.PNG", "neutral", "I don't remember the context, but it's so interesting."],
-    ["/private/colorArt/colorfulDude.PNG", "neutral", ""],
+    ["/private/colorArt/colorfulDude.PNG", "neutral", "I just like drawing faces lol"],
     ["/private/colorArt/bathroomGirl.JPG", "neutral", "(Current iPad homescreen)"],
     // ["/private/gifs/sadGirl2.GIF", "creepy"],
     ["/private/colorArt/stayDown.JPG", "creepy", "Made this one when I was BigSad :("],
-    ["/private/colorArt/vanityLashes.PNG", "cute", ""],
+    ["/private/colorArt/vanityLashes.PNG", "cute", "So chic!"],
     // ["/private/colorArt/canvas3bunnies.jpeg", "cute"],
     ["/private/colorArt/fairyFlowers.PNG", "cute", "I love this one sm"],
-    ["/private/colorArt/fairyPurple.JPG", "cute", ""],
+    ["/private/colorArt/fairyPurple.JPG", "cute", "Reminds me of one of my aunts upon closer inspection..."],
     ["/private/colorArt/canvas2creepy.jpeg", "creepy", "I think I have yet to sell either of these."],
     ["/private/colorArt/canvasTiger.JPG", "cute", "Not sure if I sold this one already..."],
     // ["/private/colorArt/canvasBori.JPG", "cute"],
@@ -38,10 +38,10 @@ const art = [
     ["/private/colorArt/starGirl.JPG", "cute", "She's so bright!!"],
     ["/private/colorArt/cloudSmile.JPG", ["cute","ocs"], "My favorite OC of YC apparently, cause I drew him the most. (OC)"],
     ["/private/colorArt/cloudBlood.JPG", ["creepy","ocs"], "He was named Cloud, no clue if that's gonna stay canon. (OC)"],
-    ["/private/colorArt/magicalPen.jpg", "cute", "Never posted this one before. It was my iPad's lockscreen for a looooong time."],
-    ["/private/colorArt/robotGirl.png", ["creepy","ocs"], "I love her concept sm, I hope I can tell her story someday. (OC)"],
+    ["/private/colorArt/magicalPen.JPG", "cute", "Never posted this one before. It was my iPad's lockscreen for a looooong time."],
+    ["/private/colorArt/robotGirl.PNG", ["creepy","ocs"], "I love her concept sm, I hope I can tell her story someday. (OC)"],
     ["/private/colorArt/coupleTech.jpg", ["neutral","ocs"], "A couple part of the \"Yandere Club\" comic idea. (OCs)"],
-    ["/private/colorArt/ycBloody.jpg", ["creepy","ocs"], "Another couple part of the \"Yandere Club\" comic idea. (OCs)"],
+    ["/private/colorArt/ycBloody.JPG", ["creepy","ocs"], "Another couple part of the \"Yandere Club\" comic idea. (OCs)"],
     ["/private/colorArt/colorFace.jpg",  ["creepy","cute"], "Didn't know whether this one was cute or creepy, so I just classified it as both."],
 ];
 const sketches = [
@@ -68,7 +68,7 @@ const sketches = [
     // ["/private/sketches/girlArch.jpeg", "neutral"],
     ["/private/sketches/travelSk2.JPG", "neutral","Made this one while eating at a restaurant in Italy."],
     ["/private/sketches/travelSk.JPG", ["neutral","cute"], "Made this one while visiting Italy too."],
-    ["/private/sketches/characterman.PNG", ["neutral","ocs"],"I love rugged-handsome characters."],
+    ["/private/sketches/characterMan.PNG", ["neutral","ocs"],"I love rugged-handsome characters."],
     ["/private/sketches/prettyFace.PNG", ["cute","ocs"],"Never finished this one, but MC looks GORGEOUS!"],
     // ["/private/sketches/facesSk.PNG", "neutral"],
     ["/private/sketches/characterSoldier.jpg", ["neutral","ocs"],"Male character concept from game project."],
@@ -94,7 +94,7 @@ const sketches = [
 ];
 const comics = [
     ["/private/comics/queenOfNowhere/comicFace.JPG", "ongoing", "Queen of Nowhere"],    
-    ["/private/comics/cuteDoggie.jpg", "oneShot", "none"],
+    ["/private/comics/cuteDoggie.JPG", "oneShot", "none"],
 ];
 const comicPages = [
     //Queen of Nothing
@@ -206,10 +206,12 @@ function openArt(index) {
     const img = document.createElement("img");
     img.src = currentArt[currentIndex][0];
     if(document.getElementById("checkComments").checked){
+        // document.getElementById("artComment").style.visibility = "visible";
         document.getElementById("artComment").innerText = currentArt[index][2];
     }
     else{
-        document.getElementById("artComment").style.visibility = "hidden";
+        document.getElementById("artComment").innerText = "";
+        // document.getElementById("artComment").style.visibility = "hidden";
     }
 
     artInFocus.appendChild(img);

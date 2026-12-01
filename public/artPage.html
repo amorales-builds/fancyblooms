@@ -48,7 +48,7 @@
               <button id="animated" class="artFilterBtn">Animated</button>
               <button id="ocs" class="artFilterBtn">OCs</button>
               <button id="fanart" class="artFilterBtn">Fan Art</button>
-              <label><input type="checkbox" id="checkComments" style="margin-left: 1vw;" checked>&larr; artist comments</label>
+              <label><input type="checkbox" id="checkComments" style="margin-left: 1vw;">&larr; artist comments</label>
             </div>
 
             <div id="comicFilters" class="filters" style="display: none;">
@@ -56,6 +56,7 @@
               <button id="completed" class="artFilterBtn">Completed</button>
               <button id="ongoing" class="artFilterBtn">Ongoing</button>
               <button id="oneShot" class="artFilterBtn">Oneshot</button>
+              <!-- <button id="sketch" class="artFilterBtn">Sketch</button> -->
             </div>
 
 
@@ -64,19 +65,19 @@
         </div>
 
         <div id="artFocus" style="display: none;">
-          <p id="artComment" style="grid-column: span 3; text-align: center; margin-top: 1vh; padding: 2vh 0;"></p>
-          <button id="prevArt" class="artFilterBtn" ><</button>
+          <p id="artComment" class="focusMessage"></p>
+          <button id="prevArt" class="focusBtn" ><</button>
           <div id="artInFocus"></div>
-          <button id="nextArt" class="artFilterBtn" >></button>
-          <button id="closeFocus" class="artFilterBtn" style="grid-column: span 3; margin-top: 1vh;">close</button>
+          <button id="nextArt" class="focusBtn" >></button>
+          <button id="closeFocus" class="focusBtnClose" style="grid-column: span 3; margin-top: 1vh;">CLOSE</button>
         </div>
 
         <div id="comicFocus" style="display: none;">
-          <p id="comicPageNum" style="grid-column: span 3; text-align: center;"></p>
-          <button id="prevComic" class="artFilterBtn" ><</button>
+          <p id="comicPageNum" class="focusMessage"></p>
+          <button id="prevComic" class="focusBtn" ><</button>
           <div id="comicInFocus"></div>
-          <button id="nextComic" class="artFilterBtn" >></button>
-          <button id="closeFocusComic" class="artFilterBtn" style="grid-column: span 3; margin-top: 1vh;">close</button>
+          <button id="nextComic" class="focusBtn" >></button>
+          <button id="closeFocusComic" class="focusBtnClose" style="grid-column: span 3; margin-top: 1vh;">CLOSE</button>
         </div>
 
       </div>
