@@ -11,7 +11,10 @@
     --colorDarkestBG: #201c4a;
 }
 
-.tabs{    
+.tabs{   
+    display: grid; 
+    grid-template-columns: auto auto;
+    justify-content: space-between;
     background: url("https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZWhrbXM5aWFobTU1NzNxcGVldHBpcDIzZ2drOGFybHN6dGZ6c3lvaiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/H54jaez11S0pDE43Ak/giphy.webp");
 }
 #tabBtn{
@@ -26,6 +29,13 @@
     background-color: var(--colorLighterBG);
     border: 2px solid var(--colorLighterBG);
     padding: 10px 1vw;
+}
+.instaIcon{
+    position:absolute;
+    top: 1.5vh;
+    height: 3vh;
+    align-items: center;
+    margin: 0 1vw;
 }
 
 body{
@@ -112,9 +122,9 @@ body{
     display: grid;
     grid-template-columns: auto auto auto;
     justify-content: center;
-    column-gap: 2%;    
+    column-gap: 1%;    
     margin: 0 5vw 0;
-    padding: 1vh 2vw;
+    padding: 1vh 0;
     background-color: var(--colorLighterBG);
     /* background-color: transparent; */
     border: 8px solid var(--colorDarkishBG);
@@ -139,6 +149,13 @@ body{
     font-weight: bold; */
 }
 
+/* .filters{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: start;
+    /* width: 90vw; 
+} */
+
 #galleryGrid{
     margin: 1vh 8vw 0;
     /* display: grid;
@@ -156,7 +173,7 @@ body{
 #gallery img {
     /* cursor: pointer; */
     width: 100%;
-    height: 250px;
+    height: 300px;
     object-fit: cover;
     border-radius: 12px;
 }
@@ -185,6 +202,41 @@ body{
     /* padding-bottom: 5px;
     transform: translateY(-5px);
     transition: 0.2s ease-in-out; */
+}
+
+#artFocus, #comicFocus{
+    /* display: absolute; */
+    position: fixed;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: 4vh auto 4vh;
+    /* grid-template-rows: auto 4vh; */
+    justify-content: space-between;
+    align-items: center;
+    height: 92vh;
+    width: 95vw;
+    border: 1px solid var(--colorLighter);
+    z-index: 99999;
+    /* border: 1vw solid var(--colorLighterBG); */
+    background-color:  var(--colorDarkishBG);
+    /* height: 53vh; */
+    top: 5.2vh;
+    left: 2.5vw;
+    /* margin: -10vh 0 0 0; */
+    transition: 0.2s ease-in-out;
+}
+#artInFocus, #comicInFocus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+}
+#artInFocus img, #comicInFocus img {
+    max-width: 100%;
+    max-height: 85vh;
+    object-fit: contain;
 }
 
 #topPage{

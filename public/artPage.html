@@ -12,10 +12,16 @@
 
   <body>   
     <div class="tabs">
-      <a href="/index.html" id="tabBtn" class="homeBtn">home</a>
-      <a href="/public/storiesPage.html" id="tabBtn" class="prBtn">stories</a>
-      <a href="/public/programmingPage.html" id="tabBtn" class="peBtn">programming</a>
-      <a href="/public/personalPage.html" id="tabBtn" class="aBtn">personal</a>
+      <div>
+        <a href="/index.html" id="tabBtn" class="homeBtn">home</a>
+        <a href="/public/storiesPage.html" id="tabBtn" class="prBtn">stories</a>
+        <a href="/public/programmingPage.html" id="tabBtn" class="peBtn">programming</a>
+        <a href="/public/personalPage.html" id="tabBtn" class="aBtn">personal</a>
+        <a target="_blank" href="https://www.instagram.com/fancycreator_/"><embed class="instaIcon" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"></a>
+      </div>
+      <div>
+        <p style="background-color: var(--colorDarkBG); padding: 0.5vh 2vw; border-radius: 20px; font-family: Verdana, Geneva, Tahoma, sans-serif; font-size: 12px; letter-spacing: 2px; margin: 0 1vw;" >All rights reserved &mdash; &lpar;Please DO NOT use my artwork&rpar;</p>
+      </div>
     </div>
     <div class="content">
       <div id="artGrid">
@@ -34,13 +40,45 @@
             <!-- <button>color</button>
             <button>sketches</button>
             <button>comics</button> -->
-            <button id="all" class="artFilterBtn">All</button>
-            <button id="cute" class="artFilterBtn">Cute</button>
-            <button id="neutral" class="artFilterBtn">Neutral</button>
-            <button id="creepy" class="artFilterBtn">Creepy</button>
+            <div id="artFilters" class="filters">
+              <button id="all" class="artFilterBtn">All</button>
+              <button id="cute" class="artFilterBtn">Cute</button>
+              <button id="neutral" class="artFilterBtn">Neutral</button>
+              <button id="creepy" class="artFilterBtn">Creepy</button>
+              <button id="animated" class="artFilterBtn">Animated</button>
+              <button id="ocs" class="artFilterBtn">OCs</button>
+              <button id="fanart" class="artFilterBtn">Fan Art</button>
+              <label><input type="checkbox" id="checkComments" style="margin-left: 1vw;" checked>&larr; artist comments</label>
+            </div>
+
+            <div id="comicFilters" class="filters" style="display: none;">
+              <button id="allComics" class="artFilterBtn">All</button>
+              <button id="completed" class="artFilterBtn">Completed</button>
+              <button id="ongoing" class="artFilterBtn">Ongoing</button>
+              <button id="oneShot" class="artFilterBtn">Oneshot</button>
+            </div>
+
+
           </div>
           <div id="gallery"></div>
         </div>
+
+        <div id="artFocus" style="display: none;">
+          <p id="artComment" style="grid-column: span 3; text-align: center; margin-top: 1vh; padding: 2vh 0;"></p>
+          <button id="prevArt" class="artFilterBtn" ><</button>
+          <div id="artInFocus"></div>
+          <button id="nextArt" class="artFilterBtn" >></button>
+          <button id="closeFocus" class="artFilterBtn" style="grid-column: span 3; margin-top: 1vh;">close</button>
+        </div>
+
+        <div id="comicFocus" style="display: none;">
+          <p id="comicPageNum" style="grid-column: span 3; text-align: center;"></p>
+          <button id="prevComic" class="artFilterBtn" ><</button>
+          <div id="comicInFocus"></div>
+          <button id="nextComic" class="artFilterBtn" >></button>
+          <button id="closeFocusComic" class="artFilterBtn" style="grid-column: span 3; margin-top: 1vh;">close</button>
+        </div>
+
       </div>
           <button id="topPage">top</button>
     </div>

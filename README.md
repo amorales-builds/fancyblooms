@@ -52,14 +52,15 @@ Practice Web Design and JS.
 
     - [x] Art Section
         - [ ] Introduction
-            - [ ] Artstagram Page
+            - [x] Artstagram Link
+            - [x] rights reserved
             - [ ] AI Stance
-        - [ ] Gallery
-            - [ ] Full Color
-                - [ ] Cute
-                - [ ] Creepy
-            - [ ] Sketches
-        - [ ] Comics
+        - [x] Gallery
+            - [x] Full Color
+                - [x] Cute
+                - [x] Creepy
+            - [x] Sketches
+        - [x] Comics
             - [ ] MMtJf
             - [ ] The Ugly Ratling
             - [ ] Flower Walkers
@@ -67,11 +68,11 @@ Practice Web Design and JS.
             - [ ] Juniper Archives
             - [ ] Playgriind
             - [ ] Space Prison Cafeteria
-            - [ ] CDM
+            - [x] CDM
             - [ ] THD
             - [ ] MCE
             - [ ] UW
-            - [ ] YC
+            - [x] YC
         
     - [x] Programming Section
         - [ ] Introduction

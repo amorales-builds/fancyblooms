@@ -167,6 +167,9 @@ async function navStories(index = 0, whichStory = 0) {
     }
 }
 
+navFiles();
+navStories();
+
 ////////////////////////////////////
 
 function collabFont() {
@@ -390,3 +393,8 @@ document.getElementById("createReportBtn").addEventListener('click', async () =>
    
 //     window.alert("hi");
 // })
+
+function artComics(){
+    // gallerySelection(2);
+    window.location.href = "/public/artPage.html";
+}
