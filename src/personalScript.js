@@ -1,4 +1,48 @@
 
+//blog
+const blog = [
+    ["Cute vs Horror", "26.11.27", "/docs/blogs/cuteVShorror.txt", "/docs/blogs/cuteVShorror_img.png"], 
+    ["Fixer Upper Love", "26.11.27", "/docs/blogs/fixerUpperLove.txt", ""], 
+    ["Wisdom Teeth", "26.11.26", "/docs/blogs/wisdomTeeth.txt", ""], 
+];
+
+async function navBlog(index = 0) {
+
+    const [title, date, path, image] = blog[index];
+    const response = await fetch(path);
+    const text = await response.text();
+
+    if (index == null) {
+        navBlog(0);
+    } 
+    else{        
+        document.getElementById("blogContent").innerText = text;  
+        document.getElementById("blogTitle").textContent = title;  
+        document.getElementById("blogDate").textContent = date; 
+        document.getElementById("blogImage").src = image;  
+        document.getElementById("blogImage").loading = "eager";
+        if (image == ""){            
+            document.getElementById("blogImage").style.display = "none";  
+        }
+        else{
+            document.getElementById("blogImage").style.display = "block"; 
+        }
+    }
+}
+
+blog.forEach((file, index) => {
+    const button = document.createElement("button");
+
+    button.innerText = `${index + 1}`;
+    button.onclick = () => navBlog(index);
+
+    document.getElementById("blogsNav").appendChild(button);
+});
+
+
+////////////////////////////////////////////
+
+
 function favCointaner(){
     if(document.getElementById("favContainer").style.backgroundBlendMode != "none"){
         document.getElementById("favContainer").style.backgroundBlendMode = ""
@@ -62,33 +106,43 @@ function favTree(){
     document.getElementById("favContent").style.display = "block";
 }
 
-//blog
-const blog = [
-    ["Fixer Upper Love", "26.11.27", "/docs/blogs/fixerUpperLove.txt"], 
-    ["Wisdom Surgery", "26.11.26", "/docs/blogs/wisdomSurgery.txt"], 
-];
+document.getElementById("idBackBtn").addEventListener('click', async () => {  
+    if(document.getElementById("idBack").style.display != "inline"){ 
+        document.getElementById("aboutMeDiv").animate(
+            [
+                // { transform: "rotateY(0deg)" },
+                { transform: "rotateY(180deg)" }
+            ],
+            {
+                duration: 50, 
+                easing: "ease-out",
+                fill: "forwards" // Keeps the element at 180deg
+                // easing: "linear",
+                // iterations: 1 // use 1 for a single spin
+            }        
+        );
+        // document.getElementById("aboutMeDiv").style.display = "none";
+        document.getElementById("idFront").style.display = "none";
+        document.getElementById("idFav").style.display = "none";
+        document.getElementById("idBack").style.display = "inline";
+        // document.getElementById("idBack").textContent = "";
+    }else{        
+        document.getElementById("aboutMeDiv").animate(
+            [
+                // { transform: "rotateY(180deg)" },
+                { transform: "rotateY(0deg)" }
+            ],
+            {
+                duration: 50, 
+                easing: "ease-out",
+                fill: "forwards" // Keeps the element at 180deg
+                // easing: "linear",
+                // iterations: 1 // use 1 for a single spin
+            }        
+        );
 
-async function navBlog(index = 0) {
-
-    const [title, date, path] = blog[index];
-    const response = await fetch(path);
-    const text = await response.text();
-
-    if (index == null) {
-        navBlog(0);
-    } 
-    else{        
-        document.getElementById("blogContent").innerText = text;  
-        document.getElementById("blogTitle").textContent = title;  
-        document.getElementById("blogDate").textContent = date;  
+        document.getElementById("idFront").style.display = "";
+        document.getElementById("idFav").style.display = "";
+        document.getElementById("idBack").style.display = "";
     }
-}
-
-blog.forEach((file, index) => {
-    const button = document.createElement("button");
-
-    button.innerText = `${index + 1}`;
-    button.onclick = () => navBlog(index);
-
-    document.getElementById("blogsNav").appendChild(button);
-});
+})

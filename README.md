@@ -19,7 +19,8 @@ Practice Web Design and JS.
                 - [x] \(Optional) Favorite Fish
                 - [x] \(Optional) Favorite Tree
         - [x] Blog      
-        - [ ] Moodboard      
+        - [ ] Moodboard 
+            - [ ] \(Optional) Fashion Board     
         - [x] Current 
             - [x] "Reading"
             - [x] "Watching"

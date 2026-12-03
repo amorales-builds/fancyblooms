@@ -113,7 +113,11 @@
     transition: 0.2s ease-in-out;
 }
 
-
+.extraLink{ 
+    @media screen and (max-width: 820px){
+        display: none;
+    } 
+}
 .tabs{
     position: absolute;
     text-align: start;
@@ -124,10 +128,19 @@
     top: 0;
     left: 0;
     right: 0;
-    /* font-family:Verdana, Geneva, Tahoma, sans-serif; */
-    /* background-image: radial-gradient(circle 23px at 20px 8px, var(--colorMedium) 23px, transparent 24px), radial-gradient(circle 23px at 20px 32px, var(--colorDark) 23px, transparent 24px), linear-gradient(var(--colorDark) 50%, var(--colorMedium) 50%);
-    background-size: 40px 40px;
-    background-position: 0 0, 20px 0, 0 0; */
+
+    @media screen and (max-width: 820px){
+        z-index: 99999;
+        display: block;
+        position: sticky;
+        background-color: var(--colorMain);
+        padding: 1vh 0;
+        text-align: start;
+        text-align-last:center;
+        top: 0;
+        left: 0;
+        right: 0;
+    } 
 }
 #tabBtn{
     /* position: fixed;
@@ -140,6 +153,11 @@
     margin: 4px;
     /* border-radius: 5px; */
     border-radius: 5px 5px 0 0;
+    @media screen and (max-width: 820px){
+        font-size: 15px;
+        padding: 2px 4px;
+        border-radius: 5px;
+    }
 }
 #tabBtn:hover{
     /* color: var(--colorWhite);
@@ -149,7 +167,12 @@
     border: 2px solid var(--colorLightBG);
     background-color: var(--colorLightBG);
     padding-top: 10px;
+    @media screen and (max-width: 820px){
+        color: var(--colorDark);
+        padding-top: 2px;
+    }
 }
+
 
 #intro{
     @media screen and (max-width: 820px){

@@ -8,8 +8,8 @@ const files = [
 
 //personalWorks
 const shorts = [
-    ["/docs/stories/nothingYet.txt", "Nothing Yet"],
-    // ["/docs/stories/jihaa0001_strangeHappenings.txt", "Strange Happenings"]
+    // ["/docs/stories/nothingYet.txt", "Nothing Yet"],
+    ["/docs/stories/jihaa0001_strangeHappenings.txt", "Strange Happenings"]
 ];
 const poetry = [
     ["/docs/stories/nothingYet.txt", "Nothing Yet"]
@@ -36,14 +36,17 @@ async function navFiles(index = 0, filterChoice = 0, subChoice = 0, isAll = true
         //buttons
         navNumbers.innerHTML = "";
 
-        chosenFiles.forEach((file, i) => {
-            const button = document.createElement("button");
+        if (window.innerWidth > 820){     
+            chosenFiles.forEach((file, i) => {
+                const button = document.createElement("button");
 
-            button.innerText = `${i + 1}`;
-            button.onclick = () => navFiles(i, filterChoice, subChoice, isAll);
+                button.innerText = `${i + 1}`;
+                button.onclick = () => navFiles(i, filterChoice, subChoice, isAll);
 
-            navNumbers.appendChild(button);
-        });
+                navNumbers.appendChild(button);
+            });
+        }
+
         // buttonFiles(chosenFiles);
         // document.getElementById("navNumbers").style.display = "inline";        
     }
@@ -80,15 +83,16 @@ async function navFiles(index = 0, filterChoice = 0, subChoice = 0, isAll = true
         //buttons   
         navNumbers.innerHTML = "";
 
-        chosenFiles.forEach((file, i) => {
-            const button = document.createElement("button");
+        if (window.innerWidth > 820){
+            chosenFiles.forEach((file, i) => {
+                const button = document.createElement("button");
 
-            button.innerText = `${i + 1}`;
-            button.onclick = () => navFiles(i, filterChoice, subChoice, isAll);
+                button.innerText = `${i + 1}`;
+                button.onclick = () => navFiles(i, filterChoice, subChoice, isAll);
 
-            navNumbers.appendChild(button);
-        });
-
+                navNumbers.appendChild(button);
+            });    
+        }
     }
 
     const [type, name, path] = chosenFiles[index];
@@ -178,16 +182,6 @@ function collabFont() {
     document.getElementById("contentTitle").textContent = "Community Fiction";  
 
     document.getElementById("storyBody").style.fontFamily = "";
-    // document.getElementById("contentPdf").style.fontFamily = "";  
-    // document.getElementById("contentPdf").style.color = ""; 
-    // document.getElementById("contentPdf").style.lineHeight = "";   
-    // document.getElementById("contentPdf").style.marginTop = ""; 
-    // document.getElementById("contentTopic").style.borderRadius = ""; 
-    // document.getElementById("contentTopic").style.paddingTop = ""; 
-    // document.getElementById("contentTopic").style.fontSize = ""; 
-    // document.getElementById("contentTopic").style.textAlign = ""; 
-    // document.getElementById("contentTopic").style.paddingLeft = ""; 
-    // document.getElementById("contentTitle").style.fontSize = ""; 
     document.getElementById("contentTopic").style.display = "block";
     document.getElementById("storyTitle").style.display = "none";
 
@@ -206,12 +200,7 @@ function collabFont() {
     document.getElementById("topPage").style.display = "none"; 
     document.querySelector(".tabs").style.background = "";
     document.querySelector(".tabs").style.backgroundImage = "";
-    // document.querySelector(".tabs").style.backgroundSize = "";
-    // document.getElementById("navButtonsColab").style.justifyContent = "space-between"; 
-    // document.getElementById("navButtonsColab").style.justifyContent = "space-between"; 
-    // document.getElementById("navMapBtn").style.visibility = "visible"; 
-    // document.getElementById("navReportBtn").style.visibility = "visible"; 
-    // document.getElementById("collaborativeWorks").style.height = ""; 
+    document.getElementById("communityBtnMobile").style.display = "none"; 
 
     // BG images
     document.getElementById("compartment").style.backgroundImage = ""; 
@@ -239,14 +228,7 @@ function collabFont() {
 }
 function pWorksFont() {
     //text, titles
-    // document.getElementById("contentTopic").textContent = "";  
-    // document.getElementById("contentTitle").textContent = "Personal Works";    
-
     document.getElementById("storyBody").style.fontFamily = "Metamorphous";    
-    // document.getElementById("contentPdf").style.fontFamily = "Verdana, Geneva, Tahoma, sans-serif"; 
-    // document.getElementById("contentPdf").style.color = "var(--colorDark)";  
-    // document.getElementById("contentPdf").style.lineHeight = "1.5";  
-    // document.getElementById("contentPdf").style.marginTop = "2%"; 
     document.getElementById("contentTopic").style.display = "none";
     document.getElementById("storyTitle").style.display = "block";
 
@@ -255,24 +237,28 @@ function pWorksFont() {
     document.getElementById("navButtonsColab").style.display = "none"; 
     document.getElementById("colabContent").style.display = "none"; 
     document.getElementById("contentTitle").style.display = "none"; 
-    document.getElementById("contentMatter").style.minHeight = "75vh"; 
-    document.getElementById("contentMatter").style.height = "fit-content"; 
-    document.getElementById("contentMatter").style.width = "50vw"; 
-    document.getElementById("contentMatter").style.marginBottom = "4vw"; 
+    // document.getElementById("contentMatter").style.minHeight = "75vh"; 
+    // document.getElementById("contentMatter").style.height = "fit-content"; 
+    // document.getElementById("contentMatter").style.width = "50vw"; 
+    // document.getElementById("contentMatter").style.marginBottom = "4vw"; 
     document.getElementById("myStories").style.display = "block"; 
-    document.getElementById("myStoriesContent").style.display = "block"; 
-    document.getElementById("expandStories").style.display = "grid"; 
+    // document.getElementById("myStoriesContent").style.display = "block";     
+    if (window.innerWidth > 820){
+        document.getElementById("contentMatter").style.minHeight = "75vh"; 
+        document.getElementById("contentMatter").style.height = "fit-content"; 
+        document.getElementById("contentMatter").style.width = "50vw"; 
+        document.getElementById("contentMatter").style.marginBottom = "4vw"; 
+        document.getElementById("myStoriesContent").style.display = "block"; 
+
+        document.getElementById("expandStories").style.display = "grid"; 
+    }
+    if (window.innerWidth <= 820) {       
+        // document.getElementById("myStoriesContent").style.overflowY = "hidden";  
+        document.getElementById("communityBtnMobile").style.display = "block"; 
+    }
     document.getElementById("topPage").style.display = "grid"; 
-    // document.querySelector(".tabs").style.background = "url(https://media0.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3a3Qxa3Y4NWI3NW45eTdtdTE5a3A0Z2ViamRnbzV1aDdzaGJ2Y3UyNiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/TxVVB6PfWMjE4/200.webp)";
-    // document.querySelector(".tabs").style.background = "url(https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aHhhd2M2eTAwd2Z5bHB6MGowY2Z3Nm1qNHI1MWMwd2hpcXEwajk5NiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/O1oYxhEmjmUfZ9GSCs/200.webp)";
-    // document.querySelector(".tabs").style.background = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bjR1cW9sM3c2N3h0c2lpMzYzaHA0dW9lbmFuNTkzd2I2YjJwYzI5aCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/4tafYdQiYPHXatdQ8z/giphy.webp)";
     document.querySelector(".tabs").style.background = "var(--colorLighter)";
     document.querySelector(".tabs").style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NnN2MDk1dXNkeHE3N2ZjeW44b2ozbW03NDZoaGs3amZmbGUwcHJ3NSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/j4lI50Qjt1YW0ySy6s/100.webp)";
-    // document.querySelector(".tabs").style.backgroundSize = "cover";
-    // document.getElementById("navButtonsColab").style.justifyContent = "center"; 
-    // document.getElementById("navMapBtn").style.visibility = "hidden"; 
-    // document.getElementById("navReportBtn").style.visibility = "hidden"; 
-    // document.getElementById("collaborativeWorks").style.height = "67.5vh"; 
 
     // BG images
     document.getElementById("compartment").style.backgroundImage = "repeating-linear-gradient(to right, var(--colorLighter) 0, var(--colorLighter) 5px, transparent 5px, transparent 10px), linear-gradient(to bottom, var(--colorMediumLight) 1px, transparent 1px)"; 
@@ -297,9 +283,6 @@ function pWorksFont() {
     document.querySelector(':root').style.setProperty('--colorContentText', 'rgb(93, 49, 49)');   
 
     document.querySelector(':root').style.setProperty('--colorAccent', '#fffaff');   
-
-    
-    // document.querySelector('body').style.setProperty('background-image', '#fffafc');   
 
 }
 function reviewsFont() {
@@ -390,7 +373,7 @@ document.getElementById("createReportBtn").addEventListener('click', async () =>
 // }
 
 // document.getElementById("formInfo").addEventListener('click', async () => { 
-   
+
 //     window.alert("hi");
 // })
 

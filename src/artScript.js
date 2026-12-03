@@ -1,6 +1,6 @@
 
 const art = [
-    ["/private/colorArt/canvasPR.jpeg", "cute", "Gifted this one to my Aunt."],
+    ["/private/colorArt/canvasPR.jpeg", "cute", "Gifted this one to my Aunt. My mom says the \"sun shining through the leaves\" effect looks weird tho."],
     // ["/private/colorArt/canvasRocket.jpeg", "neutral"],
     // ["/private/colorArt/canvasBunny.jpeg", "cute"],
     // ["/private/colorArt/wallpaperRoom.png", "neutral"],
@@ -25,7 +25,7 @@ const art = [
     // ["/private/colorArt/canvasBori.JPG", "cute"],
     // ["/private/colorArt/canvasJackalope.JPG", "cute"],
     ["/private/gifs/Untitled_Artwork(3).GIF", ["neutral","animated"], "LOVE this animation  (full animation on my instagram)"],
-    ["/private/gifs/Untitled_Artwork.GIF", ["neutral","animated"], "Love intense gazes (full animation on my instagram)"],
+    ["/private/gifs/Untitled_Artwork.GIF", ["creepy","animated"], "Love intense gazes (full animation on my instagram)"],
     ["/private/gifs/Untitled_Artwork(1).GIF", ["neutral","animated"], "Swim swim ~ fly fly (full animation on my instagram)"],
     ["/private/gifs/Untitled_Artwork(2).GIF", ["neutral","animated"], "Bittersweet (full animation on my instagram)"],
     ["/private/gifs/Untitled_Artwork(6).GIF", ["creepy","animated"], "I love creepy vibes in bright colors (full animation on my instagram)"],
@@ -109,7 +109,7 @@ const comicPages = [
     ["/private/comics/queenOfNowhere/comicPage3.PNG", "Queen of Nowhere"],
     
     //oneShots
-    ["/private/comics/cuteDoggie.jpg", "none"],
+    ["/private/comics/cuteDoggie.JPG", "none"],
 ]
 
 
@@ -192,6 +192,12 @@ async function displaySketches(vibe = "all") {
     document.getElementById("gallery").style.gridTemplateColumns = "14vw 14vw 14vw 14vw 14vw 14vw";
     document.getElementById("gallery").style.gap = "27.5px";
     document.getElementById("artOptions").style.margin = "0 5.43vw 0";
+
+    if(window.innerWidth <= 820){
+        document.getElementById("gallery").style.gridTemplateColumns = ""; 
+        document.getElementById("gallery").style.gap = "";
+        document.getElementById("artOptions").style.margin = "";       
+    }
 
     document.getElementById("comicFilters").style.display = "none";
     document.getElementById("artFilters").style.display = "inline";
@@ -470,6 +476,14 @@ gallerySelection();
 //         artFocus.style.display = "none";
 //     }
 // })
+
+// document.querySelector("body").addEventListener('click', async () => { 
+//     document.getElementById("artFocus").style.display = "none";
+// });
+
+document.querySelector(".tabs").addEventListener('click', async () => { 
+    document.getElementById("artFocus").style.display = "none";
+});
 
 document.getElementById("topPage").addEventListener('click', async () => { 
     // window.scrollTo(0, 0);
