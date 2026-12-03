@@ -30,10 +30,14 @@
     /* background: url("https://media0.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3a3Qxa3Y4NWI3NW45eTdtdTE5a3A0Z2ViamRnbzV1aDdzaGJ2Y3UyNiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/TxVVB6PfWMjE4/200.webp");     */
     /* background: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWhnajBtMW4yMWt0YnlsMGxjeml3b2wxZnlhMjZ6enF1b3VzcXk2MyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/H7F0zSaC9ZHZC/200w.webp");  */
     /* opacity: 0.9; */
+    
 }
 
 #tabBtn{
     color: var(--colorWhite);
+    /* @media screen and (max-width: 820px){
+        margin: 0.1vw;
+    } */
 }
 #tabBtn:hover{
     color: var(--colorAccent);
@@ -189,12 +193,14 @@ h2{
     display: none;
     @media screen and (max-width: 820px){
         display: inline;
+        font-size: 12px;
     }    
 }
 #artComicsBtnMobile{
     display: none;
     @media screen and (max-width: 820px){
         display: inline;
+        font-size: 12px;
     }    
 }
 
@@ -225,12 +231,6 @@ h2{
 #optionContent.communityMap{       
     width: 6vw;
 }
-
-/* iframe{
-    display: block;
-    height: 100%;
-    width: 100%;
-} */
 
 #contentTopic{
     font-size: 80px;

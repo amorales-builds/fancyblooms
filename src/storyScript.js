@@ -8,8 +8,8 @@ const files = [
 
 //personalWorks
 const shorts = [
-    // ["/docs/stories/nothingYet.txt", "Nothing Yet"],
-    ["/docs/stories/jihaa0001_strangeHappenings.txt", "Strange Happenings"]
+    ["/docs/stories/nothingYet.txt", "Nothing Yet"],
+    // ["/docs/stories/jihaa0001_strangeHappenings.txt", "Strange Happenings"]
 ];
 const poetry = [
     ["/docs/stories/nothingYet.txt", "Nothing Yet"]
@@ -238,14 +238,14 @@ function pWorksFont() {
     document.getElementById("colabContent").style.display = "none"; 
     document.getElementById("contentTitle").style.display = "none"; 
     // document.getElementById("contentMatter").style.minHeight = "75vh"; 
-    // document.getElementById("contentMatter").style.height = "fit-content"; 
+    document.getElementById("contentMatter").style.height = "fit-content"; 
     // document.getElementById("contentMatter").style.width = "50vw"; 
     // document.getElementById("contentMatter").style.marginBottom = "4vw"; 
     document.getElementById("myStories").style.display = "block"; 
     // document.getElementById("myStoriesContent").style.display = "block";     
     if (window.innerWidth > 820){
         document.getElementById("contentMatter").style.minHeight = "75vh"; 
-        document.getElementById("contentMatter").style.height = "fit-content"; 
+        // document.getElementById("contentMatter").style.height = "fit-content"; 
         document.getElementById("contentMatter").style.width = "50vw"; 
         document.getElementById("contentMatter").style.marginBottom = "4vw"; 
         document.getElementById("myStoriesContent").style.display = "block"; 
@@ -253,7 +253,8 @@ function pWorksFont() {
         document.getElementById("expandStories").style.display = "grid"; 
     }
     if (window.innerWidth <= 820) {       
-        // document.getElementById("myStoriesContent").style.overflowY = "hidden";  
+        // document.getElementById("myStoriesContent").style.overflowY = "scroll"; 
+        document.getElementById("contentMatter").style.minHeight = "80vh";  
         document.getElementById("communityBtnMobile").style.display = "block"; 
     }
     document.getElementById("topPage").style.display = "grid"; 
