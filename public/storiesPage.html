@@ -177,12 +177,12 @@
         
         <div id="colabContent">        
           <h2>Map</h2>
-          <button onclick="navFiles(0, 0, 0, 0)">hospital</button> <!-- navFiles(0, building/names, which one, isAll) -->
+          <button onclick="navFiles(0, 0, 0, 0)">hospital</button> <!-- navFiles(0, 0 = building 1 = names, subChoices, 0) --> 
           <button onclick="noFiles()">grand hotel</button>
           <button onclick="noFiles()">lighthouse</button>
           <button onclick="noFiles()">circus</button>
           <button onclick="noFiles()">waterpark</button>
-          <button onclick="noFiles()">beach</button>
+          <button onclick="navFiles(0, 0, 1, 0)">beach</button>
           <!-- <button onclick="noFiles()">police station</button> -->
           <button onclick="noFiles()">town hall</button>
           <button onclick="noFiles()">caves</button>
@@ -190,6 +190,7 @@
           <button onclick="noFiles()">unknown</button>
 
           <h2 style="margin-top: 25px;">Top Reporters</h2>
+          <button onclick="navFiles(0, 1, 1, 0)">Anonymous</button>
           <button onclick="navFiles(0, 1, 0, 0)">G. Ivanov</button>
 
           <h2 style="margin-top: 30px;">Data</h2>

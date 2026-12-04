@@ -1,9 +1,7 @@
 //collabWorks
 const files = [
-    ["hospital", "Grigory Ivanov", "/docs/collabs/jihaa0001_strangeHappenings.txt"], //2026.nov.21
-    // ["circus", "Ringmaster", "/docs/collabs/test2.txt"],
-    // ["hospital", "Grigory Ivanov", "/docs/collabs/test3.txt"],
-    // ["circus", "Grigory Ivanov", "/docs/collabs/test4.txt"]
+    ["beach", "Anonymous", "/docs/collabs/jianon_aa0002_movingSand.txt"], //2026.dec.03
+    ["hospital", "Grigory Ivanov", "/docs/collabs/jih_aa0001_strangeHappenings.txt"], //2026.nov.21
 ];
 
 //personalWorks
@@ -59,7 +57,7 @@ async function navFiles(index = 0, filterChoice = 0, subChoice = 0, isAll = true
                         y = "hospital";  
                         break;
                     case 1: 
-                        y = "circus";  
+                        y = "beach";  
                         break;                
                 }
                 break;
@@ -70,7 +68,7 @@ async function navFiles(index = 0, filterChoice = 0, subChoice = 0, isAll = true
                         y = "Grigory Ivanov";  
                         break;
                     case 1: 
-                        y = "Ringmaster";  
+                        y = "Anonymous";  
                         break;                
                 }
                 break;        

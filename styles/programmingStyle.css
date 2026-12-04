@@ -39,6 +39,9 @@
 }
 
 a{
+    font-size: 18px;
+    font-family: Audiowide;
+    letter-spacing: 1px;
     color: var(--colorAccent);
 }
 a:visited{
@@ -62,27 +65,63 @@ body{
 }
 
 .pContent{
-    /* background-color: #1c2130;
-    background-image:  repeating-linear-gradient(to right, transparent 0, transparent 3.8333333333333335px, #1c2130 3.8333333333333335px, #1c2130 11.5px, transparent 11.5px, transparent 15.333333333333334px), repeating-linear-gradient(to bottom, transparent 0, transparent 3.8333333333333335px, #1c2130 3.8333333333333335px, #1c2130 11.5px, transparent 11.5px, transparent 15.333333333333334px), linear-gradient(to bottom, #1c302b 1.38px, transparent 1.38px), linear-gradient(to right, #1c302b 1.38px, transparent 1.38px) ;
-    background-size: 100% 100%, 100% 100%, 46px 46px, 46px 46px;
-    background-position: 0 0, 0 0, 0 -0.46px, -0.46px 0; */
-    padding: 16px;
+    padding: 20px 16px;
     height: 90vh;
     width: 95vw;
     margin-left: 1.5%;
-    margin-top: 3vh;
-    
-    /* cred: https://frerg.neocities.org/blog/4 */
-    /* position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    pointer-events: all;
-    z-index: 99999;
-    opacity: 0.90;
-    background:
-    linear-gradient(rgba(255, 255, 255, 0.025) 50%, rgba(0, 0, 0, 0.20) 50%),
-    linear-gradient(90deg, rgba(255, 0, 0, 0.042), rgba(0, 255, 0, 0.023), rgba(0, 0, 255, 0.042));
-    background-size: 100% 3px, 4px 100%; */
+    margin-top: 3vh;    
+    @media screen and (max-width: 820px){
+        margin-top: 0;
+    }
+}
+#resourcesWebsites{    
+    @media screen and (max-width: 820px){
+        display: none;
+    }
+}
+
+#githubLink{
+    display: block;
+    margin: 10vh auto 0;
+    text-align: center;
+    letter-spacing: 10px;
+    font-size: 20px;
+    border: 2px solid var(--colorLighterBG);
+    /* border-radius: 10px; */
+    padding: 0.6dvh 1dvw;
+    width: fit-content;
+    @media screen and (max-width: 820px){        
+        font-size: 14px;
+        display: inline;
+        margin: auto;
+        text-align: center;
+        letter-spacing: 0;
+    }
+}
+.linkGrid{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    row-gap: 1vh;
+}
+.linkTopic{
+    font-family: Audiowide; 
+    font-size: 20px;
+    /* margin: 0 0 0.8vh;  */
+    margin: 0.5vh 0;
+    letter-spacing: 0;
+    background-color: var(--colorDark);
+    cursor: pointer;
+}
+.linkContainer{
+    font-size: 14px;
+    letter-spacing: 1px;
+    border: 2px solid var(--colorLighterBG);
+    /* width: fit-content; */
+    padding: 0 1vw;
+}
+.linkDesc{
+    letter-spacing: 0;
+    font-size: 12px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 1vw;
 }

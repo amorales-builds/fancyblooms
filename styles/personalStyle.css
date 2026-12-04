@@ -79,6 +79,9 @@
 }
 #websiteStuff{
     padding: 0 1vw 1.5vh;
+    @media screen and (max-width: 820px){
+        display: none;
+    }
 }
 .stuffTopicLang{
     font-size: 12px;
@@ -99,7 +102,7 @@
     text-align: center;
     border-radius: 20px;
 }
-.stuffTopicSide, .stuffTopicSideID{
+.stuffTopicSide, .stuffTopicSideID, .stuffTopicSideInspo{
     letter-spacing: 2px;
     /* font-family: Audiowide; */
     color: var(--colorDark);
@@ -156,6 +159,31 @@ a{
 a:visited{
     color: var(--colorMediumDark);
 }
+.inspoLink{
+    text-decoration: none;
+    color: var(--colorDark);
+    /* border: 1px solid var(--colorLighter);
+    border-radius: 10px;
+    margin: 0 0.1vw;
+    padding: 0 1vw; */
+}
+.inspoLink:visited{
+    color: var(--colorDark);
+}
+#artistLinks, #musicLinks{
+    white-space: nowrap;    
+    width: 18vw;
+    overflow-y: clip;
+    overflow: hidden;
+    /* overflow-x: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: var(--colorMain) transparent; */
+}
+/* .stuffTopicSideInspo{
+    overflow-x: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: transparent transparent;
+} */
 
 #coolStuffContainer{
     @media screen and (max-width: 1398px){
@@ -166,7 +194,6 @@ a:visited{
         grid-row: 2/3;
     }
 }
-
 
 #aboutMeDiv{
     display: grid;
@@ -219,6 +246,9 @@ a:visited{
     @media screen and (max-width: 930px){
         margin-left: 1vw;
     }
+    @media screen and (max-width: 820px){    
+        width: 40vw;
+    }
 }
 #currStatus{
     text-align: center; 
@@ -236,7 +266,7 @@ a:visited{
     text-align: center;
     @media screen and (max-width: 1700px) {
         padding: 1vh 0;
-    } 
+    }
 }
 #neoLink{
     margin-left: -1.65vw; 

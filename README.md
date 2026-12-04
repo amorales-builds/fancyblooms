@@ -86,15 +86,15 @@ Practice Web Design and JS.
                 - [ ] HTML
                 - [ ] CSS
                 - [ ] JS
-        - [ ] Resources <!-- Any resource I used or think is worth using -->
-            - [ ] [Google Fonts](https://fonts.google.com/)
-            - [ ] [formsubmit.co](https://formsubmit.co/)
-            - [ ] [atabook.org](https://atabook.org/)
-            - [ ] [giphy.com](https://giphy.com/)
-            - [ ] [cursors-4u.com](https://www.cursors-4u.com/)
-            - [ ] [freesound.org](https://freesound.org/)
-            - [ ] [magicpattern.design/tools/css-backgrounds](https://www.magicpattern.design/tools/css-backgrounds/)
-            - [ ] [freefrontend.com](https://freefrontend.com/)
+        - [x] Resources <!-- Any resource I used or think is worth using -->
+            - [x] [Google Fonts](https://fonts.google.com/)
+            - [x] [formsubmit.co](https://formsubmit.co/)
+            - [x] [atabook.org](https://atabook.org/)
+            - [x] [giphy.com](https://giphy.com/)
+            - [x] [cursors-4u.com](https://www.cursors-4u.com/)
+            - [x] [freesound.org](https://freesound.org/)
+            - [x] [magicpattern.design/tools/css-backgrounds](https://www.magicpattern.design/tools/css-backgrounds/)
+            - [x] [freefrontend.com](https://freefrontend.com/)
 
     - [x] Stories Section    
         - [x] Collaborative Fiction   

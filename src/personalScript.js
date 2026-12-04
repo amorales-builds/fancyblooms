@@ -1,7 +1,7 @@
 
 //blog
 const blog = [
-    ["Cute vs Horror", "26.11.27", "/docs/blogs/cuteVShorror.txt", "/docs/blogs/cuteVShorror_img.png"], 
+    ["Cute vs Horror", "26.12.03", "/docs/blogs/cuteVShorror.txt", "/docs/blogs/cuteVShorror_img.png"], 
     ["Fixer Upper Love", "26.11.27", "/docs/blogs/fixerUpperLove.txt", ""], 
     ["Wisdom Teeth", "26.11.26", "/docs/blogs/wisdomTeeth.txt", ""], 
 ];
