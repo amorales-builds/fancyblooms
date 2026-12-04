@@ -99,11 +99,11 @@ Practice Web Design and JS.
     - [x] Stories Section    
         - [x] Collaborative Fiction   
             - [ ] \(Optional) Blurb <!-- Maybe as a "pop-up" window that closes when you click on x --> 
-            - [ ] \(Optional) Witness Eye <!-- Eye that appears and follows cursor after sending report. Maybe a "The Witness will keep their eyes on you" message --> 
+            - [x] \(Optional) Witness Eye <!-- Eye that appears and follows cursor after sending report. Maybe a "The Witness will keep their eyes on you" message --> 
         - [x] Personal Works   
             - [x] Short Stories   
             - [x] Novel Updates <!-- Teaser, Hook, Blurb (and where it's published) --> 
-            - [ ] Comics <!-- (button) redirects to Art Section -->
+            - [x] Comics <!-- (button) redirects to Art Section -->
         - [ ] Media Reviews 
             - [ ] Books   
             - [ ] Movies

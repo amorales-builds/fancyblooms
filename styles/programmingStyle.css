@@ -21,6 +21,12 @@
 }
 
 
+/* Green Wave Pointer - https://www.cursors-4u.com/cursor/cur46 */
+* {
+    cursor: url('https://cdn.cursors-4u.net/css-previews/green-wave-pointer-1c572144-css.webp') 0 0, auto !important;
+}
+
+
 .tabs{
     background-color: var(--colorBlack);    
     /* background: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWhiNWxjaTM2bDRuY3YzNjA0aTN4Z3poYjRrdTlwN210amhtcXllcCZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/nSWzkAPOzY6umiQ2Wa/giphy.webp"); */
@@ -119,9 +125,15 @@ body{
     /* width: fit-content; */
     padding: 0 1vw;
 }
+/* .linkContainer:hover{
+    background-color: var(--colorLighterBG);
+} */
 .linkDesc{
     letter-spacing: 0;
     font-size: 12px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     margin-left: 1vw;
 }
+/* #designLinks{
+    display: block;
+} */

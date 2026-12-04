@@ -11,6 +11,12 @@
     --colorDarkestBG: #201c4a;
 }
 
+/* BasiilLeaf Cat - Meme Cursor - https://www.cursors-4u.com/cursor/basiilleaf-cat-meme-cursor */
+* {
+    cursor: url('https://cdn.cursors-4u.net/previews/memes-escritura-89bce11ce194-6f36a623-preview-48.webp') 16 23, auto !important;
+}
+
+
 .tabs{   
     display: grid; 
     grid-template-columns: auto auto;
