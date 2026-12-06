@@ -1,5 +1,10 @@
 @import "/styles/style.css";
 
+
+:root{
+    --colorLightest: rgb(255, 215, 232);
+}
+
 #tabBtn{
     font-family: Audiowide;
     color: var(--colorMediumDark);
@@ -61,7 +66,7 @@
     height: 81vh;
 }
 .stuffContainer{    
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
     border: 0.2vw solid var(--colorMain);
     background-color: var(--colorWhitish);
     padding: 0 20px;
@@ -105,7 +110,7 @@
 .stuffTopicSide, .stuffTopicSideID, .stuffTopicSideInspo{
     letter-spacing: 2px;
     /* font-family: Audiowide; */
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
     background-color:  var(--colorLightest);
     border: 1px solid var(--colorLightest);
     margin-left: -0.5vw;
@@ -161,14 +166,14 @@ a:visited{
 }
 .inspoLink{
     text-decoration: none;
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
     /* border: 1px solid var(--colorLighter);
     border-radius: 10px;
     margin: 0 0.1vw;
     padding: 0 1vw; */
 }
 .inspoLink:visited{
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
 }
 #artistLinks, #musicLinks{
     white-space: nowrap;    
@@ -201,7 +206,7 @@ a:visited{
     justify-content: space-evenly;
     row-gap: 5vh;
     background-color: var(--colorMain);
-    box-shadow: 0 0 0 5px var(--colorDark);
+    box-shadow: 0 0 0 5px var(--colorMediumDarker);
     border: 0.2vw solid var(--colorLighter);
     border-radius: 15px;
     padding: 1.8vh 1vw; 
@@ -253,7 +258,7 @@ a:visited{
 #currStatus{
     text-align: center; 
     margin-top: -2vh; 
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
     @media screen and (max-width: 1398px) {    
         margin-top: -1.2vh; 
     } 
@@ -288,7 +293,7 @@ a:visited{
     }
 }
 .favBtn{
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
     border: 3px solid var(--colorMain);
     background-color: var(--colorWhite);
     box-shadow: 0 0 0 3px var(--colorLighter); 
@@ -341,8 +346,8 @@ a:visited{
 }
 .stuffContentSideID{
     color: var(--colorWhite);
-    background-color: var(--colorDark);
-    border: 1px solid var(--colorDark);
+    background-color: var(--colorMediumDarker);
+    border: 1px solid var(--colorMediumDarker);
     border-radius: 0 20px 20px 0;
     padding: 0.34vh 4vw 0.34vh 2vw;
     text-align: start;
@@ -350,7 +355,7 @@ a:visited{
 
 #favContainer{    
     background-color: var(--colorLightest);
-    border: 0.3vw solid var(--colorDark);
+    border: 0.3vw solid var(--colorMediumDarker);
     border-radius: 100px;
     height: 48vh;
     background-image: url(/private/fancyIDpic.png);
@@ -362,7 +367,7 @@ a:visited{
     }
 }
 #favTitle{
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
     letter-spacing: 3px;
     font-family: Metamorphous;
     font-size: 28px;
@@ -378,7 +383,7 @@ a:visited{
 }
 #favContent{
     display: none;
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
     border: 3px solid var(--colorWhite);
     background-color: var(--colorWhitish);
     border-radius: 20px;
@@ -433,9 +438,9 @@ a:visited{
 
 button{
     margin: 0 0.1vw 0;
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
     background-color: var(--colorWhitish);
-    border: 2px solid var(--colorDark);
+    border: 2px solid var(--colorMediumDarker);
     border-radius: 5px;
     padding: 4px;
 }
@@ -450,7 +455,7 @@ button{
     margin: 1.6vh 0 0;
     height: 79vh;
     width: 26.8vw;
-    color: var(--colorDark);
+    color: var(--colorMediumDarker);
     padding-inline: 1vw;
     overflow-y: scroll;
     scrollbar-width: thin;

@@ -1,18 +1,60 @@
 // var x = false;
 
-// function resourcesLinks() {
-//     if (document.getElementById("designLinks").style.display != "none") {
-//         document.getElementById("designLinks").style.display = "none";
-//         document.getElementById("codingLinks").style.display = "none";
-//         document.getElementById("servicesLinks").style.display = "none";
-//         x = true;
-//     } else {
-//         document.getElementById("designLinks").style.display = "block";
-//         document.getElementById("codingLinks").style.display = "block";
-//         document.getElementById("servicesLinks").style.display = "block";
-//         x = false;
-//     }
-// }
+let designLinks = document.getElementById("designLinks");
+let codingLinks = document.getElementById("codingLinks");
+let servicesLinks = document.getElementById("servicesLinks");
+let websiteLinks = document.getElementById("websiteLinks");
+let gameLinks = document.getElementById("gameLinks");
+let appLinks = document.getElementById("appLinks");
+
+function whichResources(resNum){
+    switch(resNum){
+        case 0:            
+            res = designLinks;
+            break;
+        case 1:            
+            res = codingLinks;
+            break;
+        case 2:            
+            res = servicesLinks;
+            break;
+        case 3:            
+            res = websiteLinks;
+            break;
+        case 4:            
+            res = gameLinks;
+            break;
+        case 5:            
+            res = appLinks;
+            break;
+        default:            
+            break;
+    }
+
+    if (res.style.display !== "none") {
+        res.style.display = "none";
+    } else {
+        res.style.display = "block";
+    }
+}
+
+
+document.getElementById("resourcesTopic").addEventListener("click", () => {
+    if (document.getElementById("resourcesLink").style.display !== "none") {
+        document.getElementById("resourcesLink").style.display = "none";
+    } else {
+        document.getElementById("resourcesLink").style.display = "grid";
+    }
+});
+document.getElementById("projectsTopic").addEventListener("click", () => {
+    if (document.getElementById("projectsLink").style.display !== "none") {
+        document.getElementById("projectsLink").style.display = "none";
+    } else {
+        document.getElementById("projectsLink").style.display = "grid";
+    }
+});
+
+
 
 // document.addEventListener("pointerover", (event) => {
 //     const element = event.target.closest(".linkContainer");

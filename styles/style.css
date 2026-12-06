@@ -2,7 +2,7 @@
 /* @import "tailwindcss"; */
 
 :root{
-    --colorWhite: #fffafc;
+    /* --colorWhite: #fffafc;
     --colorWhitish: #ffebf4;
     --colorLightest: rgb(255, 215, 232);
     --colorLighter: #ffc4da;
@@ -10,9 +10,8 @@
     --colorMediumLight: rgb(227, 168, 187);
     --colorMedium: rgb(255, 158, 198);
     --colorMediumDarkish: rgb(255, 142, 180);
-    --colorMain: palevioletred;
+    --colorMain: #db7093;
     --colorMediumDark: rgb(208, 81, 119);
-    /* --colorMediumDarker: rgb(196, 95, 129); */
     --colorMediumDarker: rgb(163, 68, 100);
     --colorDark: rgb(156, 52, 87);
     --colorDarker: #530c24;
@@ -35,7 +34,49 @@
     
     --colorWhiteBG: #fffafc;
     --colorLighterBG: #ffc4da;
-    --colorLightBG: #ffb9d9;
+    --colorLightBG: #ffb9d9; */
+    
+    --colorWhite: #fffafc;
+    --colorWhitish: #ffebf4;
+    --colorLightest: oklch(from var(--colorLight) calc(l + 1) c h);
+    --colorLighter: oklch(from var(--colorLight) calc(l + 0.03) c h);
+    --colorLight: oklch(from var(--colorMain) calc(l + 0.23) c h);
+    --colorMediumLight: color-mix(in oklab, oklch(from var(--colorMain) calc(l + 0.5) c h), var(--colorDark) 20%);
+    --colorMedium: oklch(from var(--colorMain) calc(l + 0.1) c h);
+    --colorMediumDarkish: rgb(255, 142, 180);
+    --colorMain: var(--colorMainGame);
+    --colorMediumDark: oklch(from var(--colorMain) calc(l - 0.05) c h);
+    --colorMediumDarker: oklch(from var(--colorMain) calc(l - 0.15) c h);
+    --colorDark: oklch(from var(--colorMain) calc(l - 0.3) c h);
+    --colorDarker: oklch(from var(--colorMain) calc(l - 0.4) c h);
+    --colorBlackish: rgb(47, 30, 40);
+    --colorBlack: #0d0004;
+
+    --colorAccentWhite:  oklch(from var(--colorAccentLighter) calc(l + 1) c h);
+    --colorAccentLighter: oklch(from var(--colorAccentLight) calc(l + 1) c h);
+    --colorAccentLight: oklch(from var(--colorAccentMedium) calc(l + 1) c h);
+    --colorAccentMedium: var(--colorAccentException);
+    --colorAccent: #7cffe0;
+
+    --colorSelection: var(--colorAccent);
+
+    --colorMainGradient: linear-gradient(180deg,rgba(216, 112, 147, 1) 39%, rgba(199, 91, 127, 1) 63%, rgba(184, 61, 112, 1) 86%, rgba(209, 84, 144, 1) 100%);
+
+    --colorGameLight: oklch(from var(--colorMainGame) calc(l + 0.5) c h);
+    --colorGameMedium:  oklch(from var(--colorMainGame) calc(l + 0.15) c h);
+    --colorMainGame: #db7093;
+    --colorGameDark:  oklch(from var(--colorMainGame) calc(l - 0.2) c h);
+    --colorGameGlow: oklch(from var(--colorMainGame) calc(l + 1) c h);
+    --colorGameBG: var(--colorWhite);
+    
+    --colorException:  rgb(255, 158, 198);
+    --colorAccentBunny: #a9fbff;
+    --colorAccentException: oklch(from var(--colorAccent) calc(l + 1) c h);
+    /* --colorContrast: contrast-color */
+
+    --colorWhiteBG: #fffafc;
+    --colorLighterBG: var(--colorLighter);
+    --colorLightBG: var(--colorLight);
 }
 
 @font-face{
@@ -70,7 +111,7 @@
     /* cursor: url('https://cdn.cursors-4u.net/previews/white-bunny-rabbit-087674cd-32.webp') 32 32, auto !important; /* White Bunny Rabbit - https://www.cursors-4u.com/cursor/white-bunny-rabbit */
     /*cursor: url('https://cdn.cursors-4u.net/previews/cat-paw-curl-f8836eeb-preview-64.webp') 0 0, auto !important; /* White Cat Paw Curl - https://www.cursors-4u.com/cursor/white-cat-paw-curl */
 }
-
+/* 
 #rPopUp{    
     position: fixed;
     z-index: 99999;
@@ -80,8 +121,8 @@
     width: 100vw; 
 }
 #resolutionWarning{
-    /* position: absolute;
-    z-index: 99999; */
+    position: absolute;
+    z-index: 99999;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     text-shadow: 0 0 10px var(--colorDarker);
     background-color: var(--colorMedium);    
@@ -111,7 +152,9 @@
     color: var(--colorWhitish); 
     transform: scale(150%) rotate(-5deg);
     transition: 0.2s ease-in-out;
-}
+} */
+
+
 
 .extraLink{ 
     @media screen and (max-width: 980px){
@@ -186,8 +229,8 @@
 
 #introBanner{
     font-size: 30px;
-    background-color: var(--colorMain);
-    border: 0.8vw solid var(--colorMain);
+    background-color: var(--colorMainGame);
+    border: 0.8vw solid var(--colorMainGame);
     /* background: var(--colorMainGradient);
     padding: 0.85vw; */
     width: 48vw;
@@ -259,10 +302,10 @@
 #infoBanner{
     padding-top: 35px;
     padding-inline: 20px;
-    color: var(--colorMain);
+    color: var(--colorMainGame);
     font-size: 16px;
-    background-color: var(--colorLighter);
-    border: 0.2vw solid var(--colorLighter);
+    background-color: var(--colorLighterBG);
+    border: 0.2vw solid var(--colorLighterBG);
     text-align: center;
     margin-inline: 3%;
     border-radius: 20px;  
@@ -282,7 +325,7 @@
 
 .infoBtn{
     text-align: center;
-    background-color: var(--colorMedium);    
+    background-color: var(--colorException);    
     border: 4px solid var(--colorMain);
     box-shadow:0 0 0 .1vw var(--colorLight) , 0 0 0 .3vw var(--colorLightest);
     height: 16vh;
@@ -425,6 +468,14 @@
     }    
 }
 
+#darkBtn{
+    display:none;
+}
+#lightBtn{
+    display:inline-block;
+}
+
+
 /* .gbGrid{
     font-size: 12px;
     display: grid;
@@ -556,7 +607,8 @@ body{
     /* margin-top: 5%;  */
     margin-top: 1.8%;
     border: 0.9vw solid var(--colorMainGame);
-    box-shadow:0 0 0 .1vw var(--colorLight) , 0 0 0 .35vw var(--colorMediumDark), 0 0 0 .6vw var(--colorLightest), 0 0 20px 1vw var(--colorLighter), 0 0 0 .5vw var(--colorMedium) inset, 0 0 10px .8vw  var(--colorAccentLight) inset, 0 0 50px 1.5vw var(--colorGameGlow) inset;
+    /* box-shadow:0 0 0 .1vw var(--colorLight) , 0 0 0 .35vw var(--colorMediumDark), 0 0 0 .6vw var(--colorLightest), 0 0 20px 1vw var(--colorLighter), 0 0 0 .5vw var(--colorMedium) inset, 0 0 10px .8vw  var(--colorAccentLight) inset, 0 0 50px 1.5vw var(--colorGameGlow) inset; */
+    box-shadow:0 0 0 .1vw var(--colorGameLight) , 0 0 0 .35vw var(--colorGameDark), 0 0 0 .6vw var(--colorGameLight), 0 0 20px 1vw var(--colorGameLight), 0 0 0 .5vw var(--colorGameMedium) inset, 0 0 10px .8vw  var(--colorAccentException) inset, 0 0 50px 1.5vw var(--colorGameGlow) inset;
     background-color: var(--colorGameBG); 
     border-radius: 50px;
     border-inline-width: 10vw;
@@ -1378,7 +1430,7 @@ body{
     background-color: var(--colorWhite);
     border-radius: 50%;
     border: 3px solid var(--colorMain);
-    box-shadow: 0 0 20px var(--colorMain), 0 0 10px var(--colorAccentMedium) inset;
+    box-shadow: 0 0 20px var(--colorLighter), 0 0 10px var(--colorAccentBunny) inset;
     height: 75px;
     width: 45px;
     border-radius: 50% 50% 0 0;
@@ -1389,7 +1441,7 @@ body{
 }
 .meDiv:hover >  #meEar{
     margin-top: -25px;    
-    box-shadow: 0 0 5px var(--colorMain), 0 0 10px var(--colorAccentMedium) inset;
+    box-shadow: 0 0 5px var(--colorMain), 0 0 10px var(--colorAccentBunny) inset;
 }
 /* #meEar.left{
     border-radius: 50% 50% 0 0;
@@ -1431,7 +1483,7 @@ body{
     background-color: var(--colorMain); 
     border-radius: 0 0 50% 50%;
     border: 3px solid;
-    border-color:transparent  transparent var(--colorMain) transparent;
+    border-color:transparent  transparent var(--colorLighter) transparent;
     /* box-shadow: 0 5px 0 var(--colorMain), 0 0 5px #fffbfd inset;  */
     /* box-shadow: 0 0 20px var(--colorMain), 0 0 5px #fffbfd inset; * */
     height: 30px;
@@ -1449,27 +1501,6 @@ body{
     transform: scaleY(100%);
     transition: 0.2s ease;
 }
-/* #meEye{
-    background-color: white; 
-    border-color: var(--colorMain);
-    box-shadow: 0 5px 0 var(--colorMain), 0 0 5px #fffbfd inset; 
-    border: 3px solid;
-    border-radius: 50%;
-    transform: scale(90%);
-    transition: 0.2s ease;
-    height: 30px;
-    width: 30px;
-    margin-top: -36px;
-}
-.meDiv:hover > #meEye{
-    background-color: var(--colorMain); 
-    border-color: var(--colorMain);
-    box-shadow: 0 0 0 rgba(216, 112, 147, 0), 0 0 0 transparent inset; 
-    border: 3px solid;
-    border-radius: 50%;
-    transform: scale(100%);
-    transition: 0.2s ease;
-} */
 #meEye.left{
     margin-top: -96px;
     margin-left: 20px;
@@ -1503,7 +1534,7 @@ body{
     border-radius: 50%;
     border: 3px solid var(--colorMain);
     /* box-shadow: 0 0 20px var(--colorMain), 0 0 5px #fffbfd inset; */
-    box-shadow: 0 0 20px var(--colorMain), 0 0 15px var(--colorAccentMedium) inset;
+    box-shadow: 0 0 20px var(--colorMain), 0 0 15px var(--colorAccentBunny) inset;
     height: 170px;
     width: 170px;
     /* margin-top: 61px; */
@@ -1511,7 +1542,7 @@ body{
     /* margin-left: 12px; */
 }
 .meDiv:hover >  #gridPage.meBtn{
-    box-shadow: 0 0 5px var(--colorMain), 0 0 15px var(--colorAccentMedium) inset;
+    box-shadow: 0 0 5px var(--colorMain), 0 0 15px var(--colorAccentBunny) inset;
     margin-top: 67px;
     transition: 0.2s ease-in-out;
 }
@@ -1685,45 +1716,23 @@ a:visited{
 }   */
 
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
 
-    /* :root{
-        --colorWhite: #fdfffe;
-        --colorWhitish: #ffdee7;
-        --colorLightest: #94dbae;
-        --colorLighter: #213924;
-        --colorLight: #f9bccf;
-        --colorMediumLight: rgb(49, 82, 66);
-        --colorMedium: rgb(154, 255, 176);
-        --colorMediumDarkish: rgb(239, 149, 178);
+    :root{        
         --colorMain: #a04c67;
-        --colorMediumDark: #733250;
-        --colorMediumDarker: #2d3a29;
-        --colorDark: #1b321e;
-        --colorDarker: #321b22;
-        --colorBlackish: #1b321e;
-        --colorBlack: #040c00;
-
-        --colorAccentWhite: #fff6f9;
-        --colorAccentLighter: #ffeaf1;
-        --colorAccentLight: #ae5f79;
-        --colorAccentMedium: #ceffd9;
-        --colorAccent: #ffa7c4;
-
-        --colorSelection: #d3ffbf;
-
-        --colorMainGame: #88c99e;
-        --colorGameGlow: #1b321e;
-        --colorGameBG: rgb(49, 82, 66);
-        
-        --colorWhiteBG: #fdfffe;
-        --colorLighterBG: #213924;
-        --colorLightBG: #1b321e;
+        --colorAccent: #ffdaec;
+        --colorAccentException: #1b321e;
+        --colorMainGame: #4f8661;
+        --colorGameGlow: oklch(from var(--colorMainGame) calc(l - 0.6) c h);
+        --colorGameBG: #315242;
+        --colorLightBG: oklch(from var(--colorMainGame) calc(l - 0.23) c h);
+        --colorLighterBG: oklch(from var(--colorLightBG) calc(l + 0.03) c h);
     }
 
     * {
-        cursor: url('https://cdn.cursors-4u.net/css-previews/cute-bunny-in-the-rain-cfe3f4af-css.webp') 0 0, auto !important; /* Cute Bunny In The Rain - https://www.cursors-4u.com/cursor/nat317 
-    } */
+        cursor: url('https://cdn.cursors-4u.net/css-previews/cute-bunny-in-the-rain-cfe3f4af-css.webp') 0 0, auto !important;  */
+        /* Cute Bunny In The Rain - https://www.cursors-4u.com/cursor/nat317 */
+    /* }
 
     #lightBtn{
         display:inline-block;
@@ -1736,7 +1745,7 @@ a:visited{
         #lightBtn{
             display:none;
         }        
-    }
+    } */
     /*.gameDiv{
         border: 1vw solid var(--colorMain);
         box-shadow:0 0 0 .1vw var(--colorLight) , 0 0 0 .35vw var(--colorMediumDark), 0 0 0 .6vw var(--colorLightest), 0 0 20px 1vw var(--colorLighter), 0 0 0 .5vw var(--colorMedium) inset, 0 0 10px .8vw  var(--colorAccentLight) inset, 0 0 50px 1.5vw var(--colorLightest) inset; 
@@ -1817,45 +1826,55 @@ a:visited{
         border-color: #99b0a4;
     } */
     
-}
+/* }
 @media (prefers-color-scheme: light) {
     :root{
         --colorWhite: #fffafc;
         --colorWhitish: #ffebf4;
-        --colorLightest: rgb(255, 215, 232);
-        --colorLighter: #ffc4da;
-        --colorLight: #ffb9d9;
-        --colorMediumLight: rgb(227, 168, 187);
-        --colorMedium: rgb(255, 158, 198);
+        --colorLightest: oklch(from var(--colorLight) calc(l + 1) c h);
+        --colorLighter: oklch(from var(--colorLight) calc(l + 0.03) c h);
+        --colorLight: oklch(from var(--colorMain) calc(l + 0.23) c h);
+        --colorMediumLight: color-mix(in oklab, oklch(from var(--colorMain) calc(l + 0.5) c h), var(--colorDark) 20%);
+        --colorMedium: oklch(from var(--colorMain) calc(l + 0.1) c h);
         --colorMediumDarkish: rgb(255, 142, 180);
-        --colorMain: palevioletred;
-        --colorMediumDark: rgb(208, 81, 119);
-        --colorMediumDarker: rgb(163, 68, 100);
-        --colorDark: rgb(156, 52, 87);
-        --colorDarker: #530c24;
+        --colorMain: var(--colorMainGame);
+        --colorMediumDark: oklch(from var(--colorMain) calc(l - 0.05) c h);
+        --colorMediumDarker: oklch(from var(--colorMain) calc(l - 0.15) c h);
+        --colorDark: oklch(from var(--colorMain) calc(l - 0.3) c h);
+        --colorDarker: oklch(from var(--colorMain) calc(l - 0.4) c h);
         --colorBlackish: rgb(47, 30, 40);
         --colorBlack: #0d0004;
 
-        --colorAccentWhite: aliceblue;
-        --colorAccentLighter: rgb(213, 252, 255);
-        --colorAccentLight: rgb(203, 246, 255);
-        --colorAccentMedium: #a9fbff;
-        --colorAccent: #7cffe0;        
+        --colorAccentWhite:  oklch(from var(--colorAccentLighter) calc(l + 1) c h);
+        --colorAccentLighter: oklch(from var(--colorAccentLight) calc(l + 1) c h);
+        --colorAccentLight: oklch(from var(--colorAccentMedium) calc(l + 1) c h);
+        --colorAccentMedium: var(--colorAccentException);
+        --colorAccent: #7cffe0;
 
-        --colorSelection: #7cffe0;
+        --colorSelection: var(--colorAccent);
+
+        --colorMainGradient: linear-gradient(180deg,rgba(216, 112, 147, 1) 39%, rgba(199, 91, 127, 1) 63%, rgba(184, 61, 112, 1) 86%, rgba(209, 84, 144, 1) 100%);
+
+        --colorGameLight: oklch(from var(--colorMainGame) calc(l + 0.5) c h);
+        --colorGameMedium:  oklch(from var(--colorMainGame) calc(l + 0.15) c h);
+        --colorMainGame: #db7093;
+        --colorGameDark:  oklch(from var(--colorMainGame) calc(l - 0.2) c h);
+        --colorGameGlow: oklch(from var(--colorMainGame) calc(l + 1) c h);
+        --colorGameBG: var(--colorWhite);
         
-        --colorMainGame: palevioletred;
-        --colorGameGlow: rgb(255, 215, 232);
-        --colorGameBG: #fffafc;
-        
+        --colorException:  rgb(255, 158, 198);
+        --colorAccentBunny: #a9fbff;
+        --colorAccentException: oklch(from var(--colorAccent) calc(l + 1) c h); 
+
         --colorWhiteBG: #fffafc;
-        --colorLighterBG: #ffc4da;
-        --colorLightBG: #ffb9d9;
+        --colorLighterBG: var(--colorLighter);
+        --colorLightBG: var(--colorLight);
     }
 
     * {
-        cursor: url('https://cdn.cursors-4u.net/previews/white-cat-s-paw-ef5d1f14-32.webp') 32 32, auto !important;  /* White Cat's Paw - https://www.cursors-4u.com/cursor/nat260 */
-    }
+        cursor: url('https://cdn.cursors-4u.net/previews/white-cat-s-paw-ef5d1f14-32.webp') 32 32, auto !important; */
+         /* White Cat's Paw - https://www.cursors-4u.com/cursor/nat260 */
+    /* }
 
     #lightBtn{
         display:none;
@@ -1868,7 +1887,7 @@ a:visited{
         #darkBtn{
             display:none;
         }        
-    }
+    } */
 
     /* body{
         color:var(--colorWhite);
@@ -1879,5 +1898,5 @@ a:visited{
     }
     a:visited{
         color: #96053f;
-    }*/
-}
+    }
+}*/

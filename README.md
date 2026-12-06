@@ -79,9 +79,9 @@ Practice Web Design and JS.
         - [ ] Introduction
             - [x] Github Page
             - [ ] Basic Credentials  <!-- mention CS Degree (?) -->
-            - [ ] Projects
-                - [ ] Games
-                - [ ] Widgets
+            - [x] Projects
+                - [x] Games
+                - [x] Aplications
         - [ ] \(Optional) Learn HTML, CSS, JS
                 - [ ] HTML
                 - [ ] CSS

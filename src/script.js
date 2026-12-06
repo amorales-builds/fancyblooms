@@ -141,9 +141,35 @@ document.getElementById("downBtn").addEventListener('click', async () => {
     selectLeft()
 })
 
-// document.getElementById("lightBtn").addEventListener('click', async () => {   
-    
-// })
+let darkC = true;
+
+document.getElementById("lightBtn").addEventListener('click', async () => {   
+    if (darkC == true){
+        document.querySelector(':root').style.setProperty('--colorMain', '#a04c67');
+        document.querySelector(':root').style.setProperty('--colorAccent', '#ffdaec');
+        document.querySelector(':root').style.setProperty('--colorAccentException', '#1b321e');
+        document.querySelector(':root').style.setProperty('--colorMainGame', '#4f8661');
+        document.querySelector(':root').style.setProperty('--colorGameGlow', 'oklch(from var(--colorMainGame) calc(l - 0.6) c h)');
+        document.querySelector(':root').style.setProperty('--colorGameBG', '#315242');
+        document.querySelector(':root').style.setProperty('--colorLightBG', 'oklch(from var(--colorMainGame) calc(l - 0.23) c h)');
+        document.querySelector(':root').style.setProperty('--colorLighterBG', 'oklch(from var(--colorLightBG) calc(l + 0.03) c h)');
+        darkC = false;
+        // document.getElementById("lightBtn").style.display = "inline-block"; 
+        // document.getElementById("darkBtn").style.display = "none"; 
+    }else{
+        document.querySelector(':root').style.setProperty('--colorMain', '');
+        document.querySelector(':root').style.setProperty('--colorAccent', '');
+        document.querySelector(':root').style.setProperty('--colorAccentException', '');
+        document.querySelector(':root').style.setProperty('--colorMainGame', '');
+        document.querySelector(':root').style.setProperty('--colorGameGlow', '');
+        document.querySelector(':root').style.setProperty('--colorGameBG', '');
+        document.querySelector(':root').style.setProperty('--colorLightBG', '');
+        document.querySelector(':root').style.setProperty('--colorLighterBG', '');
+        // document.getElementById("lightBtn").style.display = "none"; 
+        // document.getElementById("darkBtn").style.display = "inline-block"; 
+        darkC = true;
+    }
+})
 
 // let popUp = true;
 

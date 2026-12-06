@@ -22,15 +22,15 @@
     <div class="pContent">
       <!-- <h1>Welcome to my Programming Niche!</h1> -->
       <hr class="extraLink">
-      <p id="githubLink">Want to smell my code? Check <a href="https://github.com/amorales-builds/fancyblooms" target="_blank">fancyblooms</a> on github!</p>
+      <p id="githubLink">Want to smell my code? Check <a target="_blank" href="https://github.com/amorales-builds/fancyblooms">fancyblooms</a> on github!</p>
       <!-- <embed style="position: absolute; scale: 35%; margin-left:-3%; margin-top: -1%;" src="https://media0.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eWV5OTg2OXh6ZmU3bmo3Nnp3b3UybjR3aW95Zmhzc25namVvaDNnaCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/ihvsgZAfTfinA5q3Ie/200.webp"></embed>
       <embed style="position: absolute; scale: 35%; margin-left:-3%; margin-top: -1%;" src="https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bDVrc3Z3aDd3d2tjcWYzOHFiM3d6OTVjdzd4aWpsMTBrdHhicDh4dCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/xpEDbojxUPAsJ77xFS/giphy.webp"></embed> -->
       <div class="programmingGrid">
         <div id="resourcesWebsites" class="stuffContainer">
-          <p class="linkTopic">Resources:</p>
-          <div class="linkGrid">
+          <p id="resourcesTopic" class="linkTopic">Resources:</p>
+          <div id="resourcesLink" class="linkGrid">
             <div class="linkContainer">
-              <p>Design &#9660;</p>
+              <div onclick="whichResources(0)"><p>Design &#9660;</p></div>
               <div id="designLinks">
                 <p class="linkDesc"><a target="_blank" href="https://fonts.google.com/">Google Fonts</a> &larr; free fonts and icons from Google</p>
                 <p class="linkDesc"><a target="_blank" href="https://giphy.com/">Giphy</a> &larr; so many gifs !</p>
@@ -41,7 +41,7 @@
               </div>
             </div>
             <div class="linkContainer">
-              <p>Coding &#9660;</p>
+              <div onclick="whichResources(1)"><p>Coding &#9660;</p></div>
               <div id="codingLinks">
                 <p class="linkDesc"><a target="_blank" href="https://developer.mozilla.org/">MDN dev</a> &larr; mozilla resources for devs</p>
                 <p class="linkDesc"><a target="_blank" href="https://www.w3schools.com/">W3Schools</a> &larr; the classic coding learning site</p>
@@ -49,7 +49,7 @@
               </div>
             </div>
             <div class="linkContainer">
-              <p>Services &#9660;</p>
+              <div onclick="whichResources(2)" style="width:100%"><p>Services &#9660;</p></div>
               <div id="servicesLinks">
                 <p class="linkDesc"><a target="_blank" href="https://atabook.org/">Atabook.org</a> &larr; guestbook service for static websites</p>
                 <p class="linkDesc"><a target="_blank" href="https://formsubmit.co/">Formsubmit.co</a> &larr; static form information gets sent to your email</p>
@@ -57,6 +57,32 @@
             </div>
           </div>
         </div>   
+        <div  class="stuffContainer">
+          <p id="projectsTopic" class="linkTopic">Projects:</p>
+          <div id="projectsLink" class="linkGrid">
+            <div class="linkContainer">
+              <div onclick="whichResources(3)" style="width:100%"><p>Websites &#9660;</p></div>
+              <div id="websiteLinks">
+                <p class="linkDesc"><a target="_blank" href="https://fancyblooms.neocities.org/">fancyblooms</a> &larr; this website !</p>
+                <!-- <p class="linkDesc"><a target="_blank" href="https://fonts.google.com/">Google Fonts</a> &larr; free fonts and icons from Google</p> -->
+              </div>
+            </div>
+            <div class="linkContainer">
+              <div onclick="whichResources(4)" style="width:100%"><p>Games &#9660;</p></div>
+              <div id="gameLinks">
+                <p class="linkDesc"><a target="_blank">???</a> &larr; coming soon ?</p>
+                <!-- <p class="linkDesc"><a target="_blank" href="https://developer.mozilla.org/">MDN dev</a> &larr; mozilla resources for devs</p> -->
+              </div>
+            </div>
+            <div class="linkContainer">
+              <div onclick="whichResources(5)" style="width:100%"><p>Aplications &#9660;</p></div>
+              <div id="appLinks">
+                <p class="linkDesc"><a target="_blank" href="https://github.com/amorales-builds/writingBuddy">Writing Buddy</a> &larr; writing companion for anyone that needs goals to write. (github link)</p>
+                <!-- <p class="linkDesc"><a target="_blank" href="https://atabook.org/">Atabook.org</a> &larr; guestbook service for static websites</p> -->
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     
     <script src="/src/programmingScript.js"></script>
