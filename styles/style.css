@@ -473,6 +473,9 @@
 }
 #lightBtn{
     display:inline-block;
+    @media screen and (max-width: 820px){
+        display:none;
+    }
 }
 
 
@@ -1343,7 +1346,7 @@ body{
     box-shadow: 8px -8px 0  rgb(2, 37, 24), 0 1px 25px #51ffd6b1 inset; 
     border: 10px solid rgb(135, 240, 184);*/
     border: 10px solid;
-    color: var(--colorAccentWhite); 
+    color: var(--colorWhite); 
     border-color: var(--colorMain) var(--colorMain) var(--colorMain) var(--colorMediumLight);
     box-shadow: 8px -8px 0 var(--colorMediumDarker), 0 0 30px var(--colorAccentMedium), 0 0 25px var(--colorMediumDark) inset;
     border-radius: 25px;

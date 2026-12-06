@@ -4,18 +4,6 @@ const files = [
     ["hospital", "Grigory Ivanov", "/docs/collabs/jih_aa0001_strangeHappenings.txt"], //2026.nov.21
 ];
 
-//personalWorks
-const shorts = [
-    ["/docs/stories/nothingYet.txt", "Nothing Yet"],
-    // ["/docs/stories/jihaa0001_strangeHappenings.txt", "Strange Happenings"]
-];
-const poetry = [
-    ["/docs/stories/nothingYet.txt", "Nothing Yet"]
-];
-const novels = [
-    ["/docs/stories/nothingYet.txt", "Nothing Yet"]
-];
-
 
 async function navFiles(index = 0, filterChoice = 0, subChoice = 0, isAll = true) {
 
@@ -120,6 +108,21 @@ async function navFiles(index = 0, filterChoice = 0, subChoice = 0, isAll = true
     if (index < files.length - 1) document.getElementById("nextFile").onclick = () => navFiles(index + 1, filterChoice, subChoice, isAll);
     
     if (index < files.length - 1) document.getElementById("lastFile").onclick = () => navFiles(chosenFiles.length - 1, filterChoice, subChoice, isAll);
+    
+    document.getElementById("randomFiles").onclick = () => {
+
+        let maxF = chosenFiles.length - 1;
+
+        if (maxF < 0) return;
+
+        let rand = Math.floor(Math.random() * (maxF + 1));
+        
+        if (index != rand){
+            navFiles(rand, filterChoice, subChoice, isAll);
+            // alert(rand);
+        }
+
+    };
 }
 
 // files.forEach((file, index) => {
@@ -139,25 +142,53 @@ function noFiles(){
 
 ////////////////////////
 
+//personalWorks
+const shorts = [
+    ["/docs/stories/nothingYet.txt", "Nothing Yet","xx/xx/xx"],
+    // ["/docs/stories/shorts/giraffe.txt", "Giraffe","12/07/22"],
+];
+const poetry = [
+    // ["/docs/stories/nothingYet.txt", "Nothing Yet", "xx/xx/xx"],
+    ["/docs/stories/poetry/addiction.txt", "Addiction", "05/19/25"],
+    ["/docs/stories/poetry/metalBirds.txt", "Metal Birds", "08/08/24"],
+    ["/docs/stories/poetry/twoWorlds.txt", "Two Worlds", "11/29/23"],
+    ["/docs/stories/poetry/coffeeColoredEyes.txt", "Coffee Colored Eyes", "18/04/22"],
+    ["/docs/stories/poetry/toLove.txt", "To Love", "18/04/22"],
+    ["/docs/stories/poetry/sun.txt", "Sun", "31/03/21"],
+    ["/docs/stories/poetry/theGlassLady.txt", "The Glass Lady", "17/03/21"],
+];
+const novels = [
+    ["/docs/stories/nothingYet.txt", "Nothing Yet", "xx/xx/xx"]
+];
+
 
 async function navStories(index = 0, whichStory = 0) {
 
     switch(whichStory){
         case 0:            
             stories = shorts;
+            document.getElementById("myStories").style.lineHeight = ""; 
+            document.getElementById("myStories").style.padding = ""; 
+            document.getElementById("myStories").style.textAlign = ""; 
             break;
         case 1:            
             stories = poetry;
+            // document.getElementById("myStories").style.padding = "8vh 0 1vh"; 
+            document.getElementById("myStories").style.textAlign = "center"; 
+            document.getElementById("myStories").style.lineHeight = "2"; 
             break;
         case 2:            
             stories = novels;
+            document.getElementById("myStories").style.lineHeight = ""; 
+            document.getElementById("myStories").style.padding = ""; 
+            document.getElementById("myStories").style.textAlign = ""; 
             break;
     }
 
     
     const content = document.getElementById("myStories");
 
-    const [path, title] = stories[index];
+    const [path, title, date] = stories[index];
     const response = await fetch(path);
     const text = await response.text();
 
@@ -166,6 +197,7 @@ async function navStories(index = 0, whichStory = 0) {
     } else{        
         content.innerText = text;  
         document.getElementById("storyTitle").textContent = title;  
+        document.getElementById("storyDate").textContent = date;  
     }
 }
 
@@ -229,6 +261,7 @@ function pWorksFont() {
     document.getElementById("storyBody").style.fontFamily = "Metamorphous";    
     document.getElementById("contentTopic").style.display = "none";
     document.getElementById("storyTitle").style.display = "block";
+    document.getElementById("storyDate").style.display = "block";
 
     //elements
     document.getElementById("collaborativeWorks").style.display = "none"; 
@@ -242,7 +275,7 @@ function pWorksFont() {
     document.getElementById("myStories").style.display = "block"; 
     // document.getElementById("myStoriesContent").style.display = "block";     
     if (window.innerWidth > 820){
-        document.getElementById("contentMatter").style.minHeight = "75vh"; 
+        document.getElementById("contentMatter").style.minHeight = "fit-content"; 
         // document.getElementById("contentMatter").style.height = "fit-content"; 
         document.getElementById("contentMatter").style.width = "50vw"; 
         document.getElementById("contentMatter").style.marginBottom = "4vw"; 
@@ -305,10 +338,12 @@ document.getElementById("expandStories").addEventListener('click', async () => {
         document.getElementById("contentMatter").style.width = "78vw"; 
         document.getElementById("contentMatter").style.fontSize = "22px"; 
         document.getElementById("expandStories").textContent = "><";
+        document.getElementById("myStories").style.padding = "0.5vh 7vw 2vh"; 
     }else{
         document.getElementById("contentMatter").style.width = "50vw"; 
         document.getElementById("contentMatter").style.fontSize = ""; 
         document.getElementById("expandStories").textContent = "<>";
+        document.getElementById("myStories").style.padding = ""; 
     }
 })
 

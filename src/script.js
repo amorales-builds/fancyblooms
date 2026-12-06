@@ -148,9 +148,11 @@ document.getElementById("lightBtn").addEventListener('click', async () => {
         document.querySelector(':root').style.setProperty('--colorMain', '#a04c67');
         document.querySelector(':root').style.setProperty('--colorAccent', '#ffdaec');
         document.querySelector(':root').style.setProperty('--colorAccentException', '#1b321e');
-        document.querySelector(':root').style.setProperty('--colorMainGame', '#4f8661');
+        // document.querySelector(':root').style.setProperty('--colorMainGame', '#4f8661');
+        document.querySelector(':root').style.setProperty('--colorMainGame', '#a04c67');
         document.querySelector(':root').style.setProperty('--colorGameGlow', 'oklch(from var(--colorMainGame) calc(l - 0.6) c h)');
-        document.querySelector(':root').style.setProperty('--colorGameBG', '#315242');
+        // document.querySelector(':root').style.setProperty('--colorGameBG', '#315242');
+        document.querySelector(':root').style.setProperty('--colorGameBG', '#300e18');
         document.querySelector(':root').style.setProperty('--colorLightBG', 'oklch(from var(--colorMainGame) calc(l - 0.23) c h)');
         document.querySelector(':root').style.setProperty('--colorLighterBG', 'oklch(from var(--colorLightBG) calc(l + 0.03) c h)');
         darkC = false;
