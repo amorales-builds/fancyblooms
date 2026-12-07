@@ -26,7 +26,7 @@
       <div id="compartment" class="options">
         <button id="communityBtn" onclick="collabFont()">Community Fiction</button>
         <button id="pWorksBtn" onclick="pWorksFont()">Personal Works</button>
-        <!-- <button id="reviewsBtn" onclick="reviewsFont()">Media Reviews</button> -->
+        <button id="reviewsBtn" onclick="reviewsFont()">Media Reviews</button>
         <button id="artComicsBtn" onclick="artComics()">Art Comics</button>
       </div>
       <div id="contentMatter" class="community">
@@ -149,7 +149,7 @@
 
         </div>
         
-        <p id="storyDate" style="display: none">date</p>
+        <p id="storyDate" style="display: none"></p>
         <p id="myStories" style="display: none"></p>
 
         <div id="navButtonsColab">
@@ -171,10 +171,61 @@
           <p  id="createReportBtn" class="storiesNavBtn" style="text-align: end;">CREATE REPORT</p>
         </div>        
         <button id="communityBtnMobile" onclick="collabFont()">Community Fiction</button>
+
+        <!-- /////////////////////////////////////////////////////////////////////////////////////// -->
+
+        <div id="mediaReviews" style="display: none;">
+          <div id="mediaChoices">
+            <div id="bookBtn">
+              <button class="mediaBtn" style="background-image: url(https://media4.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YzdoMDQyamZhMXRpeHNlcDZwd3ZrZnY2NDd2ODIxNWN2Y3A0b2drbSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/49rT83vImGrmKkMiMg/giphy.webp);" onclick="mediaSection(0);">Books</button>
+              <p class="mediaBtnText" style="margin-top: -2vh;">Books</p>
+            </div>
+            <div id="movieBtn">
+              <button class="mediaBtn" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmpoanVzODQ2NXpnaXJ5dHZiMXc3NXhhMm0zMnh6cWp5OWNnamQ4ayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/HSzEKkRNHUQQrmVA5V/giphy.webp);" onclick="mediaSection(1);">Movies</button>
+              <p class="mediaBtnText">Movies</p>
+            </div>
+            <div id="musicalBtn">
+              <button class="mediaBtn" style="background-image: url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmJid2Q1MG5pejE2dHA5dHpiZzJhbjZiNnU0dW14cW10cGMzeDNjaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/l1TSG7JPiiKAwbR8px/giphy.webp);" onclick="mediaSection(2);">Musicals</button>
+              <p class="mediaBtnText">Musicals</p>
+            </div>
+            <div id="comicsBtn">
+              <button class="mediaBtn" style="background-image: url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWZ4dmZoODJvNWpzaXl2ZHk2dXZrajBxY2I4YTU1NGowNGplYWZweiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/pL8MgnJN9OyWIAeF8P/giphy.webp);" onclick="mediaSection(3);">Comics</button>
+              <p class="mediaBtnText" style="margin-top: 0.5vh;">Comics</p>
+            </div>
+            <div id="gameBtn">
+              <button class="mediaBtn" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YmM1eWNjNnBrNXF5NTNoNzQ5dWxpejBmY3dxOHlobGFzZTZueWhiaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/jgbx0QNbTZPQDbsxSx/200.webp);" onclick="mediaSection(4);">Games</button>
+              <p class="mediaBtnText">Games</p>
+            </div>
+            <div id="showBtn">
+              <button class="mediaBtn" style="background-image: url(https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGkxeDdkOHR6NjQwZTNoYmFyaW0wN3VvcmRyZDV6enFraml2NHZmZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/E187hGSW3GK7iV75ty/giphy.gif);" onclick="mediaSection(5);">Shows</button>
+              <p class="mediaBtnText">Shows</p>
+            </div>
+          </div>
+        </div>
+
         <button id="topPage" style="display: none; justify-self: center;">Top</button>
+        
       </div>
       
       <div id="optionContent" class="communityMap">
+
+        <div id="mediaOptions" style="display: none;">
+          <div style="display: grid; grid-template-columns: auto; grid-template-rows: auto 67.5vh auto;">
+            <p id="mediaOptionChoice" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cm9rZG0zM2w1MnUzc3I0dnlubDM2eGQxaDN2aGc5OG5sa2RmNWV3bSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/e5Sm1mk2alacB3DuFZ/giphy.webp);"></p>
+
+            <div id="mediaOptionsContent" style="display: none; grid-template-columns: auto; grid-template-rows: auto auto;">      
+              <div>
+                <h2 style="font-size: 14px;">Completed</h2>
+                <div id="reviewLinks" class="contentOverFlow2"></div>  
+              </div> 
+              <div>
+                <h2 style="font-size: 14px;">in Queue</h2>
+                <div id="inQueue" class="contentOverFlow2"></div>  
+              </div>    
+            </div>
+            <button id="backBtnMedia" style="display: none">Back</button>
+          </div>
+        </div>
         
         <div id="colabContent">        
           <h2>Map</h2>

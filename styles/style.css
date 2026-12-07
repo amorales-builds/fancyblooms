@@ -72,10 +72,9 @@
     --colorException:  rgb(255, 158, 198);
     --colorAccentBunny: #a9fbff;
     --colorAccentException: oklch(from var(--colorAccent) calc(l + 1) c h);
-    /* --colorContrast: contrast-color */
 
     --colorWhiteBG: #fffafc;
-    --colorLighterBG: var(--colorLighter);
+    --colorLighterBG:  color-mix(in oklab, var(--colorLighter), #ffc5c1 24%);
     --colorLightBG: var(--colorLight);
 }
 

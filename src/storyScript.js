@@ -213,7 +213,15 @@ function collabFont() {
 
     document.getElementById("storyBody").style.fontFamily = "";
     document.getElementById("contentTopic").style.display = "block";
+    document.getElementById("contentTopic").style.fontFamily = "";
+    document.getElementById("contentTopic").style.fontSize = "";
+    document.getElementById("contentTopic").style.textAlign = "";
+    document.getElementById("contentTopic").style.letterSpacing = "";
+
     document.getElementById("storyTitle").style.display = "none";
+    document.getElementById("storyDate").style.display = "none";
+    document.getElementById("mediaReviews").style.display = "none";
+    document.getElementById("mediaOptions").style.display = "none";
 
     //elements
     document.getElementById("collaborativeWorks").style.display = "block"; 
@@ -231,6 +239,28 @@ function collabFont() {
     document.querySelector(".tabs").style.background = "";
     document.querySelector(".tabs").style.backgroundImage = "";
     document.getElementById("communityBtnMobile").style.display = "none"; 
+    
+    //radius
+    document.querySelectorAll('button').forEach(button => {
+        button.style.borderRadius = "";
+    });
+    
+    document.getElementById("optionContent").style.borderRadius = "";
+    document.getElementById("contentMatter").style.borderRadius = "";
+    document.getElementById("compartment").style.borderRadius = "";
+    
+    document.getElementById("optionContent").style.height = "";
+    document.getElementById("compartment").style.height = "";
+
+    document.getElementById("contentMatter").style.marginRight = "";
+    document.getElementById("contentMatter").style.marginLeft = "";
+
+    document.getElementById("optionContent").style.position = "";
+    document.getElementById("optionContent").style.right = "";
+    
+    document.getElementById("compartment").style.position = "";
+    document.getElementById("compartment").style.left = "";
+
 
     // BG images
     document.getElementById("compartment").style.backgroundImage = ""; 
@@ -262,8 +292,11 @@ function pWorksFont() {
     document.getElementById("contentTopic").style.display = "none";
     document.getElementById("storyTitle").style.display = "block";
     document.getElementById("storyDate").style.display = "block";
+    document.getElementById("mediaReviews").style.display = "none";
+    document.getElementById("mediaOptions").style.display = "none";
 
-    //elements
+    //elements    
+    document.getElementById("topPage").style.marginTop = "0"; 
     document.getElementById("collaborativeWorks").style.display = "none"; 
     document.getElementById("navButtonsColab").style.display = "none"; 
     document.getElementById("colabContent").style.display = "none"; 
@@ -292,6 +325,38 @@ function pWorksFont() {
     document.querySelector(".tabs").style.background = "var(--colorLighter)";
     document.querySelector(".tabs").style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NnN2MDk1dXNkeHE3N2ZjeW44b2ozbW03NDZoaGs3amZmbGUwcHJ3NSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/j4lI50Qjt1YW0ySy6s/100.webp)";
 
+    
+    //radius
+    document.querySelectorAll('button').forEach(button => {
+        button.style.borderRadius = "";
+    });
+    
+    document.getElementById("optionContent").style.borderRadius = "";
+    document.getElementById("contentMatter").style.borderRadius = "";
+    document.getElementById("compartment").style.borderRadius = "";
+    
+    // document.getElementById("contentMatter").style.marginRight = "15vh";
+    // document.getElementById("contentMatter").style.marginLeft = "42vh";
+
+    // document.getElementById("optionContent").style.position = "fixed";
+    // document.getElementById("optionContent").style.right = "2vh";
+
+    // document.getElementById("compartment").style.position = "fixed";
+    // document.getElementById("compartment").style.left = "2vh";
+
+    document.getElementById("optionContent").style.height = "";
+    document.getElementById("compartment").style.height = "";
+
+    document.getElementById("contentMatter").style.marginRight = "";
+    document.getElementById("contentMatter").style.marginLeft = "";
+
+    document.getElementById("optionContent").style.position = "";
+    document.getElementById("optionContent").style.right = "";
+
+    document.getElementById("compartment").style.position = "";
+    document.getElementById("compartment").style.left = "";
+
+
     // BG images
     document.getElementById("compartment").style.backgroundImage = "repeating-linear-gradient(to right, var(--colorLighter) 0, var(--colorLighter) 5px, transparent 5px, transparent 10px), linear-gradient(to bottom, var(--colorMediumLight) 1px, transparent 1px)"; 
     document.getElementById("compartment").style.backgroundSize = " 100% 100%, 100% 25px"; 
@@ -319,15 +384,110 @@ function pWorksFont() {
 }
 function reviewsFont() {
     //text, titles
-    document.getElementById("contentTopic").textContent = "Media reviews";     
+    document.getElementById("contentTopic").textContent = "MEDIA REVIEWS";     
     document.getElementById("contentTitle").textContent = "";  
 
     // BG images
     document.getElementById("storyBody").style.fontFamily = "Sniglet";
-    document.getElementById("contentPdf").style.fontFamily = "Sniglet";  
-    document.getElementById("contentPdf").style.lineHeight = "1.8";  
+
+    document.getElementById("contentTopic").style.display = "block";
+    document.getElementById("contentTopic").style.fontFamily = "Audiowide";
+    document.getElementById("contentTopic").style.fontSize = "26px";
+    document.getElementById("contentTopic").style.textAlign = "center";
+    document.getElementById("contentTopic").style.letterSpacing = "40px";
+
+    document.getElementById("storyTitle").style.display = "none";
+    document.getElementById("storyDate").style.display = "none";
+    document.getElementById("mediaReviews").style.display = "block";
+    document.getElementById("mediaOptions").style.display = "block";
+
+    //elements
+    // document.getElementById("topPage").style.marginTop = "5vh"; 
+    document.getElementById("collaborativeWorks").style.display = "none"; 
+    document.getElementById("navButtonsColab").style.display = "none"; 
+    document.getElementById("colabContent").style.display = "none"; 
+    document.getElementById("contentTitle").style.display = "none"; 
+    document.getElementById("contentMatter").style.minHeight = "84vh"; 
+    document.getElementById("contentMatter").style.height = "fit-content"; 
+    document.getElementById("contentMatter").style.width = ""; 
+    document.getElementById("contentMatter").style.marginBottom = ""; 
+    document.getElementById("myStories").style.display = "none"; 
+    document.getElementById("myStoriesContent").style.display = "none"; 
+    document.getElementById("expandStories").style.display = "none"; 
+    document.getElementById("topPage").style.display = "none"; 
+    document.querySelector(".tabs").style.background = "transparent";
+    document.querySelector(".tabs").style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZXRxaTF3ODRodDZ3dmRjcGxwZ3B5eHc0Nmh3dzdhMHFjMnp6bzVwYSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/8F62ttKOw1FlXLn0QC/giphy.webp)";
+
+    // radius
+    document.querySelectorAll('button').forEach(button => {
+        button.style.borderRadius = "10px";
+    });
+
+    document.getElementById("optionContent").style.borderRadius = "30px";
+    document.getElementById("contentMatter").style.borderRadius = "30px";
+    document.getElementById("compartment").style.borderRadius = "30px";
+    
+    document.getElementById("optionContent").style.height = "84vh";
+    document.getElementById("compartment").style.height = "83.2vh";
+    
+    document.getElementById("contentMatter").style.marginRight = "15.4vh";
+    document.getElementById("contentMatter").style.marginLeft = "13vh";
+
+    document.getElementById("optionContent").style.position = "fixed";
+    document.getElementById("optionContent").style.right = "2vh";
+
+    document.getElementById("compartment").style.position = "fixed";
+    document.getElementById("compartment").style.left = "2vh";
+
+
+    if (window.innerWidth < 820){
+        document.getElementById("contentMatter").style.marginRight = "0";
+        document.getElementById("contentMatter").style.margin = "auto";
+    }
+
+    
+
+    // BG images
+    document.getElementById("compartment").style.backgroundImage = ""; 
+    document.getElementById("compartment").style.backgroundSize = ""; 
+    document.getElementById("optionContent").style.backgroundImage = ""; 
+    document.getElementById("optionContent").style.backgroundSize = ""; 
     
     //root colors
+    // document.querySelector(':root').style.setProperty('--colorWhite', '#fafaff');
+    
+    // document.querySelector(':root').style.setProperty('--colorLight', '#e7e7ff');
+    // document.querySelector(':root').style.setProperty('--colorLighter', '#c4c4ff');
+    // document.querySelector(':root').style.setProperty('--colorMediumLight', '#8f8fdc');
+    // document.querySelector(':root').style.setProperty('--colorLightBG', '#12125a');
+    // document.querySelector(':root').style.setProperty('--colorLighterBG', '#1f1f70');
+    // document.querySelector(':root').style.setProperty('--colorMain', '#8d8deb');
+    // document.querySelector(':root').style.setProperty('--colorMedium', '#6767ce');
+    // document.querySelector(':root').style.setProperty('--colorMediumDark', '#4141a0');
+    // document.querySelector(':root').style.setProperty('--colorDark', '#0c0c45');
+    
+    // document.querySelector(':root').style.setProperty('--colorContent', '#fafaff');   
+    // document.querySelector(':root').style.setProperty('--colorContentText', '#1f1f70');   
+
+    // document.querySelector(':root').style.setProperty('--colorAccent', '#fffaff'); 
+
+    //root colors
+    document.querySelector(':root').style.setProperty('--colorWhite', '#fafffb');
+    
+    document.querySelector(':root').style.setProperty('--colorLight', '#effff7');
+    document.querySelector(':root').style.setProperty('--colorLighter', '#669f83');
+    document.querySelector(':root').style.setProperty('--colorMediumLight', '#d4ffdc');
+    document.querySelector(':root').style.setProperty('--colorLightBG', '#0d3516');
+    document.querySelector(':root').style.setProperty('--colorLighterBG', '#143e1d');
+    document.querySelector(':root').style.setProperty('--colorMain', '#2b684b');
+    document.querySelector(':root').style.setProperty('--colorMedium', '#77be97');
+    document.querySelector(':root').style.setProperty('--colorMediumDark', '#062c15');
+    document.querySelector(':root').style.setProperty('--colorDark', '#22593f');
+    
+    document.querySelector(':root').style.setProperty('--colorContent', '#d4ffe5');   
+    document.querySelector(':root').style.setProperty('--colorContentText', '#0d3520');   
+
+    document.querySelector(':root').style.setProperty('--colorAccent', '#a8c23f');  
 }
 
 
@@ -415,3 +575,138 @@ function artComics(){
     // gallerySelection(2);
     window.location.href = "/public/artPage.html";
 }
+
+function mediaSection(section = 0) {
+    
+    document.getElementById("mediaChoices").style.display = "none";  
+    document.getElementById("mediaOptionsContent").style.display = "grid";  
+    document.getElementById("backBtnMedia").style.display = "block";  
+
+    const mediaOption = document.getElementById("mediaOptionChoice");
+    inQueue.innerHTML = "";
+    reviewLinks.innerHTML = "";
+    var mediaQ;
+    var mediaR;
+
+    switch (section) {
+        case 0: // Books
+            mediaOption.style.backgroundImage = "url(https://media4.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YzdoMDQyamZhMXRpeHNlcDZwd3ZrZnY2NDd2ODIxNWN2Y3A0b2drbSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/49rT83vImGrmKkMiMg/giphy.webp)";
+            mediaQ = bookQ;
+            mediaR = bookR;
+            break;
+
+        case 1: // Movies
+            mediaOption.style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmpoanVzODQ2NXpnaXJ5dHZiMXc3NXhhMm0zMnh6cWp5OWNnamQ4ayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/HSzEKkRNHUQQrmVA5V/giphy.webp)";
+            mediaQ = moviesQ;
+            mediaR = moviesR;
+            break;
+
+        case 2: // Musicals
+            mediaOption.style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmJid2Q1MG5pejE2dHA5dHpiZzJhbjZiNnU0dW14cW10cGMzeDNjaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/l1TSG7JPiiKAwbR8px/giphy.webp)";
+            mediaQ = musicalQ;
+            mediaR = musicalR;
+            break;
+
+        case 3: // Comics
+            mediaOption.style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWZ4dmZoODJvNWpzaXl2ZHk2dXZrajBxY2I4YTU1NGowNGplYWZweiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/pL8MgnJN9OyWIAeF8P/giphy.webp)";
+            mediaQ = comicsQ;
+            mediaR = comicsR;
+            break;
+
+        case 4: // Games
+            mediaOption.style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YmM1eWNjNnBrNXF5NTNoNzQ5dWxpejBmY3dxOHlobGFzZTZueWhiaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/jgbx0QNbTZPQDbsxSx/200.webp)";
+            mediaQ = gameQ;
+            mediaR = gameR;
+            break;
+
+        case 5: // Shows
+            mediaOption.style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGkxeDdkOHR6NjQwZTNoYmFyaW0wN3VvcmRyZDV6enFraml2NHZmZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/E187hGSW3GK7iV75ty/giphy.gif)";
+            mediaQ = showQ;
+            mediaR = showR;
+            break;
+    }
+    
+    mediaQ.forEach((file, i) => {
+        const list = document.createElement("ul");
+
+        list.innerText = `> ${file[0]}`;
+
+        document.getElementById("inQueue").appendChild(list);
+    });
+    mediaR.forEach((file, i) => {
+        const list = document.createElement("ul");
+
+        list.innerText = `> ${file[0]}`;
+
+        document.getElementById("reviewLinks").appendChild(list);
+    });
+}
+
+const bookR = [
+    ["Howl's Moving Castle", "by D.W.Jones"],
+];
+const bookQ = [
+    ["House of Leaves", "by M.Z.Danielewski"],
+    ["Pride and Prejudice", "by J.Austen"],
+    ["There Is No Antimemetics Division", "by qntm"],
+    ["Piranesi", "by S.Clarke"],
+    ["Tales from Earthsea", "by U.K.LeGuin"],
+    ["Animal Farm", "by G.Orwell"], 
+    ["1984", "by G.Orwell"],  
+    ["Crime and Punishment", "by F.Dostoevsky"], 
+    ["The Count of Monte Cristo", "by A.Dumas and A.Maquet"], 
+    ["House of Leaves", "by M.Z.Danielewski"],
+    ["Pride and Prejudice", "by J.Austen"],
+    ["There Is No Antimemetics Division", "by qntm"],
+    ["Piranesi", "by S.Clarke"],
+    ["Animal Farm", "by G.Orwell"], 
+    ["1984", "by G.Orwell"],  
+    ["Crime and Punishment", "by F.Dostoevsky"], 
+    ["The Count of Monte Cristo", "by A.Dumas and A.Maquet"], 
+];
+
+const moviesR = [
+    ["House of Leaves", "by M.Z.Danielewski"],
+];
+const moviesQ = [
+    ["Pride and Prejudice", "by J.Austen"],
+];
+
+const musicalR = [
+    ["There Is No Antimemetics Division", "by qntm"],
+];
+const musicalQ = [
+    ["House of Leaves", "by M.Z.Danielewski"],
+];
+
+const comicsR = [
+    ["Piranesi", "by S.Clarke"],
+];
+const comicsQ = [
+    ["There Is No Antimemetics Division", "by qntm"],
+    ["Piranesi", "by S.Clarke"],
+];
+
+const gameR = [
+    ["1984", "by G.Orwell"],  
+];
+const gameQ = [
+    ["Animal Farm", "by G.Orwell"], 
+    ["1984", "by G.Orwell"],  
+];
+
+const showR = [
+    ["House of Leaves", "by M.Z.Danielewski"],
+];
+const showQ = [
+    ["Crime and Punishment", "by F.Dostoevsky"], 
+    ["The Count of Monte Cristo", "by A.Dumas and A.Maquet"], 
+    ["House of Leaves", "by M.Z.Danielewski"],
+];
+
+document.getElementById("backBtnMedia").addEventListener('click', async () => {     
+    document.getElementById("mediaOptionChoice").style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cm9rZG0zM2w1MnUzc3I0dnlubDM2eGQxaDN2aGc5OG5sa2RmNWV3bSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/e5Sm1mk2alacB3DuFZ/giphy.webp)"; 
+    document.getElementById("mediaChoices").style.display = "grid"; 
+    document.getElementById("mediaOptionsContent").style.display = "none";  
+    document.getElementById("backBtnMedia").style.display = "none";  
+})
