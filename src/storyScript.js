@@ -207,6 +207,9 @@ navStories();
 ////////////////////////////////////
 
 function collabFont() {
+
+    backToAll();
+
     //text, titles
     document.getElementById("contentTopic").textContent = "Juniper Archives";     
     document.getElementById("contentTitle").textContent = "Community Fiction";  
@@ -222,6 +225,7 @@ function collabFont() {
     document.getElementById("storyDate").style.display = "none";
     document.getElementById("mediaReviews").style.display = "none";
     document.getElementById("mediaOptions").style.display = "none";
+    document.getElementById("mediaContent").style.display = "none"; 
 
     //elements
     document.getElementById("collaborativeWorks").style.display = "block"; 
@@ -287,6 +291,10 @@ function collabFont() {
     document.querySelector(':root').style.setProperty('--colorAccent', '');   
 }
 function pWorksFont() {
+
+    backToAll();
+
+
     //text, titles
     document.getElementById("storyBody").style.fontFamily = "Metamorphous";    
     document.getElementById("contentTopic").style.display = "none";
@@ -294,6 +302,7 @@ function pWorksFont() {
     document.getElementById("storyDate").style.display = "block";
     document.getElementById("mediaReviews").style.display = "none";
     document.getElementById("mediaOptions").style.display = "none";
+    document.getElementById("mediaContent").style.display = "none"; 
 
     //elements    
     document.getElementById("topPage").style.marginTop = "0"; 
@@ -383,6 +392,9 @@ function pWorksFont() {
 
 }
 function reviewsFont() {
+
+    backToAll();
+
     //text, titles
     document.getElementById("contentTopic").textContent = "MEDIA REVIEWS";     
     document.getElementById("contentTitle").textContent = "";  
@@ -487,7 +499,7 @@ function reviewsFont() {
     document.querySelector(':root').style.setProperty('--colorContent', '#d4ffe5');   
     document.querySelector(':root').style.setProperty('--colorContentText', '#0d3520');   
 
-    document.querySelector(':root').style.setProperty('--colorAccent', '#a8c23f');  
+    document.querySelector(':root').style.setProperty('--colorAccent', '#59d5da');  
 }
 
 
@@ -510,8 +522,10 @@ document.getElementById("expandStories").addEventListener('click', async () => {
 document.getElementById("topPage").addEventListener('click', async () => { 
     // window.scrollTo(0, 0);
     window.scrollTo({
-        top: 50,
-        left: 60,
+        // top: 50,
+        // left: 60,
+        top: 0,
+        left: 0,
         behavior: 'smooth'
     })
 })
@@ -578,13 +592,22 @@ function artComics(){
 
 function mediaSection(section = 0) {
     
+    // document.getElementById("contentMatter").style.padding = "1vh 0.5vw 7.5vh";
+    document.getElementById("contentMatter").style.marginBottom = "10vh";
+    document.getElementById("topPage").style.marginTop = "12vh"; 
+    document.getElementById("topPage").style.display = "block"; 
+
     document.getElementById("mediaChoices").style.display = "none";  
+    document.getElementById("mediaContent").style.display = "grid";     
     document.getElementById("mediaOptionsContent").style.display = "grid";  
     document.getElementById("backBtnMedia").style.display = "block";  
 
     const mediaOption = document.getElementById("mediaOptionChoice");
     inQueue.innerHTML = "";
     reviewLinks.innerHTML = "";
+    reviewImage.innerHTML = "";
+    queueImage.innerHTML = "";
+
     var mediaQ;
     var mediaR;
 
@@ -632,6 +655,14 @@ function mediaSection(section = 0) {
         list.innerText = `> ${file[0]}`;
 
         document.getElementById("inQueue").appendChild(list);
+
+        const img = document.createElement("img");
+        img.src = file[2];
+        
+        img.className = "rqImg";
+        img.id = `queueImg${i}`;
+
+        document.getElementById("queueImage").appendChild(img);
     });
     mediaR.forEach((file, i) => {
         const list = document.createElement("ul");
@@ -639,74 +670,233 @@ function mediaSection(section = 0) {
         list.innerText = `> ${file[0]}`;
 
         document.getElementById("reviewLinks").appendChild(list);
+
+        const img = document.createElement("img");
+        img.src = file[2];
+        
+        img.className = "rqImg";
+        img.id = `reviewImg${i}`;
+
+        document.getElementById("reviewImage").appendChild(img);
+
     });
 }
 
 const bookR = [
-    ["Howl's Moving Castle", "by D.W.Jones"],
+    ["The Hobbit", "by J.R.R.Tolkien", "https://dauntbooks.co.uk/wp-content/uploads/2021/09/9780261103344.jpg.webp"],
+    ["The Chronicles of Narnia (I-VII)", "by C.S.Lewis", "https://koorong.com/cdn/shop/files/9780008752828_0.webp"],
+    ["Howl's Moving Castle", "by D.W.Jones", "https://d9z6htgewkjtb.cloudfront.net/9780061478789.webp"],
+    ["The Wormling (I-V)", "by J.B.Jenkins and C.Fabry", "https://www.eden.co.uk/images/500/9781414301570.webp"],
+    ["Tulia y la tecla mágica", "by M.Baranda", "https://www.libreriavirgo.com.mx/imagenes/9789702/978970200989.webp"],
+    ["Confidencias de un superhéroe", "by J.Alfonso Sandoval", "https://m.media-amazon.com/images/I/51907FD9J8L._AC_UF1000,1000_QL80_.jpg"],
 ];
 const bookQ = [
-    ["House of Leaves", "by M.Z.Danielewski"],
-    ["Pride and Prejudice", "by J.Austen"],
-    ["There Is No Antimemetics Division", "by qntm"],
-    ["Piranesi", "by S.Clarke"],
-    ["Tales from Earthsea", "by U.K.LeGuin"],
-    ["Animal Farm", "by G.Orwell"], 
-    ["1984", "by G.Orwell"],  
-    ["Crime and Punishment", "by F.Dostoevsky"], 
-    ["The Count of Monte Cristo", "by A.Dumas and A.Maquet"], 
-    ["House of Leaves", "by M.Z.Danielewski"],
-    ["Pride and Prejudice", "by J.Austen"],
-    ["There Is No Antimemetics Division", "by qntm"],
-    ["Piranesi", "by S.Clarke"],
-    ["Animal Farm", "by G.Orwell"], 
-    ["1984", "by G.Orwell"],  
-    ["Crime and Punishment", "by F.Dostoevsky"], 
-    ["The Count of Monte Cristo", "by A.Dumas and A.Maquet"], 
+    ["The Lord of the Rings (I-III)", "by J.R.R.Tolkien", "https://blackwells.co.uk/jacket/200x200/9780261103252.webp"],
+    ["House of Leaves", "by M.Z.Danielewski", "https://blackwells.co.uk/jacket/500x500/9780375703768.webp"],
+    ["The Three-Body Problem (I-III)", "by Cixin L.", "https://www.quickanddirtytips.com/wp-content/uploads/2024/04/Three-body-problem-jpg.webp"],
+    ["Castle in the Air", "by D.W.Jones", "https://d9z6htgewkjtb.cloudfront.net/9780006755302.webp"],
+    ["Pride and Prejudice", "by J.Austen", "https://i0.wp.com/thestorysanctuary.com/wp-content/uploads/2024/05/Pride-Prejudice-jpg.webp?ssl=1"],
+    ["There Is No Antimemetics Division", "by qntm", "https://blackwells.co.uk/jacket/500x500/9780593983751.webp"],
+    ["Piranesi", "by S.Clarke", "https://www.deslegte.com/images/cached/resample/webp/data/uploads/375/600/cms_visual_2191770.jpg_1695530545000_375x600_0.8_p-8c5f12ee74.webp"],
+    ["Tales from Earthsea", "by U.K.LeGuin", "https://blackwells.co.uk/jacket/500x500/9781481465588.webp"],
+    ["Animal Farm", "by G.Orwell", "https://d9z6htgewkjtb.cloudfront.net/9781529978018.webp"], 
+    ["1984", "by G.Orwell", "https://marissasbooks.com/cdn/shop/files/marissasbooksandgifts-9780241969694-1984-37914080641223.webp"],  
+    ["Crime and Punishment", "by F.Dostoevsky", "https://d9z6htgewkjtb.cloudfront.net/9781631495311.webp"], 
+    ["The Count of Monte Cristo", "by A.Dumas and A.Maquet", "https://d9z6htgewkjtb.cloudfront.net/9781667206806.webp"], 
+    ["Project Hail Mary", "by A.Weir", "https://www.dragonsteelbooks.com/cdn/shop/articles/SEOon_Project_1.jpg"],
+    ["The Martian", "by A.Weir", "https://blackwells.co.uk/jacket/500x500/9780804139021.webp"],
+    ["The Hitchhiker's Guide to the Galaxy", "by D.Adams", "https://dauntbooks.co.uk/wp-content/uploads/2021/05/9781529046137.jpg.webp"],
 ];
 
 const moviesR = [
-    ["House of Leaves", "by M.Z.Danielewski"],
+    ["The Lord of the Rings (I-III)", "(2001,2002,2003)", "https://www.thetexastheatre.com/sites/default/files/styles/poster/public/posters/fellowshipofthering.JPG.webp"],
+    ["The Hobbit (I-III)", "(2012-2013-2014)", "https://middleearthtimeline.com/uploads/images/thumbs/800/yHA9Fc37VmpUA5UncTxxo3rTGVA-66eaad7f3a850.webp"],
+    ["Nausicaä", "(1984)", "https://cdn.premiumkino.de/movie/2921/2868ee51a6c39bb67b0095c25a984ef6_w900.webp"],
+    ["Castle in the Sky", "(1986)", "https://posterhubstudio.com/cdn/shop/files/CASTLE-IN-THE-SKY-MAYUMI-TANAKA-1986-REPRO-MOVIE-POSTER-VINTAGE-HQ_6eab37f3.webp"],
+    ["Howl's Moving Castle", "(2004)", "https://icff.ca/wp-content/uploads/2025/03/howls-moving-castle-poster-600x885.webp"],
+    ["The Cat Returns", "(2002)", "https://familyfilmcollection.com/media/FFC-0250.film-poster.d78b34b6.poster.360.webp"],
+    ["Spirited Away", "(2001)", "https://icff.ca/wp-content/uploads/2026/04/Spirited-Away_poster-600x885.webp"],
+    ["Paprika", "(2006)", "https://shop.soggettivagallery.com/wp-content/uploads/Vincent-Aseo-Paprika.webp"],
+    ["Treasure Planet", "(2002)", "https://cdn.retrojunk.com/movie-posters/00fe836e-d71c-4271-bcea-0a6de86fd529.webp"],
+    ["Atlantis: The Lost Empire", "(2001)", "https://www.onderhond.com/thumbs/img/posters/300xauto/atlantis-lost-empire.webp"],
+    ["Murder on the Orient Express", "(2017)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Murder-on-the-Orient-Express-768x1138.webp"],
+    // ["Knives Out (I-III)", "(2019,2022,2025)", "https://myhotposters.com/cdn/shop/files/Wake_Up_Dead_Man_A_Knives_Out_Mystery_359_1024x1024.webp"],
+    ["Interstellar", "(2014)", "https://cdn.etiketti.app/niagara/poster/interstellar_1781694111403.webp"],
+    ["Project Hail Mary", "(2026)", "https://anklerpundits.com/wp-content/uploads/2026/09/project_hail_mary.webp"],
+    ["Annihilation", "(2018)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Annihilation-jpg.webp"],
+    ["The Endless", "(2017)", "https://media.upflix.pl/renditions/79714/v0/poster_detail@1.webp"],
+    ["D&D: Honor Among Thieves", "(2003)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Dungeons-Dragons-Honor-Among-Thieves-jpeg.webp"],
+    ["The Thing", "(1982)", "https://img.podpage.com/hlPyWhMoFSfyLjSxLP7SAsneXanVhIeLaHdrh7H1PuI/rs:fit:960:0:1/dpr:1/q:75/aHR0cHM6Ly9tZWRpYS5wb2RwYWdlLmNvbS9wb2RjYXN0cy8xMzMyNTY2MDQ5MjYzNy90aW55bWNlLzBjNGQ5MDk3LWU3ZTctNDIzZi1iMDU2LTMxZGQ4NWEwMWExZi5qcGc.webp"],
+    ["District 9", "(2009)", "https://www.onderhond.com/thumbs/img/posters/300xauto/district-9.webp"],
+    ["Galaxy Quest", "(1999)", "https://trailersfromhell.com/wp-content/uploads/2024/03/galaxy-quest-poster.jpeg"],
+    ["The Hitchhiker's Guide to the Galaxy", "(2005)", "https://www.acmodasi.in/amdb/images/movie/w360/0/74/the-hitchhikers-guide-to-the-galaxy-2005-96759.webp"],
+    ["A.I. Artificial Intelligence", "(2001)", "https://cinephilecorner.com/wp-content/uploads/2026/06/ai-artificial-intelligence-movie-poster-200x300.webp"],
+    ["Time Trap", "(2017)", "https://media.upflix.pl/renditions/239213/v1/poster_detail@1.webp"],
+    ["Joker", "(2019)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Joker-768x1152.webp"],
+    ["Pride and Prejudice", "(2005)", "https://d39yyq6mebmxrn.cloudfront.net/legacy/tt0414387.webp"],
+    // ["Jurassic Park III", "(2001)"],
+    // ["Ghostbusters", "(1984)", "https://thetexastheatre.com/sites/default/files/styles/poster/public/posters/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg.webp"],
+    ["Spiderman:Into the Spiderverse", "(2018)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Spider-Man-Into-the-Spider-Verse-jpg.webp"],
 ];
 const moviesQ = [
-    ["Pride and Prejudice", "by J.Austen"],
+    ["The Mist", "(2007)", "https://www.acmodasi.in/amdb/images/movie/w360/0/58/the-mist-2007-67503.webp"],
+    ["Pontypool", "(2008)", "https://www.acmodasi.in/amdb/images/movie/w360/2/39/pontypool-2009-1046882.webp"],
+    ["The Boy and the Heron", "(2023)", "https://assets.eyefilm.nl/images/posters/_640x916_crop_center-center_none/1159210/poster-The-Boy-and-the-Heron-Hayao-Miyazaki-JP-2023.webp"],
+    ["Triangle", "(2009)", "https://www.acmodasi.in/amdb/images/movie/w360/2/64/triangle-2009-35816.webp"],
+    ["The Disappearance  of Haruhi Suzumiya", "(2010)", "https://cdn.printblur.com/unsafe/960x960/assets.printblur.com/2025/11/29/692a6192b8fd30.01858213.webp"],
+    ["Invasion of the Body Snatchers", "(1956)", "https://www.acmodasi.in/amdb/images/movie/w360/1/15/invasion-of-the-body-snatchers-1956-213565.webp"],
+    ["2001: A Space Odyssey", "(1968)", "https://www.acmodasi.in/amdb/images/movie/w360/0/0/2001-a-space-odyssey-1968-178657.webp"],
+    ["Joker2", "(2024)", "https://www.acmodasi.in/amdb/images/movie/w360/88/97/joker-folie-a-deux-2024-585996.webp"],
 ];
 
 const musicalR = [
-    ["There Is No Antimemetics Division", "by qntm"],
+    ["The Phantom of the Opera", "by A.L.Webber"],
+    ["Epic: The Musical", "by J.Rivera-Herrans"],
+    ["Hamilton", "by L.M.Miranda"],
+    ["Hadestown", "by A.Mitchell"],
+    ["The Hunchback of Notre Dame", "by A.Menken and S.Schwartz"],
+    ["Anastasia", "by S.Flaherty and L.Ahrens"],
+    ["Jekyll & Hyde", "by L.Bricusse, F.Wildhorn and S.Cuden"],
+    ["Death Becomes Her", "J.Mattison and N.Carey"],
+    ["The Guy Who Didn't Like Musicals", "by StarKid Productions"],
+    ["Twisted", "by StarKid Productions"],
+    ["36 Questions", "by C.Littler and E.Winter"],
+    ["Les Misérables", "by CM.Schönberg and H.Kretzmer"],
+    ["Into the Woods", "by S.Sondheim"],
+    ["Six", "by M.Z.Danielewski"],
+    ["Chicago", "by J.Kander and F.Ebb"],
 ];
 const musicalQ = [
-    ["House of Leaves", "by M.Z.Danielewski"],
+    ["The Book of Mormon", "by T.Parker, M.Stone and R.Lopez"],
+    ["& Juliet", "by M.Martin"],
 ];
 
 const comicsR = [
-    ["Piranesi", "by S.Clarke"],
+    ["Red River", "by Shinohara C."],
+    ["Fom Far Away", "by Hikawa K."],
+    ["7 Seeds", "by Tamura Y."],
+    ["One Husband is Enough", "by SY.Go"],
+    ["Trapped/Olgami", "by Haemuri"],
+    ["The Golden Forest", "by Gyeon-Ji, SR.Yun"],
+    ["Greatest State Developer", "by BG.Mun, HM.Lee "],
+    ["Painter Who Draws Dungeons", "by O-Sot and Chwimigeuljuui"],
+    ["44th Survival Period Class", "by SangC"],
+    ["Surviving Romance", "by Y.Lee"],
+    ["The Knight and her Emperor", "by Anyeongwonsungi, Gyeoul and He-Yum"],
+    ["Delicious in Dungeon", "by Kui R."],
+    ["Demon Slayer", "by Gotouge K."],
+    ["The Water Dragon's Bride", "by Touma R."],
+    ["Basara", "by Tamura Y."],
+    ["Tokyo Crazy Paradise", "by Nakamura Y."],
+    ["Primitive Boyfriend", "by Kitafuku Y."],
+    ["Why Raeliana Ended Up at the Duke's Mansion", "by Go-Rae"],
+    ["Cheese in the Trap", "by Sunkki"],
+    ["Concubine Walkthrough", "by BongBong"],
+    ["Jack: The American Ghost", "by JH.Han"],
+    ["Empress of Another World", "by YY.Lee and SR.Im"],
+    ["For Better or For Worse", "by HD.No"],
+    ["I Choose the Emperor Ending", "by SO.Kim"],
+    ["Within the Villainess", "by Makiburo and Shiraume N."],
+    ["As you Wish Prince", "by Mokgamgi"],
+    ["Another Typical Fantasy Romance", "by Wolhet"],
+    ["Winter Woods", "by Cosmos"],
+    ["Kneel Before Me", "by Sosu"],
+    ["1/2 Prince", "by Yu W."],
+    ["Glass Mask", "by Miuchi S."],
+    ["Uzumaki", "by Ito J."],
+    ["Yakuza Fiancé", "by Konishi A."],
 ];
 const comicsQ = [
-    ["There Is No Antimemetics Division", "by qntm"],
-    ["Piranesi", "by S.Clarke"],
+    ["Emperor Hunt", "by Supirang"],
+    ["Lord of Mysteries", "by Cuttlefish That Loves Diving"],
+    ["Omniscient Reader", "by Singsyong and UMI"],
+    ["Absolute Regression", "by JP and YH.Jang"],
+    ["Hand Jumper", "by SLEEPACROSS"],
+    ["Undead Unlock", "by Tozuka Y."],
+    ["Your Throne", "by Sam"],
+    ["Firefly Wedding", "by Tachibana O."],
+    ["The king's Beast", "by Touma R."],
+    ["Fog Land", "by POGO"],
+    ["Shotgun Boy, Sweet Home", "by C.Kim"],
+    ["Pyramid Game", "by Dalgonyak"],
+    ["Guardians of the Lamb", "by Juns"],
 ];
 
-const gameR = [
-    ["1984", "by G.Orwell"],  
+const gameR = [ 
+    ["Fire Emblem: Three Houses", "by Intelligent Systems and Koei Tecmo"], 
+    ["Zelda: Breath of the Wild", "by Nintendo"],  
+    ["Zelda: Ocarina of Time", "by Nintendo"], 
+    ["ENA: Dream BBQ", "by ENA team"],  
+    ["Slay the Princess", "by Black Tabby Games"], 
+    ["Horizon: Zero Dawn", "by Guerilla Games"], 
+    ["Story of Seasons: grand Bazaar", "by Marvelous Inc"], 
+    ["Spore", "by Maxis, EA"],   
+    ["Shinkansen 0", "by Chilla's Art"],   
 ];
 const gameQ = [
-    ["Animal Farm", "by G.Orwell"], 
-    ["1984", "by G.Orwell"],  
+    ["Assasin's Creed: Odyssey", "by Ubisoft"], 
+    ["Octopath Traveler I,II,0", "by Square Enix"], 
+    ["Outer Wilds", "by Mobious Digital"], 
+    ["Final Fantasy VI,IX", "by Square Enix"], 
+    ["Dragon Quest III", "by Square Enix"], 
+    ["South of Midnight", "by Compulsion Games"], 
+    ["Stacklands", "by Sokpop Collectives"], 
 ];
 
 const showR = [
-    ["House of Leaves", "by M.Z.Danielewski"],
+    ["Avatar the Last Airbender", "(2005-2008)"],
+    ["MobPsycho 100", "(2016-2022)"],
+    ["Doctor Who (S1-S9)", "(2005-2015)"],
+    ["Sherlock", "(2010-2017)"],
+    ["Amphibia", "(2019-2022)"],
+    ["The Promised Neverland (S1)", "(2020)"],
+    ["Gachiakuta", "(2025)"],
+    ["The Legend of Korra", "(2012-2014)"],
+    ["Zenshu", "(2025)"],
+    ["Blood C", "(2011)"],
+    ["Toilet-Bound Hanako-kun", "(2020-2025)"],
+    ["Demon Slayer:Kimetsu no Yaiba", "(2019-2024)"],
+    ["The Twilight Zone", "(1959-1964)"],
+    ["Star vs the Forces of Evil", "(2015-2019)"],
+    ["Over the Garden Wall", "(2014)"],
+    ["Amnesia", "(2013)"],
+    ["Akudama Drive", "(2020)"],
+    ["Fruit Basket", "(2019-2021)"],
+    ["Mermaid Melody: Pitchi Pitchi Pitch", "(2003-2004)"],
+    ["Tokyo Mew Mew", "(2002-2003)"],
+    ["Shugo Chara!", "(2007-2008)"],
+    ["Pretear", "(2001)"],
+    ["UFO Baby", "(1998-2002)"],
 ];
 const showQ = [
-    ["Crime and Punishment", "by F.Dostoevsky"], 
-    ["The Count of Monte Cristo", "by A.Dumas and A.Maquet"], 
-    ["House of Leaves", "by M.Z.Danielewski"],
+    ["Blood +", "(2005-2006)"],
+    ["Fullmetal Alchemist: Brotherhood", "(2009-2010)"],
+    ["Better Call Saul", "(2015-2022)"],
+    ["Severance", "(2022)"],
+    ["Bye Bye, Earth", "(2024-2025)"],
+    ["Trigun Stampede", "(2023)"],
+    ["The Melancholy of Haruhi Suzumiya", "(2006-2009)"],
+    ["Jaadugar", "(2026)"],
+    ["Code Geass: Lelouch of the Rebellion", "(2006-2008)"],
+    ["Link Click", "(2021)"],
+    ["Puella Magi Madoka Magica", "(2011)"],
+    ["Cowboy Bebop", "(1998-1999)"],
 ];
 
-document.getElementById("backBtnMedia").addEventListener('click', async () => {     
+
+
+function backToAll(){ 
     document.getElementById("mediaOptionChoice").style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cm9rZG0zM2w1MnUzc3I0dnlubDM2eGQxaDN2aGc5OG5sa2RmNWV3bSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/e5Sm1mk2alacB3DuFZ/giphy.webp)"; 
     document.getElementById("mediaChoices").style.display = "grid"; 
     document.getElementById("mediaOptionsContent").style.display = "none";  
-    document.getElementById("backBtnMedia").style.display = "none";  
-})
+    document.getElementById("backBtnMedia").style.display = "none"; 
+    document.getElementById("topPage").style.display = "none"; 
+    document.getElementById("mediaContent").style.display = "none"; 
+
+    document.getElementById("contentMatter").style.marginBottom = "0";
+
+    document.getElementById("backBtnMedia").onclick = () => { backToAll(); };
+    document.getElementById("mediaOptionChoice").onclick = () => { backToAll(); };
+}
+
+backToAll();

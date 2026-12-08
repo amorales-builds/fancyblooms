@@ -127,10 +127,15 @@
     border-radius: 20px;
     background-color: transparent;
     border: 1px solid  var(--colorLight);
+    color: var(--colorMediumDarker);
+    letter-spacing: 0;
 }
 .projectBtn:hover{
     background-color: var(--colorLightest);
     border: 1px solid  var(--colorLightest);
+}
+.projectBtnA{
+    text-decoration: none;
 }
 .langGrid{
     display: grid;
