@@ -24,6 +24,12 @@
     cursor: url('https://cdn.cursors-4u.net/previews/basic-pixel-cursor-arrow-d1a2493e-64.webp') 16 16, auto !important;
 }
 
+
+a{
+    text-decoration: none;
+}
+
+
 .tabs{    
     background: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTdtY2FrbnBzZGVtNGduMmNpcHozd3dwYTZzNDQyZmJudXN5d21hNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/9KUNVkFqXftY6Ggk5B/giphy.gif");    
     background-position: 0;
@@ -223,6 +229,9 @@ h2{
     border-radius: 2px;
     height: 77vh;
     width: 80vw;
+    /* @media screen and (max-width: 820px){
+        display: none;      
+    } */
     @media screen and (max-width: 820px){
         display: none;
     }
@@ -412,7 +421,7 @@ button:hover{
     /* scrollbar-color: var(--colorMain) transparent; */
 }
 ul{
-    font-size: 12px;
+    font-size: 0.6vw;
     /* letter-spacing: 1px; */
     margin: 1vh 0;
     padding: 0.5vh;
@@ -423,6 +432,9 @@ ul{
     padding: 0.2vh 0 0.4vh 1vh;
     display: block;
     /* flex-direction: column; */
+}
+#backBtnMedia{
+    width: 100%;
 }
 
 .rqTitles{
@@ -447,8 +459,11 @@ ul{
     justify-content: space-evenly;
     /* margin-bottom: 6vh; */
 }
+#reviewImage.rqContent{
+    row-gap: 2.5%;
+}
 .rqImg {
-    width: 160px;
+    width: 8.5vw;
     height: 100%;
     object-fit: cover;
     /* margin: 0 0.8vw; */
@@ -463,4 +478,40 @@ ul{
 
     box-shadow: 0 0 1px 2px var(--colorWhite);    
 }
+
+.floatingTitle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    background: var(--colorContent);
+    color: var(--colorContentText);
+    letter-spacing: 1px;
+    font-weight: bold;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    transform: translate(-50%, -120%);
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}
+
+.floatingTitle.visible {
+    opacity: 1;
+}
+
+.betweenPgsBtn{
+    text-shadow: 0 1px 10px var(--colorDark),  0 -1px 10px var(--colorDark),  1px 0 10px var(--colorDark), -1px 0 10px var(--colorDark);
+    background: var(--colorDark);
+    color: var(--colorWhite);
+    border-color: var(--colorLightBG);
+    font-size: 1vw;
+    letter-spacing: 5px;
+    width: 10vw;
+    font-family: Sniglet;
+}
+.betweenPgsBtn:hover{
+    font-weight: bold;
+    color: var(--colorLighterBG);
+}
+
 

@@ -1,0 +1,110 @@
+<!-- /* Code by fancy */ -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Stories-Fancyblooms</title>
+        <link rel="icon" type="image/x-icon" href="/assets/images/bunnyBear_icon.ico">
+        <!-- <link rel="stylesheet" href="/styles/style.css" type="text/css" media="all"> -->
+        <link rel="stylesheet" href="/styles/storiesStyle.css" type="text/css" media="all">
+    </head>
+
+    <body id="storyBody" onload="reviewsFont(); mediaSection(0);">   
+        <div class="tabs">
+        <a href="/index.html" id="tabBtn" class="homeBtn">home</a>
+        <a href="/public/artPage.html" id="tabBtn" class="aBtn">art</a>
+        <a href="/public/programmingPage.html" id="tabBtn" class="prBtn">programming</a>
+        <a href="/public/personalPage.html" id="tabBtn" class="peBtn">personal</a>
+        </div>
+        <h2 id="contentTopic"></h2>        
+        <h2 id="storyTitle" style="display: none;"></h2>
+        
+        <div class="storiesContent">
+            <div id="compartment" class="options">
+                <a href="/public/storyPages/stories_juniperArchives.html"><button id="communityBtn">Community Fiction</button></a>
+                <a href="/public/storyPages/stories_personalWorks.html"><button id="pWorksBtn">Personal Works</button></a>
+                <a href="/public/storyPages/stories_mediaReviews.html"><button id="reviewsBtn">Media Reviews</button></a>
+                <a href="/public/artPages/art_comics.html"><button id="artComicsBtn">Art Comics</button></a>
+            </div>
+            <div id="contentMatter" class="community">
+                <button id="expandStories" style="display: none; justify-self: center;"><></button>
+                <h2 id="contentTitle" class="textAccent"></h2>
+                <div id="collaborativeWorks">
+                    <p id="contentPdf"></p>            
+                </div>
+                
+                <p id="storyDate" style="display: none"></p>
+                <p id="myStories" style="display: none"></p>
+
+                <div id="navButtonsColab">
+                    <p id="filterName" class="storiesNavBtn"></p> 
+                    <button id="pWorksBtnMobile" onclick="pWorksFont()">Personal </button>
+                    <div></div>
+                    <button id="artComicsBtnMobile" onclick="artComics()">Comics</button>
+                    <p  id="createReportBtn" class="storiesNavBtn" style="text-align: end;">CREATE REPORT</p>
+                </div>        
+                <button id="communityBtnMobile" onclick="collabFont()">Community Fiction</button>
+
+                <!-- /////////////////////////////////////////////////////////////////////////////////////// -->
+
+                <div id="mediaReviews" style="display: none;">
+                    <div id="mediaChoices"></div>
+                </div>
+
+                <div id="mediaContent" style="display: none; grid-template-columns: auto; grid-template-rows: auto auto;">      
+                    <div>
+                        <h2 class="rqTitles">Favorites</h2>
+                        <div id="reviewImage" class="rqContent"></div>  
+                    </div> 
+                    <div>
+                        <h2 id="queueTitle" class="rqTitles">in Queue</h2>
+                        <div id="queueImage" class="rqContent"></div>  
+                    </div>    
+                </div>
+
+                <button id="topPage" style="display: none; justify-self: center;">Top</button>
+                <div style="display: grid; grid-template-columns: auto auto auto auto auto auto; justify-content: center; column-gap: 1%; margin-top: 4vh;">
+                    <a><button class="betweenPgsBtn">books</button></a>
+                    <a href="/public/storyPages/reviews_movies.html"><button class="betweenPgsBtn">movies</button></a>
+                    <a href="/public/storyPages/reviews_musicals.html"><button class="betweenPgsBtn">musicals</button></a>
+                    <a href="/public/storyPages/reviews_comics.html"><button class="betweenPgsBtn">comics</button></a>
+                    <a href="/public/storyPages/reviews_games.html"><button class="betweenPgsBtn">games</button></a>
+                    <a href="/public/storyPages/reviews_shows.html"><button class="betweenPgsBtn">shows</button></a>
+                </div>
+                
+            </div>
+            
+            <div id="optionContent" class="communityMap">
+
+                <div id="mediaOptions" style="display: none;">
+                    <div style="display: grid; grid-template-columns: auto; grid-template-rows: auto 67.5vh auto;">
+                        <p id="mediaOptionChoice" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cm9rZG0zM2w1MnUzc3I0dnlubDM2eGQxaDN2aGc5OG5sa2RmNWV3bSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/e5Sm1mk2alacB3DuFZ/giphy.webp);"></p>
+
+                        <div id="mediaOptionsContent" style="display: none; grid-template-columns: auto; grid-template-rows: auto auto;">      
+                        <div>
+                            <h2 style="font-size: 14px;">Favorites</h2>
+                            <div id="reviewLinks" class="contentOverFlow2"></div>  
+                        </div> 
+                        <div>
+                            <h2 style="font-size: 14px;">in Queue</h2>
+                            <div id="inQueue" class="contentOverFlow2"></div>  
+                        </div>    
+                        </div>
+                        <a href="/public/storyPages/stories_mediaReviews.html"><button id="backBtnMedia" style="display: none">Back</button></a>
+                    </div>
+                </div>
+                
+                <div id="colabContent"></div>
+
+                <div id="myStoriesContent" style="display: none;"></div>
+
+            </div>
+
+        </div> 
+
+        <script src="/src/storyScript.js"></script>
+
+    </body>
+</html>

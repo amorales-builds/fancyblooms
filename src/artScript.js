@@ -468,8 +468,8 @@ function gallerySelection(select = 0){
     }
 }
 
-displayArt();
-gallerySelection();
+// displayArt();
+// gallerySelection();
 
 // document.querySelector("body").addEventListener('click', async () => { 
 //     if ((artFocus.style.display == "grid")){

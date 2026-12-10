@@ -1,0 +1,68 @@
+<!-- /* Code by fancy */ -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Comics-Fancyblooms</title>
+        <link rel="icon" type="image/x-icon" href="/assets/images/bunnyBear_icon.ico">
+        <link rel="stylesheet" href="/styles/artStyle.css" type="text/css" media="all">
+    </head>
+
+    <body onload="gallerySelection(2); displayComics();">   
+        <div class="tabs">
+            <div>
+                <a href="/index.html" id="tabBtn" class="homeBtn">home</a>
+                <a href="/public/storiesPage.html" id="tabBtn" class="prBtn">stories</a>
+                <a href="/public/programmingPage.html" id="tabBtn" class="peBtn">programming</a>
+                <a href="/public/personalPage.html" id="tabBtn" class="aBtn">personal</a>
+                <a class="extraLink" target="_blank" href="https://www.instagram.com/fancycreator_/"><embed class="instaIcon" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/1280px-Instagram_logo_2022.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"></a>
+            </div>
+            <div>
+                <p class="extraLink" style="background-color: var(--colorDarkBG); padding: 0.5vh 2vw; border-radius: 20px; font-family: Verdana, Geneva, Tahoma, sans-serif; font-size: 12px; letter-spacing: 2px; margin: 0 1vw;" >All rights reserved &mdash; &lpar;Please DO NOT use my artwork&rpar;</p>
+            </div>
+        </div>
+        <div class="content">
+            <div id="artGrid">
+                <div id="artOptions">          
+                    <a href="/public/artPage.html"><button id="colorBtn" class="optionBtn">color</button></a>
+                    <a href="/public/artPages/art_sketches.html"><button id="sketchesBtn" class="optionBtn">sketches</button></a>
+                    <a><button id="comicsBtn" class="optionBtn"">comics</button></a>
+                </div>
+                <div id="galleryGrid">
+                    <div>
+                        <div id="comicFilters" class="filters" style="display: none;">
+                        <button id="allComics" class="artFilterBtn">All</button>
+                        <button id="completed" class="artFilterBtn">Completed</button>
+                        <button id="ongoing" class="artFilterBtn">Ongoing</button>
+                        <button id="oneShot" class="artFilterBtn">Oneshot</button>
+                        </div>
+                    </div>
+                    
+                    <div id="gallery"></div>
+                </div>
+
+                <div id="artFocus" style="display: none;">
+                <p id="artComment" class="focusMessage"></p>
+                <button id="prevArt" class="focusBtn" ><</button>
+                <div id="artInFocus"></div>
+                <button id="nextArt" class="focusBtn" >></button>
+                <button id="closeFocus" class="focusBtnClose" style="grid-column: span 3; margin-top: 1vh;">CLOSE</button>
+                </div>
+
+                <div id="comicFocus" style="display: none;">
+                <p id="comicPageNum" class="focusMessage"></p>
+                <button id="prevComic" class="focusBtn" ><</button>
+                <div id="comicInFocus"></div>
+                <button id="nextComic" class="focusBtn" >></button>
+                <button id="closeFocusComic" class="focusBtnClose" style="grid-column: span 3; margin-top: 1vh;">CLOSE</button>
+                </div>
+            </div>
+                <button id="topPage">top</button>
+        </div>
+
+        <script src="/src/artScript.js"></script>
+
+    </body>
+</html>

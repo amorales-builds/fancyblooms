@@ -1,0 +1,118 @@
+<!-- /* Code by fancy */ -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Works-Fancyblooms</title>
+        <link rel="icon" type="image/x-icon" href="/assets/images/bunnyBear_icon.ico">
+        <link rel="stylesheet" href="/styles/storiesStyle.css" type="text/css" media="all">
+    </head>
+
+    <body id="storyBody" onload="reviewsFont()">   
+        <div class="tabs">
+        <a href="/index.html" id="tabBtn" class="homeBtn">home</a>
+        <a href="/public/artPage.html" id="tabBtn" class="aBtn">art</a>
+        <a href="/public/programmingPage.html" id="tabBtn" class="prBtn">programming</a>
+        <a href="/public/personalPage.html" id="tabBtn" class="peBtn">personal</a>
+        </div>
+        <h2 id="contentTopic"></h2>        
+        <h2 id="storyTitle" style="display: none;"></h2>
+
+        <div class="storiesContent">
+        <div id="compartment" class="options">
+            <a href="/public/storyPages/stories_juniperArchives.html"><button id="communityBtn">Community Fiction</button></a>
+            <a href="/public/storyPages/stories_personalWorks.html"><button id="pWorksBtn">Personal Works</button></a>
+            <a><button id="reviewsBtn">Media Reviews</button></a>
+            <a href="/public/artPages/art_comics.html"><button id="artComicsBtn">Art Comics</button></a>
+        </div>
+        <div id="contentMatter" class="community">
+            <button id="expandStories" style="display: none; justify-self: center;"><></button>
+            <h2 id="contentTitle" class="textAccent"></h2>
+
+            <div id="collaborativeWorks">
+                <p id="contentPdf"></p>
+            </div>
+            
+            <p id="storyDate" style="display: none"></p>
+            <p id="myStories" style="display: none"></p>
+
+            <div id="navButtonsColab"></div>        
+            <button id="communityBtnMobile" onclick="collabFont()">Community Fiction</button>
+
+            <!-- /////////////////////////////////////////////////////////////////////////////////////// -->
+
+            <div id="mediaReviews" style="display: none;">
+            <div id="mediaChoices">
+                <a href="/public/storyPages/reviews_books.html"><div id="bookBtn">
+                <button class="mediaBtn" style="background-image: url(https://media4.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YzdoMDQyamZhMXRpeHNlcDZwd3ZrZnY2NDd2ODIxNWN2Y3A0b2drbSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/49rT83vImGrmKkMiMg/giphy.webp);">Books</button>
+                <p class="mediaBtnText" style="margin-top: -2vh;">Books</p>
+                </div></a>
+
+                <a href="/public/storyPages/reviews_movies.html"><div id="movieBtn">
+                <button class="mediaBtn" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmpoanVzODQ2NXpnaXJ5dHZiMXc3NXhhMm0zMnh6cWp5OWNnamQ4ayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/HSzEKkRNHUQQrmVA5V/giphy.webp);" onclick="mediaSection(1);">Movies</button>
+                <p class="mediaBtnText">Movies</p>
+                </div></a>
+
+                <a href="/public/storyPages/reviews_musicals.html"><div id="musicalBtn">
+                <button class="mediaBtn" style="background-image: url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmJid2Q1MG5pejE2dHA5dHpiZzJhbjZiNnU0dW14cW10cGMzeDNjaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/l1TSG7JPiiKAwbR8px/giphy.webp);" onclick="mediaSection(2);">Musicals</button>
+                <p class="mediaBtnText">Musicals</p>
+                </div></a>
+
+                <a href="/public/storyPages/reviews_comics.html"><div id="comicsBtn">
+                <button class="mediaBtn" style="background-image: url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWZ4dmZoODJvNWpzaXl2ZHk2dXZrajBxY2I4YTU1NGowNGplYWZweiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/pL8MgnJN9OyWIAeF8P/giphy.webp);" onclick="mediaSection(3);">Comics</button>
+                <p class="mediaBtnText" style="margin-top: 0.5vh;">Comics</p>
+                </div></a>
+
+                <a href="/public/storyPages/reviews_games.html"><div id="gameBtn">
+                <button class="mediaBtn" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YmM1eWNjNnBrNXF5NTNoNzQ5dWxpejBmY3dxOHlobGFzZTZueWhiaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/jgbx0QNbTZPQDbsxSx/200.webp);" onclick="mediaSection(4);">Games</button>
+                <p class="mediaBtnText">Games</p>
+                </div></a>
+
+                <a href="/public/storyPages/reviews_shows.html"><div id="showBtn">
+                <button class="mediaBtn" style="background-image: url(https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGkxeDdkOHR6NjQwZTNoYmFyaW0wN3VvcmRyZDV6enFraml2NHZmZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/E187hGSW3GK7iV75ty/giphy.gif);" onclick="mediaSection(5);">Shows</button>
+                <p class="mediaBtnText">Shows</p>
+                </div></a>
+            </div>
+            </div>
+
+            <div id="mediaContent" style="display: none; grid-template-columns: auto; grid-template-rows: auto auto;"></div>
+
+            <button id="topPage" style="display: none; justify-self: center;">Top</button>
+            
+        </div>
+        
+        <div id="optionContent" class="communityMap">
+
+            <div id="mediaOptions" style="display: none;">
+                <div style="display: grid; grid-template-columns: auto; grid-template-rows: auto 67.5vh auto;">
+                    <p id="mediaOptionChoice" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cm9rZG0zM2w1MnUzc3I0dnlubDM2eGQxaDN2aGc5OG5sa2RmNWV3bSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/e5Sm1mk2alacB3DuFZ/giphy.webp);"></p>
+
+                    <div id="mediaOptionsContent" style="display: none; grid-template-columns: auto; grid-template-rows: auto auto;"></div>
+                    <button id="backBtnMedia" style="display: none">Back</button>
+                </div>
+            </div>
+            
+            <div id="colabContent"></div>
+
+            <div id="myStoriesContent" style="display: none;">
+            <h2 style="font-size: 14px;"></h2>
+
+            <div class="contentOverFlow"> </div>      
+
+            <h2 style="margin-top: 25px; margin-bottom: 25px; font-size: 13px;"></h2>
+            <div class="contentOverFlow"></div>
+            
+            <h2 style="margin-top: 25px; margin-bottom: 25px; font-size: 14px;"></h2>
+            <div class="contentOverFlow"></div>
+            </div>
+
+        </div>
+
+        </div> 
+
+        <script src="/src/storyScript.js"></script>
+
+    </body>
+</html>

@@ -1,0 +1,298 @@
+<!-- /* Code by fancy */ -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Stories-Fancyblooms</title>
+        <link rel="icon" type="image/x-icon" href="/assets/images/bunnyBear_icon.ico">
+        <!-- <link rel="stylesheet" href="/styles/style.css" type="text/css" media="all"> -->
+        <link rel="stylesheet" href="/styles/storiesStyle.css" type="text/css" media="all">
+    </head>
+
+    <body id="storyBody" onload="collabFont()">   
+        <div class="tabs">
+        <a href="/index.html" id="tabBtn" class="homeBtn">home</a>
+        <a href="/public/artPage.html" id="tabBtn" class="aBtn">art</a>
+        <a href="/public/programmingPage.html" id="tabBtn" class="prBtn">programming</a>
+        <a href="/public/personalPage.html" id="tabBtn" class="peBtn">personal</a>
+        </div>
+        <!-- <div id="mobileStoryGrid"></div> -->
+        <h2 id="contentTopic">Juniper Archives</h2>
+        
+        <h2 id="storyTitle" style="display: none;">Title</h2>
+        <div class="storiesContent">
+        <div id="compartment" class="options">
+            <a><button id="communityBtn">Community Fiction</button></a>
+            <a href="/public/storyPages/stories_personalWorks.html"><button id="pWorksBtn">Personal Works</button></a>
+            <a href="/public/storyPages/stories_mediaReviews.html"><button id="reviewsBtn">Media Reviews</button></a>
+            <a href="/public/artPages/art_comics.html"><button id="artComicsBtn">Art Comics</button></a>
+        </div>
+        <div id="contentMatter" class="community">
+            <button id="expandStories" style="display: none; justify-self: center;"><></button>
+            <h2 id="contentTitle" class="textAccent">Community Fiction</h2>
+            <!-- <div class="colabOptions">
+            <button>map</button>
+            </div> -->
+            <div id="collaborativeWorks">
+            <p id="contentPdf"></p>
+
+            <form id="formReport" style="display: none; font-family: SyneMono; font-size: 18px; margin-top: 2vh;" method="POST" action="https://formsubmit.co/boombowstick@gmail.com" enctype="multipart/form-data">
+
+                <p style="margin-bottom: 2vh; margin-top: 0; font-size: 28px; background-color: var(--colorBlack); padding-left: 5vw; margin-left: -5vw; width: 81vw; color: var(--colorWhite);">Juniper Island (Resident or Guest) &mdash; Report Form:</p>
+
+            <div style="display:grid; grid-template-columns: auto auto; justify-content: space-around">
+                <!-- <div style="text-align: end; display: grid; grid-template-columns: 150px auto; grid-template-rows: 35vh; column-gap: 2%; margin-top: 0.3vh;"> -->
+                    <div style="display: grid; grid-template-rows:auto auto auto auto auto; align-items: center; row-gap: 4.1vh; border: 2px solid gray; padding-left: 1.2vw;">
+
+                        <div><label for="email">Address: </label>
+                        <input style="margin: 0.72vw; width: 12vw;" type="email" name="email" placeholder="email (optional)"> <br> </div>
+
+                        <div style="display: grid; grid-template-columns: auto auto;"><label for="anonymous">Anonymous: </label>
+                        <div style="display: flex; justify-content: space-around; width: 12vw;">
+                            <div>
+                                <input type="radio" name="anonymous" value="YES" checked>
+                                <label>YES</label>
+                            </div>
+                            <div>
+                                <input type="radio" name="anonymous" value="NO">
+                                <label>NO</label>
+                            </div>
+                        </div></div>
+
+                        <div><label for="name">Full Name: </label>
+                        <input style="margin:-0.5vw; width: 12vw;" type="text" name="name" placeholder="— CREATE CHARACTER"><br>   </div>
+
+                        <div><label for="location">Location: </label><select id="location" name="location">
+                            <button>
+                                <selectedcontent></selectedcontent>
+                            </button>    
+                            <option value="unknown">
+                                <span class="option-label">Unknown</span>
+                            </option>
+                            <option value="hospital">
+                                <span class="option-label">Hospital</span>
+                            </option>
+                            <option value="grand hotel">
+                                <span class="option-label">Grand Hotel</span>
+                            </option>
+                            <option value="lighthouse">
+                                <span class="option-label">Lighthouse</span>
+                            </option>
+                            <option value="circus">
+                                <span class="option-label">Circus</span>
+                            </option>
+                            <option value="waterpark">
+                                <span class="option-label">Waterpark</span>
+                            </option>
+                            <option value="beach">
+                                <span class="option-label">Beach</span>
+                            </option>
+                            <option value="town hall">
+                                <span class="option-label">Town Hall</span>
+                            </option>
+                            <option value="caves">
+                                <span class="option-label">Caves</span>
+                            </option>
+                            <option value="suburbs">
+                                <span class="option-label">Suburbs</span>
+                            </option>
+                            </select></div>
+                            
+                        <div style="display: grid; grid-template-columns: auto auto;">
+                        <label for="note">Witness Note: </label>
+                        <div style="display: flex; justify-content: space-around; width: 12vw;">
+                            <div>
+                                <input type="radio" name="note" value="ALLOW" checked>
+                                <label>ALLOW</label>
+                            </div>
+                            <div>
+                                <input type="radio" name="note" value="DENY">
+                                <label>DENY</label>
+                            </div>
+                        </div>
+                    </div> </div>
+
+                <div style="border: 2px solid gray; padding: 1.2vw;">
+                    <label for="title">Issue: </label>
+                    <input style="width:15vw;" type="text" name="title" placeholder="— TITLE STORY" required><br>
+
+                    <textarea style="height: 30vh; width: 50vw; margin-top: 20px; padding: 20px;" name="content" placeholder=" Report what you have witnessed on Juniper Island..." required></textarea><br>
+                </div>
+
+            </div>
+            <div style="text-align: center;">
+
+                <form action="https://formsubmit.co/witness_JuniperArchives" method="POST" />
+
+                <input type="hidden" name="_subject" value="NEW REPORT! — Juniper Archives">
+
+                <input type="hidden" name="_template" value="table">
+
+                <input type="hidden" name="_next" value="https://fancyblooms.neocities.org/public/storiesPage">
+
+                <input type="hidden" name="_autoresponse" value="* Your report has been submited. The Witness will review your report before uploading it to the Juniper Archives. Take Care. *">
+
+                <input type="text" name="_honey" style="display:none">
+
+                <div style="margin-top: 20px; border: 1px solid black; padding-bottom: 10px;" >
+                    <p style="margin-bottom: 0.5vh;">This is a work of fiction. Any resemblance to persons living or dead is purely coincidental.</p>
+                    <input type="checkbox" name="disclaimer" value="AGREED" required> 
+                    <p style="display: inline; color: blue;">AGREE</p>
+                </div>
+
+                <br><button style="width: 30vw; margin-top: 0; padding: 5px; letter-spacing: 5px; border-color: var(--colorDark); font-weight: 900; font-size: 16px;" type="submit">SEND</button>
+            </div>
+
+            </form>
+
+            </div>
+            
+            <p id="storyDate" style="display: none"></p>
+            <p id="myStories" style="display: none"></p>
+
+            <div id="navButtonsColab">
+            <p id="filterName" class="storiesNavBtn"></p> <!-- &#64;&#64;&#64;&#64;&#64;&#64;&#64;&#64;&#64;&#64;&#64;&#64; -->
+            <button id="pWorksBtnMobile" onclick="pWorksFont()">Personal </button>
+            <div>
+                <!-- <button>newest</button> -->
+                <button id="randomFiles" style="margin-left: 10px; margin-right: 50px;">RANDOM</button>
+                <button id="topFile"><<</button>
+                <button id="prevFile"><</button>
+                <div id="navNumbers" style="display: inline;"></div>
+                <button id="nextFile">></button>
+                <button id="lastFile">>></button>
+                <!-- <button>random</button> -->
+                <!-- <button id="reviewsBtn" onclick="reviewsFont()">Media Reviews</button> -->
+                <button id="allFiles" style="margin-left: 50px;" onclick="navFiles(0, 0, 0, 1)">ALL</button>
+            </div>
+            <button id="artComicsBtnMobile" onclick="artComics()">Comics</button>
+            <p  id="createReportBtn" class="storiesNavBtn" style="text-align: end;">CREATE REPORT</p>
+            </div>        
+            <button id="communityBtnMobile" onclick="collabFont()">Community Fiction</button>
+
+            <!-- /////////////////////////////////////////////////////////////////////////////////////// -->
+
+            <div id="mediaReviews" style="display: none;">
+            <div id="mediaChoices">
+                <div id="bookBtn">
+                <button class="mediaBtn" style="background-image: url(https://media4.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YzdoMDQyamZhMXRpeHNlcDZwd3ZrZnY2NDd2ODIxNWN2Y3A0b2drbSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/49rT83vImGrmKkMiMg/giphy.webp);" onclick="mediaSection(0);">Books</button>
+                <p class="mediaBtnText" style="margin-top: -2vh;">Books</p>
+                </div>
+                <div id="movieBtn">
+                <button class="mediaBtn" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmpoanVzODQ2NXpnaXJ5dHZiMXc3NXhhMm0zMnh6cWp5OWNnamQ4ayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/HSzEKkRNHUQQrmVA5V/giphy.webp);" onclick="mediaSection(1);">Movies</button>
+                <p class="mediaBtnText">Movies</p>
+                </div>
+                <div id="musicalBtn">
+                <button class="mediaBtn" style="background-image: url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmJid2Q1MG5pejE2dHA5dHpiZzJhbjZiNnU0dW14cW10cGMzeDNjaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/l1TSG7JPiiKAwbR8px/giphy.webp);" onclick="mediaSection(2);">Musicals</button>
+                <p class="mediaBtnText">Musicals</p>
+                </div>
+                <div id="comicsBtn">
+                <button class="mediaBtn" style="background-image: url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWZ4dmZoODJvNWpzaXl2ZHk2dXZrajBxY2I4YTU1NGowNGplYWZweiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/pL8MgnJN9OyWIAeF8P/giphy.webp);" onclick="mediaSection(3);">Comics</button>
+                <p class="mediaBtnText" style="margin-top: 0.5vh;">Comics</p>
+                </div>
+                <div id="gameBtn">
+                <button class="mediaBtn" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YmM1eWNjNnBrNXF5NTNoNzQ5dWxpejBmY3dxOHlobGFzZTZueWhiaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/jgbx0QNbTZPQDbsxSx/200.webp);" onclick="mediaSection(4);">Games</button>
+                <p class="mediaBtnText">Games</p>
+                </div>
+                <div id="showBtn">
+                <button class="mediaBtn" style="background-image: url(https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGkxeDdkOHR6NjQwZTNoYmFyaW0wN3VvcmRyZDV6enFraml2NHZmZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/E187hGSW3GK7iV75ty/giphy.gif);" onclick="mediaSection(5);">Shows</button>
+                <p class="mediaBtnText">Shows</p>
+                </div>
+            </div>
+            </div>
+
+            <div id="mediaContent" style="display: none; grid-template-columns: auto; grid-template-rows: auto auto;">      
+                <div>
+                    <h2 class="rqTitles">Favorites</h2>
+                    <div id="reviewImage" class="rqContent"></div>  
+                </div> 
+                <div>
+                    <h2 id="queueTitle" class="rqTitles">in Queue</h2>
+                    <div id="queueImage" class="rqContent"></div>  
+                </div>    
+                </div>
+
+            <button id="topPage" style="display: none; justify-self: center;">Top</button>
+            
+        </div>
+        
+        <div id="optionContent" class="communityMap">
+
+            <div id="mediaOptions" style="display: none;">
+            <div style="display: grid; grid-template-columns: auto; grid-template-rows: auto 67.5vh auto;">
+                <p id="mediaOptionChoice" style="background-image: url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cm9rZG0zM2w1MnUzc3I0dnlubDM2eGQxaDN2aGc5OG5sa2RmNWV3bSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/e5Sm1mk2alacB3DuFZ/giphy.webp);"></p>
+
+                <div id="mediaOptionsContent" style="display: none; grid-template-columns: auto; grid-template-rows: auto auto;">      
+                <div>
+                    <h2 style="font-size: 14px;">Favorites</h2>
+                    <div id="reviewLinks" class="contentOverFlow2"></div>  
+                </div> 
+                <div>
+                    <h2 style="font-size: 14px;">in Queue</h2>
+                    <div id="inQueue" class="contentOverFlow2"></div>  
+                </div>    
+                </div>
+                <button id="backBtnMedia" style="display: none">Back</button>
+            </div>
+            </div>
+            
+            <div id="colabContent">        
+            <h2>Map</h2>
+            <button onclick="navFiles(0, 0, 0, 0)">hospital</button> <!-- navFiles(0, 0 = building 1 = names, subChoices, 0) --> 
+            <button onclick="noFiles()">grand hotel</button>
+            <button onclick="noFiles()">lighthouse</button>
+            <button onclick="noFiles()">circus</button>
+            <button onclick="noFiles()">waterpark</button>
+            <button onclick="navFiles(0, 0, 1, 0)">beach</button>
+            <!-- <button onclick="noFiles()">police station</button> -->
+            <button onclick="noFiles()">town hall</button>
+            <button onclick="noFiles()">caves</button>
+            <button onclick="noFiles()">suburbs</button>
+            <button onclick="noFiles()">unknown</button>
+
+            <h2 style="margin-top: 25px;">Top Reporters</h2>
+            <button onclick="navFiles(0, 1, 1, 0)">Anonymous</button>
+            <button onclick="navFiles(0, 1, 0, 0)">G. Ivanov</button>
+
+            <h2 style="margin-top: 30px;">Data</h2>
+            <button>Locations</button>
+            <button>Residents</button>
+            <button>Strangers</button>
+            <button>Glossary</button>
+            </div>
+
+            <div id="myStoriesContent" style="display: none;">
+            <h2 style="font-size: 14px;">Short Stories</h2>
+            <div class="contentOverFlow">
+                <button onclick="navStories()">Nothing Yet</button>
+                <!-- <button onclick="navStories(0,0)">Giraffe</button> -->
+            </div>      
+
+            <h2 style="margin-top: 25px; margin-bottom: 25px; font-size: 13px;">Organic Poetry</h2>
+            <div class="contentOverFlow">                
+                <!-- <button onclick="navStories()">Nothing Yet</button> -->
+                <!-- <button onclick="navStories(0,1)">Adiction</button>
+                <button onclick="navStories(1,1)">Metal Birds</button> -->
+                <button onclick="navStories(2,1)">Two Worlds</button>
+                <button onclick="navStories(3,1)">Coffee Colored Eyes</button>
+                <button onclick="navStories(4,1)">To Love</button>
+                <button onclick="navStories(5,1)">Sun</button>
+                <button onclick="navStories(6,1)">The Glass Lady</button>
+            </div>
+            
+            <h2 style="margin-top: 25px; margin-bottom: 25px; font-size: 14px;">Novel Updates</h2>
+            <div class="contentOverFlow">    
+                <button onclick="navStories()">Nothing Yet</button>
+            </div>
+            </div>
+
+        </div>
+
+        </div> 
+
+        <script src="/src/storyScript.js"></script>
+
+    </body>
+</html>

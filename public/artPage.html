@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="/styles/artStyle.css" type="text/css" media="all">
   </head>
 
-  <body>   
+  <body onload="gallerySelection(0); displayArt();">   
     <div class="tabs">
       <div>
         <a href="/index.html" id="tabBtn" class="homeBtn">home</a>
@@ -25,21 +25,13 @@
     </div>
     <div class="content">
       <div id="artGrid">
-        <!-- <div id="spotlight" class="spotlight">
-          <embed style="position: absolute;  margin-inline: 6vw; z-index: -1;" src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y3k2ZW5xamk5NWkzdXZpaWVwYzh5dGZ3eHU3Z2g0NDF3eWxwMXRoNCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9dHM/r1C9LvJhzULI32yN6b/giphy.webp">
-          <embed style="position: absolute; margin-inline: 6vw; z-index: -1;  right:0;" src="https://media3.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y3k2ZW5xamk5NWkzdXZpaWVwYzh5dGZ3eHU3Z2g0NDF3eWxwMXRoNCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9dHM/r1C9LvJhzULI32yN6b/giphy.webp">
-          <div id="spotlightArt" class="spotlight"></div>
-        </div> -->
         <div id="artOptions">          
-            <button id="colorBtn" class="optionBtn" onclick="gallerySelection(0)">color</button>
-            <button id="sketchesBtn" class="optionBtn" onclick="gallerySelection(1)">sketches</button>
-            <button id="comicsBtn" class="optionBtn" onclick="gallerySelection(2)">comics</button>
+            <a><button id="colorBtn" class="optionBtn">color</button></a>
+            <a href="/public/artPages/art_sketches.html"><button id="sketchesBtn" class="optionBtn">sketches</button></a>
+            <a href="/public/artPages/art_comics.html"><button id="comicsBtn" class="optionBtn">comics</button></a>
         </div>
         <div id="galleryGrid">
           <div>
-            <!-- <button>color</button>
-            <button>sketches</button>
-            <button>comics</button> -->
             <div id="artFilters" class="filters">
               <button id="all" class="artFilterBtn">All</button>
               <button id="cute" class="artFilterBtn">Cute</button>
@@ -50,15 +42,6 @@
               <button id="fanart" class="artFilterBtn">Fan Art</button>
               <label><input type="checkbox" id="checkComments" style="margin-left: 1vw;" checked>&larr; artist comments</label>
             </div>
-
-            <div id="comicFilters" class="filters" style="display: none;">
-              <button id="allComics" class="artFilterBtn">All</button>
-              <button id="completed" class="artFilterBtn">Completed</button>
-              <button id="ongoing" class="artFilterBtn">Ongoing</button>
-              <button id="oneShot" class="artFilterBtn">Oneshot</button>
-              <!-- <button id="sketch" class="artFilterBtn">Sketch</button> -->
-            </div>
-
 
           </div>
           <div id="gallery"></div>

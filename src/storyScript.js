@@ -143,10 +143,6 @@ function noFiles(){
 ////////////////////////
 
 //personalWorks
-const shorts = [
-    ["/docs/stories/nothingYet.txt", "Nothing Yet","xx/xx/xx"],
-    // ["/docs/stories/shorts/giraffe.txt", "Giraffe","12/07/22"],
-];
 const poetry = [
     // ["/docs/stories/nothingYet.txt", "Nothing Yet", "xx/xx/xx"],
     ["/docs/stories/poetry/addiction.txt", "Addiction", "05/19/25"],
@@ -156,6 +152,10 @@ const poetry = [
     ["/docs/stories/poetry/toLove.txt", "To Love", "18/04/22"],
     ["/docs/stories/poetry/sun.txt", "Sun", "31/03/21"],
     ["/docs/stories/poetry/theGlassLady.txt", "The Glass Lady", "17/03/21"],
+];
+const shorts = [
+    ["/docs/stories/nothingYet.txt", "Nothing Yet","xx/xx/xx"],
+    // ["/docs/stories/shorts/giraffe.txt", "Giraffe","12/07/22"],
 ];
 const novels = [
     ["/docs/stories/nothingYet.txt", "Nothing Yet", "xx/xx/xx"]
@@ -173,7 +173,6 @@ async function navStories(index = 0, whichStory = 0) {
             break;
         case 1:            
             stories = poetry;
-            // document.getElementById("myStories").style.padding = "8vh 0 1vh"; 
             document.getElementById("myStories").style.textAlign = "center"; 
             document.getElementById("myStories").style.lineHeight = "2"; 
             break;
@@ -202,13 +201,11 @@ async function navStories(index = 0, whichStory = 0) {
 }
 
 navFiles();
-navStories();
+navStories(2,1);
 
 ////////////////////////////////////
 
 function collabFont() {
-
-    backToAll();
 
     //text, titles
     document.getElementById("contentTopic").textContent = "Juniper Archives";     
@@ -291,8 +288,6 @@ function collabFont() {
     document.querySelector(':root').style.setProperty('--colorAccent', '');   
 }
 function pWorksFont() {
-
-    backToAll();
 
 
     //text, titles
@@ -393,8 +388,6 @@ function pWorksFont() {
 }
 function reviewsFont() {
 
-    backToAll();
-
     //text, titles
     document.getElementById("contentTopic").textContent = "MEDIA REVIEWS";     
     document.getElementById("contentTitle").textContent = "";  
@@ -442,14 +435,14 @@ function reviewsFont() {
     document.getElementById("optionContent").style.height = "84vh";
     document.getElementById("compartment").style.height = "83.2vh";
     
-    document.getElementById("contentMatter").style.marginRight = "15.4vh";
-    document.getElementById("contentMatter").style.marginLeft = "13vh";
+    document.getElementById("contentMatter").style.marginRight = "6.85vw";
+    document.getElementById("contentMatter").style.marginLeft = "6.85vw";
 
     document.getElementById("optionContent").style.position = "fixed";
-    document.getElementById("optionContent").style.right = "2vh";
+    document.getElementById("optionContent").style.right = "1.5vh";
 
     document.getElementById("compartment").style.position = "fixed";
-    document.getElementById("compartment").style.left = "2vh";
+    document.getElementById("compartment").style.left = "1.5vh";
 
 
     if (window.innerWidth < 820){
@@ -458,30 +451,12 @@ function reviewsFont() {
     }
 
     
-
     // BG images
     document.getElementById("compartment").style.backgroundImage = ""; 
     document.getElementById("compartment").style.backgroundSize = ""; 
     document.getElementById("optionContent").style.backgroundImage = ""; 
     document.getElementById("optionContent").style.backgroundSize = ""; 
-    
-    //root colors
-    // document.querySelector(':root').style.setProperty('--colorWhite', '#fafaff');
-    
-    // document.querySelector(':root').style.setProperty('--colorLight', '#e7e7ff');
-    // document.querySelector(':root').style.setProperty('--colorLighter', '#c4c4ff');
-    // document.querySelector(':root').style.setProperty('--colorMediumLight', '#8f8fdc');
-    // document.querySelector(':root').style.setProperty('--colorLightBG', '#12125a');
-    // document.querySelector(':root').style.setProperty('--colorLighterBG', '#1f1f70');
-    // document.querySelector(':root').style.setProperty('--colorMain', '#8d8deb');
-    // document.querySelector(':root').style.setProperty('--colorMedium', '#6767ce');
-    // document.querySelector(':root').style.setProperty('--colorMediumDark', '#4141a0');
-    // document.querySelector(':root').style.setProperty('--colorDark', '#0c0c45');
-    
-    // document.querySelector(':root').style.setProperty('--colorContent', '#fafaff');   
-    // document.querySelector(':root').style.setProperty('--colorContentText', '#1f1f70');   
 
-    // document.querySelector(':root').style.setProperty('--colorAccent', '#fffaff'); 
 
     //root colors
     document.querySelector(':root').style.setProperty('--colorWhite', '#fafffb');
@@ -586,13 +561,37 @@ document.getElementById("createReportBtn").addEventListener('click', async () =>
 // })
 
 function artComics(){
-    // gallerySelection(2);
-    window.location.href = "/public/artPage.html";
+    window.location.href = "/public/artPages/art_comics.html";
+}
+
+const floatingTitle = document.createElement("div");
+floatingTitle.className = "floatingTitle";
+
+document.body.appendChild(floatingTitle);
+
+function addFloatingTitle(element, title) {
+
+    element.addEventListener("mouseenter", () => {
+        floatingTitle.innerText = title;
+        floatingTitle.classList.add("visible");
+    });
+
+    element.addEventListener("mousemove", (e) => {
+        floatingTitle.style.left = `${e.clientX}px`;
+        floatingTitle.style.top = `${e.clientY - 50}px`;
+    });
+
+    element.addEventListener("mouseleave", () => {
+        floatingTitle.classList.remove("visible");
+    });
 }
 
 function mediaSection(section = 0) {
     
     // document.getElementById("contentMatter").style.padding = "1vh 0.5vw 7.5vh";
+    // document.getElementById("contentMatter").style.display = "inline";
+    // document.getElementById("contentMatter").style.justifyContent = "center";
+    document.getElementById("contentMatter").style.width = "78vw";
     document.getElementById("contentMatter").style.marginBottom = "10vh";
     document.getElementById("topPage").style.marginTop = "12vh"; 
     document.getElementById("topPage").style.display = "block"; 
@@ -661,6 +660,8 @@ function mediaSection(section = 0) {
         
         img.className = "rqImg";
         img.id = `queueImg${i}`;
+        
+        addFloatingTitle(img, file[0]);
 
         document.getElementById("queueImage").appendChild(img);
     });
@@ -676,6 +677,8 @@ function mediaSection(section = 0) {
         
         img.className = "rqImg";
         img.id = `reviewImg${i}`;
+
+        addFloatingTitle(img, file[0]);
 
         document.getElementById("reviewImage").appendChild(img);
 
@@ -733,10 +736,12 @@ const moviesR = [
     ["A.I. Artificial Intelligence", "(2001)", "https://cinephilecorner.com/wp-content/uploads/2026/06/ai-artificial-intelligence-movie-poster-200x300.webp"],
     ["Time Trap", "(2017)", "https://media.upflix.pl/renditions/239213/v1/poster_detail@1.webp"],
     ["Joker", "(2019)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Joker-768x1152.webp"],
-    ["Pride and Prejudice", "(2005)", "https://d39yyq6mebmxrn.cloudfront.net/legacy/tt0414387.webp"],
     // ["Jurassic Park III", "(2001)"],
     // ["Ghostbusters", "(1984)", "https://thetexastheatre.com/sites/default/files/styles/poster/public/posters/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg.webp"],
     ["Spiderman:Into the Spiderverse", "(2018)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Spider-Man-Into-the-Spider-Verse-jpg.webp"],
+    ["Barbie: Princess and the Pauper", "(2004)", "https://images.igdb.com/igdb/image/upload/t_original/co6t4p.webp"],
+    ["Barbie: 12 Dancing Princesses", "(2006)", "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/barbie_12_princesses.webp"],
+    ["Pride and Prejudice", "(2005)", "https://d39yyq6mebmxrn.cloudfront.net/legacy/tt0414387.webp"],
 ];
 const moviesQ = [
     ["The Mist", "(2007)", "https://www.acmodasi.in/amdb/images/movie/w360/0/58/the-mist-2007-67503.webp"],
@@ -750,153 +755,172 @@ const moviesQ = [
 ];
 
 const musicalR = [
-    ["The Phantom of the Opera", "by A.L.Webber"],
-    ["Epic: The Musical", "by J.Rivera-Herrans"],
-    ["Hamilton", "by L.M.Miranda"],
-    ["Hadestown", "by A.Mitchell"],
-    ["The Hunchback of Notre Dame", "by A.Menken and S.Schwartz"],
-    ["Anastasia", "by S.Flaherty and L.Ahrens"],
-    ["Jekyll & Hyde", "by L.Bricusse, F.Wildhorn and S.Cuden"],
-    ["Death Becomes Her", "J.Mattison and N.Carey"],
-    ["The Guy Who Didn't Like Musicals", "by StarKid Productions"],
-    ["Twisted", "by StarKid Productions"],
-    ["36 Questions", "by C.Littler and E.Winter"],
-    ["Les Misérables", "by CM.Schönberg and H.Kretzmer"],
-    ["Into the Woods", "by S.Sondheim"],
-    ["Six", "by M.Z.Danielewski"],
-    ["Chicago", "by J.Kander and F.Ebb"],
+    ["The Phantom of the Opera", "by A.L.Webber", "https://www.broadwaysd.com/wp-content/uploads/2026/03/PHANTOM-main.webp"],
+    ["Epic: The Musical", "by J.Rivera-Herrans", "https://smartbitchestrashybooks.com/WP/wp-content/uploads/2025/02/Epic_The_Musical_Album_Cover-300x300.webp"],
+    ["Hamilton", "by L.M.Miranda", "https://www.acmodasi.in/amdb/images/movie/w360/55/65/hamilton-2025-175877.webp"],
+    ["Hadestown", "by A.Mitchell", "https://www.acmodasi.in/amdb/images/movie/w360/176/6/hadestown-west-end-cast-2024--1591061.webp"],
+    ["The Hunchback of Notre Dame", "by A.Menken and S.Schwartz", "https://paragonstudios.org/wp-content/uploads/2024/06/hunchback.webp"],
+    ["Anastasia", "by S.Flaherty and L.Ahrens", "https://music.stanford.edu/sites/music/files/styles/hs_medium_square_360x360/public/events/localist/anastasia-win27-3_54541349181053.jpg.webp"],
+    ["Jekyll & Hyde", "by L.Bricusse, F.Wildhorn and S.Cuden", "https://a10.gaanacdn.com/gn_img/albums/Bp1bAynb02/p1bAevzgb0/size_l_1784979707.webp"],
+    ["Death Becomes Her", "J.Mattison and N.Carey", "https://www.broadwaysd.com/wp-content/uploads/2026/02/DBH-main-1.webp"],
+    ["The Guy Who Didn't Like Musicals", "by StarKid Productions", "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4f/TGWDLM_Poster.jpeg/250px-TGWDLM_Poster.jpeg"],
+    ["Twisted", "by StarKid Productions", "https://upload.wikimedia.org/wikipedia/en/0/01/Twisted_dvd_cover.png"],
+    ["36 Questions", "by C.Littler and E.Winter", "https://thumb.wikimedia.org/wikipedia/en/thumb/3/34/36_Questions_Podcast_Logo.webp/250px-36_Questions_Podcast_Logo.webp"],
+    ["Les Misérables", "by CM.Schönberg and H.Kretzmer", "https://www.broadwaysd.com/wp-content/uploads/2025/04/Les-Mis-main.webp"],
+    ["Into the Woods", "by S.Sondheim", "https://nhehs.gdst.net/wp-content/uploads/2025/10/into-the-woods-poster-jpg.webp"],
+    ["Six", "by M.Z.Danielewski", "https://www.kravis.org/wp-content/uploads/2026/04/SIX-The-MusicalF.webp"],
+    ["Chicago", "by J.Kander and F.Ebb", "https://mediaclature.com/wp-content/uploads/2022/03/Chicago_original_film_art_spo_5000x.webp"],
 ];
 const musicalQ = [
-    ["The Book of Mormon", "by T.Parker, M.Stone and R.Lopez"],
-    ["& Juliet", "by M.Martin"],
+    ["The Book of Mormon", "by T.Parker, M.Stone and R.Lopez", "https://broadwayscorecard.com/images/shows/the-book-of-mormon-west-end-2024/poster.webp"],
+    ["& Juliet", "by M.Martin", "https://broadwayscorecard.com/images/shows/and-juliet-2022/poster.webp"],
 ];
 
 const comicsR = [
-    ["Red River", "by Shinohara C."],
-    ["Fom Far Away", "by Hikawa K."],
-    ["7 Seeds", "by Tamura Y."],
-    ["One Husband is Enough", "by SY.Go"],
-    ["Trapped/Olgami", "by Haemuri"],
-    ["The Golden Forest", "by Gyeon-Ji, SR.Yun"],
-    ["Greatest State Developer", "by BG.Mun, HM.Lee "],
-    ["Painter Who Draws Dungeons", "by O-Sot and Chwimigeuljuui"],
-    ["44th Survival Period Class", "by SangC"],
-    ["Surviving Romance", "by Y.Lee"],
-    ["The Knight and her Emperor", "by Anyeongwonsungi, Gyeoul and He-Yum"],
-    ["Delicious in Dungeon", "by Kui R."],
-    ["Demon Slayer", "by Gotouge K."],
-    ["The Water Dragon's Bride", "by Touma R."],
-    ["Basara", "by Tamura Y."],
-    ["Tokyo Crazy Paradise", "by Nakamura Y."],
-    ["Primitive Boyfriend", "by Kitafuku Y."],
-    ["Why Raeliana Ended Up at the Duke's Mansion", "by Go-Rae"],
-    ["Cheese in the Trap", "by Sunkki"],
-    ["Concubine Walkthrough", "by BongBong"],
-    ["Jack: The American Ghost", "by JH.Han"],
-    ["Empress of Another World", "by YY.Lee and SR.Im"],
-    ["For Better or For Worse", "by HD.No"],
-    ["I Choose the Emperor Ending", "by SO.Kim"],
-    ["Within the Villainess", "by Makiburo and Shiraume N."],
-    ["As you Wish Prince", "by Mokgamgi"],
-    ["Another Typical Fantasy Romance", "by Wolhet"],
-    ["Winter Woods", "by Cosmos"],
-    ["Kneel Before Me", "by Sosu"],
-    ["1/2 Prince", "by Yu W."],
-    ["Glass Mask", "by Miuchi S."],
-    ["Uzumaki", "by Ito J."],
-    ["Yakuza Fiancé", "by Konishi A."],
+    ["Red River", "by Shinohara C.", "https://www.acmodasi.in/amdb/images/tv/w360/31/40/red-river-2026-1225017.webp"],
+    ["Fom Far Away", "by Hikawa K.", "https://i0.wp.com/finalweapon.net/wp-content/uploads/2026/07/from-far-away-teaser.webp"],
+    ["7 Seeds", "by Tamura Y.", "https://www.manga-news.com/public/images/series/.7seeds-1-pika_large.webp"],
+    ["One Husband is Enough", "by SY.Go", "https://toonz.to/uploads/covers/one-husband-is-enough.webp"],
+    ["Trapped/Olgami", "by Haemuri", "https://cdn.anisearch.es/images/manga/cover/62/62350_600.webp"],
+    ["Villains Are Destined to Die", "by G.Gwon", "https://img.sos-dan.net/720/01K/G/B/Q93JH1CDHDBAGSE1TXMBY.webp"],
+    ["The Golden Forest", "by Gyeon-Ji, SR.Yun", "https://i.namu.wiki/i/Z_4ZgY-qT14BF9VzgjW4ll31OWbEI2fdkGDqNqIFvOvnfqcz_DB6Bvxr83G4x6DvGhFWhWY6itPbs190xHpfPQ.webp"],
+    ["Greatest State Developer", "by BG.Mun, HM.Lee ", "https://http2.mlstatic.com/D_NQ_NP_839180-MLA112011289908_062026-O.webp"],
+    ["Painter Who Draws Dungeons", "by O-Sot and Chwimigeuljuui", "https://i.namu.wiki/i/3BNmAjVa7nG_5rJpWDzFyGn-lJTgf9H0T2ITRYi4dGjbt2YYQZIZfoOnwSsUrxipt2LeHMG-fIGWNU03zKiFcQ.webp"],
+    ["44th Survival Period Class", "by SangC", "https://covers.mangatime.net/9e6887a7-3140-4e0e-af3d-0ea40cc7cc26/1f5e6b28a0243eba90aac930687f7cb907f8d7c9_360.webp"],
+    ["Surviving Romance", "by Y.Lee", "https://i.namu.wiki/i/iNb7bdyIWW6pehyiENZWVdjYvQ0iLzMn_JzZhkigCp-0Dlclq5b2Zyg6YEUVSJLw2DoF8ndFYSZxC8mf0Q5ukQ.webp"],
+    ["The Knight and her Emperor", "by Anyeongwonsungi, Gyeoul and He-Yum", "https://i.namu.wiki/i/fqTeuSKrBiCq-4aBRrhvid4qNa3hwijdU1Mvk_LS7qIwTSzigdcFNtU7WqMFQz2qlO6PsOYGK4l4LZqojgj6Mg.webp"],
+    ["Delicious in Dungeon", "by Kui R.", "https://aniimeshop.com/cdn/shop/files/MANG3124_1024x1024.webp"],
+    ["Demon Slayer", "by Gotouge K.", "https://titanhobbygames.com/cdn/shop/files/Demon_Slayer_Vol_1.webp"],
+    ["The Water Dragon's Bride", "by Touma R.", "https://images.kupujemprodajem.com/photos/oglasi/7/94/161512947/big-161512947_69d358a5d67f40-57305730the_water_drago.webp"],
+    ["Basara", "by Tamura Y.", "https://img.sos-dan.net/720/01K/G/B/BKTH55ZE091E9YJGAHVDW.webp"],
+    ["Tokyo Crazy Paradise", "by Nakamura Y.", "https://covers.mangatime.net/9e6c6781-1d71-4f9f-8f6f-5124278e6367/f3baf9197135efe54a3e63bca8d7ef7641e5c097_360.webp"],
+    ["Primitive Boyfriend", "by Kitafuku Y.", "https://img.sos-dan.net/1200/01K/G/9/BSK77GB3R5NW06ZQ6VWMM.webp"],
+    ["Why Raeliana Ended Up at the Duke's Mansion", "by Go-Rae", "https://waltscomicshop.com/cdn/shop/files/why-raeliana-ended-up-at-the-dukes-mansion-gn-vol-08-3691649_grande.webp"],
+    ["Cheese in the Trap", "by Sunkki", "https://www.manga-news.com/public/images/series/Cheese_in_the_trap_1_kbooks.webp"],
+    ["Concubine Walkthrough", "by BongBong", "https://cdn.myanimelist.net/images/manga/2/331192.jpg"],
+    ["Jack: The American Ghost", "by JH.Han", "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/85267-hYAelWb5UZNJ.jpg"],
+    ["Empress of Another World", "by YY.Lee and SR.Im", "https://covers.mangatime.net/9e0acea0-b5a5-4571-b750-fed66fb5f8d4/2427a6f201db67e3825dc90a741f4b9281596823_1080.webp"],
+    ["For Better or For Worse", "by HD.No", "https://covers.mangatime.net/9e1e6c69-4d22-463c-aebf-a80fbfde53ba/de6158cc0464ee9ddc74cab2e7a6b3d79aabba9a_360.webp"],
+    ["I Choose the Emperor Ending", "by SO.Kim", "https://d1ed0vta5mrb00.cloudfront.net/comics/127/thumbnails/134x194_6392ea1e-89a0-4bd5-9ece-6faa3005ad44.jpg"],
+    ["Within the Villainess", "by Makiburo and Shiraume N.", "https://www.manga-news.com/public/images/series/The_One_Within_the_Villainess_-_Tome_01_-_Meian.webp"],
+    ["As you Wish Prince", "by Mokgamgi", "https://files.kenmei.co/uploads/manga_series/26978/cover/webp-thumbnail-large-6968ffec27003d76e60cb78523ba3342.webp"],
+    ["Another Typical Fantasy Romance", "by Wolhet", "https://covers.mangatime.net/9e17ac0d-0365-4045-9ff6-ce72d926864b/bd27b947ad5bef4cf2f4855e6b8094f077ba5359_1080.webp"],
+    ["Winter Woods", "by Cosmos", "https://i.namu.wiki/i/cPzL-QW15RCxG0xqJhwg-1XXVZNkPvhdTiQx_67-uZDyIj-Xkh8L-7wjMZpjIGy-DfXknPgy0gd8JFMTLmmBgA.webp"],
+    ["Kneel Before Me", "by Sosu", "https://covers.mangatime.net/9e1f04f6-64f9-4ba8-b8ae-a3e0e9f86dc5/b4a23347ffa7c957fb5c098bf08c3b89088e6d5b_1080.webp"],
+    ["1/2 Prince", "by Yu W.", "https://www.manga-news.com/public/images/series/.1_2_Prince_-_Perfect_Edition_T1_-_Komogi_large.webp"],
+    ["Glass Mask", "by Miuchi S.", "https://www.acmodasi.in/amdb/images/tv/w360/3/51/glass-mask-2005-1433208.webp"],
+    ["Uzumaki", "by Ito J.", "https://img.sos-dan.net/1200/01K/G/B/GMN2Z8QMW5FNDM8BDHF4K.webp"],
+    ["Yakuza Fiancé", "by Konishi A.", "https://blackwells.co.uk/jacket/l/9781685795450.webp"],
 ];
 const comicsQ = [
-    ["Emperor Hunt", "by Supirang"],
-    ["Lord of Mysteries", "by Cuttlefish That Loves Diving"],
-    ["Omniscient Reader", "by Singsyong and UMI"],
-    ["Absolute Regression", "by JP and YH.Jang"],
-    ["Hand Jumper", "by SLEEPACROSS"],
-    ["Undead Unlock", "by Tozuka Y."],
-    ["Your Throne", "by Sam"],
-    ["Firefly Wedding", "by Tachibana O."],
-    ["The king's Beast", "by Touma R."],
-    ["Fog Land", "by POGO"],
-    ["Shotgun Boy, Sweet Home", "by C.Kim"],
-    ["Pyramid Game", "by Dalgonyak"],
-    ["Guardians of the Lamb", "by Juns"],
+    ["Emperor Hunt", "by Supirang", "https://cdn.anisearch.com/images/manga/cover/86/86163_600.webp"],
+    ["Omniscient Reader", "by Singsyong and UMI", "https://animeuknews.net/app/uploads/2024/02/9798400901065.jpg.webp"],
+    ["Absolute Regression", "by JP and YH.Jang", "https://i.namu.wiki/i/gziMZubGTnDB5V6OdAnzynFIvaRygHCBJ5T_w-L8Ix7jM_M2xvrpQHPVZcV1pG_HhYei3uCY0HirFH8pbN48HQ.webp"],
+    ["Hand Jumper", "by SLEEPACROSS", "https://s.mfcdn.nl/images/poster/b/6d/b6df327b83136b174e1014ad16f37430.webp"],
+    ["Undead Unlock", "by Tozuka Y.", "https://revisterianippur.com/wp-content/uploads/2025/01/9791387547677.webp"],
+    ["Your Throne", "by Sam", "https://thekmeal.com/wp-content/uploads/2022/09/The_Series.webp"],
+    ["Firefly Wedding", "by Tachibana O.", "https://img.sos-dan.net/720/01K/G/9/S7R98P4R9WADCNET4R543.webp"],
+    ["The King's Beast", "by Touma R.", "https://www.fumetteriatsutsumi.it/wp-content/uploads/2025/05/The-Kings-Beast-9-450x660.webp"],
+    ["Fog Land", "by POGO", "https://covers.mangatime.net/0199c67f-6837-71bc-98b3-7f37a0149778/379e37c93c107cdf01db4252f721bcb3c5579345_1080.webp"],
+    ["Shotgun Boy, Sweet Home", "by C.Kim", "https://covers.mangatime.net/9e421672-3de6-40eb-90ff-24a66c574d0a/7ab1df6f461f6e375818afefb0d8bba89039cdb6_1080.webp"],
+    ["Pyramid Game", "by Dalgonyak", "https://www.manga-news.com/public/images/dvd/pyramid-game-anime.webp"],
+    ["Guardians of the Lamb", "by Juns", "https://i.namu.wiki/i/wML7c-wa-of6Nz-4IZAFBYmsYYFVZe1sNM4jtADdq6zoCkH2XmsoUUjwgtVOwh9ha9zOn1a58JyatZrHqTa9RA.webp"],
+    ["Lord of Mysteries", "by Cuttlefish That Loves Diving", "https://asianmoviepulse.com/wp-content/uploads/2026/05/Lord-of-mysteries.webp"],
 ];
 
 const gameR = [ 
-    ["Fire Emblem: Three Houses", "by Intelligent Systems and Koei Tecmo"], 
-    ["Zelda: Breath of the Wild", "by Nintendo"],  
-    ["Zelda: Ocarina of Time", "by Nintendo"], 
-    ["ENA: Dream BBQ", "by ENA team"],  
-    ["Slay the Princess", "by Black Tabby Games"], 
-    ["Horizon: Zero Dawn", "by Guerilla Games"], 
-    ["Story of Seasons: grand Bazaar", "by Marvelous Inc"], 
-    ["Spore", "by Maxis, EA"],   
-    ["Shinkansen 0", "by Chilla's Art"],   
+    ["Zelda: Breath of the Wild", "by Nintendo", "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p2d.webp"],  
+    ["Zelda: Ocarina of Time", "by Nintendo", "https://s.pacn.ws/1/p/1fz/the-legend-of-zelda-ocarina-of-time-935529.3.webp"], 
+    ["Fire Emblem: Three Houses", "by Intelligent Systems and Koei Tecmo", "https://cdn.criticdb.com/storage/v1/object/public/gamecards/107750/Fire%20Emblem%20Three%20Houses%20Cover.webp"], 
+    ["Baldur's Gate 3", "by Larian Studios", "https://bg3.wiki/w/images/5/5d/Baldur%27s_Gate_3_Cover_Art_Early_Access.webp"], 
+    ["Slay the Princess", "by Black Tabby Games", "https://images.igdb.com/igdb/image/upload/t_1080p/co501b.webp"], 
+    ["ENA: Dream BBQ", "by ENA team", "https://images.igdb.com/igdb/image/upload/t_original/co62ei.webp"],  
+    ["Pokemon: Y", "by Game Freak", "https://images.igdb.com/igdb/image/upload/t_1080p_2x/co1z9m.webp"],  
+    ["Pokemon: Black", "by Game Freak", "https://images.igdb.com/igdb/image/upload/t_cover_big/co1z1x.webp"],  
+    ["Pokemon: Diamond", "by Game Freak", "https://images.igdb.com/igdb/image/upload/t_cover_big/co1zht.webp"],  
+    ["Pokemon: Ruby", "by Game Freak", "https://recomp.gg/media/pokemon-ruby-sapphire/cover-528.585711f254.webp"],  
+    ["Horizon: Zero Dawn", "by Guerilla Games", "https://images.igdb.com/igdb/image/upload/t_original/co90ti.webp"], 
+    ["Super Mario Odyssey", "by Nintendo", "https://s.pacn.ws/1/p/1f3/super-mario-odyssey-919891.1.webp"],  
+    ["Rune Factory 4", "by Marvelous Inc", "https://images.igdb.com/igdb/image/upload/t_cover_big/co40eo.webp"], 
+    ["Detroit: Become Human", "by Quantic Dream", "https://img.lazcdn.com/g/p/10d7497ef7f0f8108df3983cebf86e9f.jpg_960x960q80.jpg_.webp"], 
+    ["Style Savvy", "by Syn Sophia", "https://images.igdb.com/igdb/image/upload/t_cover_big/co4o3z.webp"], 
+    ["Untitled Goose Game", "by House House", "https://images.igdb.com/igdb/image/upload/t_original/co1vqc.webp"],
+    ["Little Big Planet", "by Media Molecule", "https://images.igdb.com/igdb/image/upload/t_cover_big/co4p0f.webp"],  
+    ["Stardew Valley", "by ConcernedApe", "https://images.igdb.com/igdb/image/upload/t_original/co27vj.webp"], 
+    ["Spore", "by Maxis, EA", "https://assets.games.gg/spore_cover_1826992d24.webp"],   
+    ["Dead Space", "by Visceral Games", "https://images.igdb.com/igdb/image/upload/t_1080p_2x/cobkv5.webp"],  
+    ["Little Nightmares I-II", "by Tarsier Studios", "https://zeroxgames.gg/wp-content/uploads/2025/08/Little-Nightmares-I-II.webp"],  
+    ["Inside", "by Play Dead", "https://nwrucavzqdfvebhiiern.supabase.co/storage/v1/object/public/game_covers/1bc0ad41-4465-4f13-88de-d7b0b43d8213.webp"],  
+    ["Shinkansen 0", "by Chilla's Art", "https://images.igdb.com/igdb/image/upload/t_original/co7y5z.webp"],   
 ];
 const gameQ = [
-    ["Assasin's Creed: Odyssey", "by Ubisoft"], 
-    ["Octopath Traveler I,II,0", "by Square Enix"], 
-    ["Outer Wilds", "by Mobious Digital"], 
-    ["Final Fantasy VI,IX", "by Square Enix"], 
-    ["Dragon Quest III", "by Square Enix"], 
-    ["South of Midnight", "by Compulsion Games"], 
-    ["Stacklands", "by Sokpop Collectives"], 
+    ["Assasin's Creed: Odyssey", "by Ubisoft", "https://images.igdb.com/igdb/image/upload/t_1080p/co2nul.webp"], 
+    ["Octopath Traveler I,II,0", "by Square Enix", "https://www.gdgames.com.au/cdn/shop/files/octopath-traveler-octopath-traveler-ii-bundle-nintendo-switch-gd-games-blake-1.webp"], 
+    ["Outer Wilds", "by Mobious Digital", "https://images.igdb.com/igdb/image/upload/t_cover_big/co65ac.webp"], 
+    ["Story of Seasons: grand Bazaar", "by Marvelous Inc", "https://cdn.bynogame.com/games/1779833080837573128-8806189466604.webp"], 
+    ["Omori", "by Omocat", "https://assets.games.gg/small_omori_cover_cover_32e9017845.webp"], 
+    ["Final Fantasy VI,IX", "by Square Enix", "https://static.driffle.com/media-gallery/prod/166551331973332200_Final_Fantasy_VI.webp"], 
+    ["Dragon Quest III", "by Square Enix", "https://images.igdb.com/igdb/image/upload/t_original/co8d90.webp"], 
+    ["South of Midnight", "by Compulsion Games", "https://nfapi.noobfeed.com/storage/media/27712/south-of-midnight.webp"], 
+    ["Dressmaker", "by Cozy Lives", "https://tposegaming.com/wp-content/uploads/2026/09/Dressmaker-Tag-Cover.webp"], 
+    ["Stacklands", "by Sokpop Collectives", "https://images.igdb.com/igdb/image/upload/t_original/co4rpb.webp"], 
+    ["Red Dead Redemption", "by Rockstar Games", "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.webp"], 
 ];
 
 const showR = [
-    ["Avatar the Last Airbender", "(2005-2008)"],
-    ["MobPsycho 100", "(2016-2022)"],
-    ["Doctor Who (S1-S9)", "(2005-2015)"],
-    ["Sherlock", "(2010-2017)"],
-    ["Amphibia", "(2019-2022)"],
-    ["The Promised Neverland (S1)", "(2020)"],
-    ["Gachiakuta", "(2025)"],
-    ["The Legend of Korra", "(2012-2014)"],
-    ["Zenshu", "(2025)"],
-    ["Blood C", "(2011)"],
-    ["Toilet-Bound Hanako-kun", "(2020-2025)"],
-    ["Demon Slayer:Kimetsu no Yaiba", "(2019-2024)"],
-    ["The Twilight Zone", "(1959-1964)"],
-    ["Star vs the Forces of Evil", "(2015-2019)"],
-    ["Over the Garden Wall", "(2014)"],
-    ["Amnesia", "(2013)"],
-    ["Akudama Drive", "(2020)"],
-    ["Fruit Basket", "(2019-2021)"],
-    ["Mermaid Melody: Pitchi Pitchi Pitch", "(2003-2004)"],
-    ["Tokyo Mew Mew", "(2002-2003)"],
-    ["Shugo Chara!", "(2007-2008)"],
-    ["Pretear", "(2001)"],
-    ["UFO Baby", "(1998-2002)"],
+    ["Avatar the Last Airbender", "(2005-2008)", "https://www.acmodasi.in/amdb/images/tv/w360/0/2/avatar-the-last-airbender-2005-1314157.webp"],
+    ["MobPsycho 100", "(2016-2022)", "https://www.acmodasi.in/amdb/images/tv/w360/6/70/mob-psycho-100-2016-1308665.webp"],
+    ["Doctor Who (S1-S9)", "(2005-2015)", "https://www.acmodasi.in/amdb/images/movie/w360/31/31/doctor-who-the-day-of-the-doctor-2013-140384.webp"],
+    ["Sherlock", "(2010-2017)", "https://www.acmodasi.in/amdb/images/tv/w360/1/98/sherlock-2010-1296803.webp"],
+    ["Amphibia", "(2019-2022)", "https://www.acmodasi.in/amdb/images/tv/w360/8/53/amphibia-2019-1322808.webp"],
+    ["The Promised Neverland (S1)", "(2020)", "https://www.acmodasi.in/amdb/images/tv/w360/8/30/the-promised-neverland-2019-1429597.webp"],
+    ["Gachiakuta", "(2025)", "https://www.acmodasi.in/amdb/images/tv/w360/25/67/gachiakuta-2025-1315596.webp"],
+    ["The Legend of Korra", "(2012-2014)", "https://www.acmodasi.in/amdb/images/tv/w360/3/38/the-legend-of-korra-2012-1287380.webp"],
+    ["Zenshu", "(2025)", "https://www.acmodasi.in/amdb/images/tv/w360/24/98/zenshu-2025-1484265.webp"],
+    ["Blood C", "(2011)", "https://www.openingpedia.com/media/animes/bee6be49ac87db8d22fa3d9f.webp"],
+    ["Toilet-Bound Hanako-kun", "(2020-2025)", "https://www.acmodasi.in/amdb/images/tv/w360/9/52/toilet-bound-hanako-kun-2020-1358440.webp"],
+    ["Demon Slayer:Kimetsu no Yaiba", "(2019-2024)", "https://www.acmodasi.in/amdb/images/movie/w360/80/24/demon-slayer-kimetsu-no-yaiba-mt-natagumo-arc-2021-1017469.webp"],
+    ["The Twilight Zone", "(1959-1964)", "https://www.acmodasi.in/amdb/images/tv/w360/0/63/the-twilight-zone-1959-1305853.webp"],
+    ["Star vs the Forces of Evil", "(2015-2019)", "https://media.ipetitions.com/media/petitions/2026/9/902e8d0a-bd9c-44bd-9c69-c077721edf43.webp"],
+    ["Over the Garden Wall", "(2014)", "https://www.acmodasi.in/amdb/images/tv/w360/6/16/over-the-garden-wall-2014-1454497.webp"],
+    ["Amnesia", "(2013)", "https://www.openingpedia.com/media/animes/1026f21c183b9588665fe78d.webp"],
+    ["Akudama Drive", "(2020)", "https://www.manga-news.com/public/images/dvd/Akudama_Drive_anime-visual-2.webp"],
+    ["Fruit Basket", "(2019-2021)", "https://www.arthipo.com/image/cache/catalog/poster/anime/1-699/anime330-fruits-basket-anime-manga-poster-779x1100.webp"],
+    ["Mermaid Melody: Pitchi Pitchi Pitch", "(2003-2004)", "https://cdn.suruga-ya.com/database/pics_webp/game/128013939.jpg.webp"],
+    ["Tokyo Mew Mew", "(2002-2003)", "https://www.openingpedia.com/media/animes/7f5fd96ef9cc3e823627ddcf.webp"],
+    // ["Shugo Chara!", "(2007-2008)", "https://www.arthipo.com/image/cache/catalog/poster/anime/1898-2381/anime2254-shugo-chara-anime-manga-poster-796x1100.webp"],
+    ["Pretear", "(2001)", "https://media.upflix.pl/renditions/1092530/v0/poster_detail@1.webp"],
+    ["UFO Baby", "(1998-2002)", "https://cdn.suruga-ya.com/database/pics_webp/game/128001059.jpg.webp"],
 ];
 const showQ = [
-    ["Blood +", "(2005-2006)"],
-    ["Fullmetal Alchemist: Brotherhood", "(2009-2010)"],
-    ["Better Call Saul", "(2015-2022)"],
-    ["Severance", "(2022)"],
-    ["Bye Bye, Earth", "(2024-2025)"],
-    ["Trigun Stampede", "(2023)"],
-    ["The Melancholy of Haruhi Suzumiya", "(2006-2009)"],
-    ["Jaadugar", "(2026)"],
-    ["Code Geass: Lelouch of the Rebellion", "(2006-2008)"],
-    ["Link Click", "(2021)"],
-    ["Puella Magi Madoka Magica", "(2011)"],
-    ["Cowboy Bebop", "(1998-1999)"],
+    ["Blood +", "(2005-2006)", "https://cdn.myanimelist.net/images/anime/10/10183l.webp"],
+    ["Fullmetal Alchemist: Brotherhood", "(2009-2010)", "https://noahsbarks.com/wp-content/uploads/2024/09/fma-brotherhood-683x1024.webp"],
+    // ["Better Call Saul", "(2015-2022)"],
+    ["Severance", "(2022)", "https://www.acmodasi.in/amdb/images/tv/w360/9/53/severance-2022-1286356.webp"],
+    ["Bye Bye, Earth", "(2024-2025)", "https://www.manga-news.com/public/images/dvd/bye-bye-earth-saison-2-anime.webp"],
+    ["Trigun Stampede", "(2023)", "https://cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.8/229844/trigun-stargaze-english.jpg.webp"],
+    ["The Melancholy of Haruhi Suzumiya", "(2006-2009)", "https://i.namu.wiki/i/-me2Beqxs-5Qh9Ybxuk5jz50BaABWwxF_icChFGDpf4vDJGjl8FFwO-uVizsaEXikqHN-gdAilliHNgURC-F4w.webp"],
+    ["Jaadugar", "(2026)", "https://storage.googleapis.com/studio-design-asset-files/projects/wQOVen8VWD/s-4117x5819_v-frms_webp_825e2831-f54e-4960-90e4-14f6e996dbf2_regular.webp"],
+    ["Code Geass: Lelouch of the Rebellion", "(2006-2008)", "https://www.manga-news.com/public/images/dvd/Code-Geass-trilogie-film-2-visual.webp"],
+    ["Link Click", "(2021)", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRonN9lJwMc4dTYd6-4_33FikIPIyeUaFa4HYbwOhZvlovn_B0FZZrEpnX&s=10"],
+    ["Puella Magi Madoka Magica", "(2011)", "https://ramenparados.com/wp-content/uploads/2025/03/Puella_Magi_Madoka_Magica.webp"],
+    ["Cowboy Bebop", "(1998-1999)", "https://niewmedia.com/wp-content/uploads/2026/10/74963f2577298decb5134db520ca5cc9-905x1280.webp"],
 ];
 
 
 
-function backToAll(){ 
-    document.getElementById("mediaOptionChoice").style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cm9rZG0zM2w1MnUzc3I0dnlubDM2eGQxaDN2aGc5OG5sa2RmNWV3bSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/e5Sm1mk2alacB3DuFZ/giphy.webp)"; 
-    document.getElementById("mediaChoices").style.display = "grid"; 
-    document.getElementById("mediaOptionsContent").style.display = "none";  
-    document.getElementById("backBtnMedia").style.display = "none"; 
-    document.getElementById("topPage").style.display = "none"; 
-    document.getElementById("mediaContent").style.display = "none"; 
+// function backToAll(){ 
+//     document.getElementById("mediaOptionChoice").style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cm9rZG0zM2w1MnUzc3I0dnlubDM2eGQxaDN2aGc5OG5sa2RmNWV3bSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/e5Sm1mk2alacB3DuFZ/giphy.webp)"; 
+//     document.getElementById("mediaChoices").style.display = "grid"; 
+//     document.getElementById("mediaOptionsContent").style.display = "none";  
+//     document.getElementById("backBtnMedia").style.display = "none"; 
+//     document.getElementById("topPage").style.display = "none"; 
+//     document.getElementById("mediaContent").style.display = "none"; 
 
-    document.getElementById("contentMatter").style.marginBottom = "0";
+//     document.getElementById("contentMatter").style.marginBottom = "0";
 
-    document.getElementById("backBtnMedia").onclick = () => { backToAll(); };
-    document.getElementById("mediaOptionChoice").onclick = () => { backToAll(); };
-}
+//     document.getElementById("backBtnMedia").onclick = () => { backToAll(); };
+//     document.getElementById("mediaOptionChoice").onclick = () => { backToAll(); };
+// }
 
-backToAll();
+// backToAll();

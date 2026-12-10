@@ -16,6 +16,10 @@
     cursor: url('https://cdn.cursors-4u.net/previews/memes-escritura-89bce11ce194-6f36a623-preview-48.webp') 16 23, auto !important;
 }
 
+a{
+    text-decoration: none;
+}
+
 
 .tabs{   
     display: grid; 
