@@ -431,6 +431,10 @@ function reviewsFont() {
     document.getElementById("optionContent").style.borderRadius = "30px";
     document.getElementById("contentMatter").style.borderRadius = "30px";
     document.getElementById("compartment").style.borderRadius = "30px";
+
+    document.getElementById("contentMatter").style.backgroundColor = "var(--colorLighterTransparentish)";
+    // document.getElementById("contentMatter").style.backgroundColor = "transparent";
+    // document.getElementById("contentMatter").style.background = "linear-gradient(180deg,rgba(109, 168, 143, 0.8) 55%, rgba(232, 193, 210, 0.9) 100%)"
     
     document.getElementById("optionContent").style.height = "84vh";
     document.getElementById("compartment").style.height = "83.2vh";
@@ -560,141 +564,17 @@ document.getElementById("createReportBtn").addEventListener('click', async () =>
 //     window.alert("hi");
 // })
 
-function artComics(){
-    window.location.href = "/public/artPages/art_comics.html";
-}
-
-const floatingTitle = document.createElement("div");
-floatingTitle.className = "floatingTitle";
-
-document.body.appendChild(floatingTitle);
-
-function addFloatingTitle(element, title) {
-
-    element.addEventListener("mouseenter", () => {
-        floatingTitle.innerText = title;
-        floatingTitle.classList.add("visible");
-    });
-
-    element.addEventListener("mousemove", (e) => {
-        floatingTitle.style.left = `${e.clientX}px`;
-        floatingTitle.style.top = `${e.clientY - 50}px`;
-    });
-
-    element.addEventListener("mouseleave", () => {
-        floatingTitle.classList.remove("visible");
-    });
-}
-
-function mediaSection(section = 0) {
-    
-    // document.getElementById("contentMatter").style.padding = "1vh 0.5vw 7.5vh";
-    // document.getElementById("contentMatter").style.display = "inline";
-    // document.getElementById("contentMatter").style.justifyContent = "center";
-    document.getElementById("contentMatter").style.width = "78vw";
-    document.getElementById("contentMatter").style.marginBottom = "10vh";
-    document.getElementById("topPage").style.marginTop = "12vh"; 
-    document.getElementById("topPage").style.display = "block"; 
-
-    document.getElementById("mediaChoices").style.display = "none";  
-    document.getElementById("mediaContent").style.display = "grid";     
-    document.getElementById("mediaOptionsContent").style.display = "grid";  
-    document.getElementById("backBtnMedia").style.display = "block";  
-
-    const mediaOption = document.getElementById("mediaOptionChoice");
-    inQueue.innerHTML = "";
-    reviewLinks.innerHTML = "";
-    reviewImage.innerHTML = "";
-    queueImage.innerHTML = "";
-
-    var mediaQ;
-    var mediaR;
-
-    switch (section) {
-        case 0: // Books
-            mediaOption.style.backgroundImage = "url(https://media4.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YzdoMDQyamZhMXRpeHNlcDZwd3ZrZnY2NDd2ODIxNWN2Y3A0b2drbSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/49rT83vImGrmKkMiMg/giphy.webp)";
-            mediaQ = bookQ;
-            mediaR = bookR;
-            break;
-
-        case 1: // Movies
-            mediaOption.style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmpoanVzODQ2NXpnaXJ5dHZiMXc3NXhhMm0zMnh6cWp5OWNnamQ4ayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/HSzEKkRNHUQQrmVA5V/giphy.webp)";
-            mediaQ = moviesQ;
-            mediaR = moviesR;
-            break;
-
-        case 2: // Musicals
-            mediaOption.style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmJid2Q1MG5pejE2dHA5dHpiZzJhbjZiNnU0dW14cW10cGMzeDNjaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/l1TSG7JPiiKAwbR8px/giphy.webp)";
-            mediaQ = musicalQ;
-            mediaR = musicalR;
-            break;
-
-        case 3: // Comics
-            mediaOption.style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWZ4dmZoODJvNWpzaXl2ZHk2dXZrajBxY2I4YTU1NGowNGplYWZweiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/pL8MgnJN9OyWIAeF8P/giphy.webp)";
-            mediaQ = comicsQ;
-            mediaR = comicsR;
-            break;
-
-        case 4: // Games
-            mediaOption.style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YmM1eWNjNnBrNXF5NTNoNzQ5dWxpejBmY3dxOHlobGFzZTZueWhiaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/jgbx0QNbTZPQDbsxSx/200.webp)";
-            mediaQ = gameQ;
-            mediaR = gameR;
-            break;
-
-        case 5: // Shows
-            mediaOption.style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGkxeDdkOHR6NjQwZTNoYmFyaW0wN3VvcmRyZDV6enFraml2NHZmZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/E187hGSW3GK7iV75ty/giphy.gif)";
-            mediaQ = showQ;
-            mediaR = showR;
-            break;
-    }
-    
-    mediaQ.forEach((file, i) => {
-        const list = document.createElement("ul");
-
-        list.innerText = `> ${file[0]}`;
-
-        document.getElementById("inQueue").appendChild(list);
-
-        const img = document.createElement("img");
-        img.src = file[2];
-        
-        img.className = "rqImg";
-        img.id = `queueImg${i}`;
-        
-        addFloatingTitle(img, file[0]);
-
-        document.getElementById("queueImage").appendChild(img);
-    });
-    mediaR.forEach((file, i) => {
-        const list = document.createElement("ul");
-
-        list.innerText = `> ${file[0]}`;
-
-        document.getElementById("reviewLinks").appendChild(list);
-
-        const img = document.createElement("img");
-        img.src = file[2];
-        
-        img.className = "rqImg";
-        img.id = `reviewImg${i}`;
-
-        addFloatingTitle(img, file[0]);
-
-        document.getElementById("reviewImage").appendChild(img);
-
-    });
-}
 
 const bookR = [
-    ["The Hobbit", "by J.R.R.Tolkien", "https://dauntbooks.co.uk/wp-content/uploads/2021/09/9780261103344.jpg.webp"],
-    ["The Chronicles of Narnia (I-VII)", "by C.S.Lewis", "https://koorong.com/cdn/shop/files/9780008752828_0.webp"],
-    ["Howl's Moving Castle", "by D.W.Jones", "https://d9z6htgewkjtb.cloudfront.net/9780061478789.webp"],
-    ["The Wormling (I-V)", "by J.B.Jenkins and C.Fabry", "https://www.eden.co.uk/images/500/9781414301570.webp"],
-    ["Tulia y la tecla mágica", "by M.Baranda", "https://www.libreriavirgo.com.mx/imagenes/9789702/978970200989.webp"],
-    ["Confidencias de un superhéroe", "by J.Alfonso Sandoval", "https://m.media-amazon.com/images/I/51907FD9J8L._AC_UF1000,1000_QL80_.jpg"],
+    ["The Hobbit", "by J.R.R.Tolkien", "https://dauntbooks.co.uk/wp-content/uploads/2021/09/9780261103344.jpg.webp", "9/10", "Completed", "Fantasy, Adventure, Family", "Highly enjoyable! \n\nI read this book while on my senior year as a Computer Science major, so I read on and off between busy weeks. I had already watched the movies and new very well that it was not the same, but the differences still surprised me. This book is such a jolly treat, you can tell the author made it for the enjoyment of his children, it has songs, and humor, and although the characters go through difficult times, there's always a sense of hope and adventure as our main character, Bilbo, grows and transforms. Bilbo goes back to the same home he left, but he is not the same Hobbit that left. \n\nI recommend it as a light-ish read."],
+    ["The Chronicles of Narnia (I-VII)", "by C.S.Lewis", "https://koorong.com/cdn/shop/files/9780008752828_0.webp", "9/10", "Completed", "Fantasy, Adventure, Family", ""],
+    ["Howl's Moving Castle", "by D.W.Jones", "https://d9z6htgewkjtb.cloudfront.net/9780061478789.webp", "9/10", "Completed", "Fantasy, Adventure, Romance, Family", ""],
+    ["The Wormling (I-V)", "by J.B.Jenkins and C.Fabry", "https://www.eden.co.uk/images/500/9781414301570.webp", "10/10", "Completed", "Fantasy, Adventure, Children", ""],
+    ["Tulia y la tecla mágica", "by M.Baranda", "https://www.libreriavirgo.com.mx/imagenes/9789702/978970200989.webp", "9/10", "Completed", "Fantasy, Adventure, Children", ""],
+    ["Confidencias de un superhéroe", "by J.Alfonso Sandoval", "https://m.media-amazon.com/images/I/51907FD9J8L._AC_UF1000,1000_QL80_.jpg", "7/10", "Completed", "Fantasy, Adventure, Children", ""],
 ];
 const bookQ = [
-    ["The Lord of the Rings (I-III)", "by J.R.R.Tolkien", "https://blackwells.co.uk/jacket/200x200/9780261103252.webp"],
+    ["The Lord of the Rings (I-III)", "by J.R.R.Tolkien", "https://mabooko.com/wp-content/uploads/2025/03/The-Fellowship-of-the-Ring-book-2-1-600x960-600x900-1.webp"],
     ["House of Leaves", "by M.Z.Danielewski", "https://blackwells.co.uk/jacket/500x500/9780375703768.webp"],
     ["The Three-Body Problem (I-III)", "by Cixin L.", "https://www.quickanddirtytips.com/wp-content/uploads/2024/04/Three-body-problem-jpg.webp"],
     ["Castle in the Air", "by D.W.Jones", "https://d9z6htgewkjtb.cloudfront.net/9780006755302.webp"],
@@ -712,36 +592,36 @@ const bookQ = [
 ];
 
 const moviesR = [
-    ["The Lord of the Rings (I-III)", "(2001,2002,2003)", "https://www.thetexastheatre.com/sites/default/files/styles/poster/public/posters/fellowshipofthering.JPG.webp"],
-    ["The Hobbit (I-III)", "(2012-2013-2014)", "https://middleearthtimeline.com/uploads/images/thumbs/800/yHA9Fc37VmpUA5UncTxxo3rTGVA-66eaad7f3a850.webp"],
-    ["Nausicaä", "(1984)", "https://cdn.premiumkino.de/movie/2921/2868ee51a6c39bb67b0095c25a984ef6_w900.webp"],
-    ["Castle in the Sky", "(1986)", "https://posterhubstudio.com/cdn/shop/files/CASTLE-IN-THE-SKY-MAYUMI-TANAKA-1986-REPRO-MOVIE-POSTER-VINTAGE-HQ_6eab37f3.webp"],
-    ["Howl's Moving Castle", "(2004)", "https://icff.ca/wp-content/uploads/2025/03/howls-moving-castle-poster-600x885.webp"],
-    ["The Cat Returns", "(2002)", "https://familyfilmcollection.com/media/FFC-0250.film-poster.d78b34b6.poster.360.webp"],
-    ["Spirited Away", "(2001)", "https://icff.ca/wp-content/uploads/2026/04/Spirited-Away_poster-600x885.webp"],
-    ["Paprika", "(2006)", "https://shop.soggettivagallery.com/wp-content/uploads/Vincent-Aseo-Paprika.webp"],
-    ["Treasure Planet", "(2002)", "https://cdn.retrojunk.com/movie-posters/00fe836e-d71c-4271-bcea-0a6de86fd529.webp"],
-    ["Atlantis: The Lost Empire", "(2001)", "https://www.onderhond.com/thumbs/img/posters/300xauto/atlantis-lost-empire.webp"],
-    ["Murder on the Orient Express", "(2017)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Murder-on-the-Orient-Express-768x1138.webp"],
+    ["The Lord of the Rings (I-III)", "(2001,2002,2003)", "https://www.thetexastheatre.com/sites/default/files/styles/poster/public/posters/fellowshipofthering.JPG.webp", "10/10", "Completed", "Fantasy, Adventure, Family", ""],
+    ["The Hobbit (I-III)", "(2012-2013-2014)", "https://middleearthtimeline.com/uploads/images/thumbs/800/yHA9Fc37VmpUA5UncTxxo3rTGVA-66eaad7f3a850.webp", "10/10", "Completed", "Fantasy, Adventure, Family", ""],
+    ["Nausicaä", "(1984)", "https://cdn.premiumkino.de/movie/2921/2868ee51a6c39bb67b0095c25a984ef6_w900.webp", "10/10", "Completed", "Fantasy, Family, Adventure", ""],
+    ["Castle in the Sky", "(1986)", "https://posterhubstudio.com/cdn/shop/files/CASTLE-IN-THE-SKY-MAYUMI-TANAKA-1986-REPRO-MOVIE-POSTER-VINTAGE-HQ_6eab37f3.webp", "10/10", "Completed", "Fantasy, Family, Adventure, Romance", ""],
+    ["Howl's Moving Castle", "(2004)", "https://icff.ca/wp-content/uploads/2025/03/howls-moving-castle-poster-600x885.webp", "9/10", "Completed", "Fantasy, Family, Adventure, Romance", ""],
+    ["The Cat Returns", "(2002)", "https://familyfilmcollection.com/media/FFC-0250.film-poster.d78b34b6.poster.360.webp", "9/10", "Completed", "Fantasy, Family, Adventure", ""],
+    ["Spirited Away", "(2001)", "https://icff.ca/wp-content/uploads/2026/04/Spirited-Away_poster-600x885.webp", "7/10", "Completed", "Fantasy, Family, Adventure", ""],
+    ["Paprika", "(2006)", "https://shop.soggettivagallery.com/wp-content/uploads/Vincent-Aseo-Paprika.webp", "8/10", "Completed", "Fantasy, Psychological, Mystery", ""],
+    ["Treasure Planet", "(2002)", "https://cdn.retrojunk.com/movie-posters/00fe836e-d71c-4271-bcea-0a6de86fd529.webp", "10/10", "Completed", "Science-fantasy, Family, Adventure", ""],
+    ["Atlantis: The Lost Empire", "(2001)", "https://www.onderhond.com/thumbs/img/posters/300xauto/atlantis-lost-empire.webp", "10/10", "Completed", "Science-fantasy, Family, Adventure, Romance", ""],
+    ["Murder on the Orient Express", "(2017)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Murder-on-the-Orient-Express-768x1138.webp", "9/10", "Completed", "Mystery, Detective", ""],
     // ["Knives Out (I-III)", "(2019,2022,2025)", "https://myhotposters.com/cdn/shop/files/Wake_Up_Dead_Man_A_Knives_Out_Mystery_359_1024x1024.webp"],
-    ["Interstellar", "(2014)", "https://cdn.etiketti.app/niagara/poster/interstellar_1781694111403.webp"],
-    ["Project Hail Mary", "(2026)", "https://anklerpundits.com/wp-content/uploads/2026/09/project_hail_mary.webp"],
-    ["Annihilation", "(2018)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Annihilation-jpg.webp"],
-    ["The Endless", "(2017)", "https://media.upflix.pl/renditions/79714/v0/poster_detail@1.webp"],
-    ["D&D: Honor Among Thieves", "(2003)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Dungeons-Dragons-Honor-Among-Thieves-jpeg.webp"],
-    ["The Thing", "(1982)", "https://img.podpage.com/hlPyWhMoFSfyLjSxLP7SAsneXanVhIeLaHdrh7H1PuI/rs:fit:960:0:1/dpr:1/q:75/aHR0cHM6Ly9tZWRpYS5wb2RwYWdlLmNvbS9wb2RjYXN0cy8xMzMyNTY2MDQ5MjYzNy90aW55bWNlLzBjNGQ5MDk3LWU3ZTctNDIzZi1iMDU2LTMxZGQ4NWEwMWExZi5qcGc.webp"],
-    ["District 9", "(2009)", "https://www.onderhond.com/thumbs/img/posters/300xauto/district-9.webp"],
-    ["Galaxy Quest", "(1999)", "https://trailersfromhell.com/wp-content/uploads/2024/03/galaxy-quest-poster.jpeg"],
-    ["The Hitchhiker's Guide to the Galaxy", "(2005)", "https://www.acmodasi.in/amdb/images/movie/w360/0/74/the-hitchhikers-guide-to-the-galaxy-2005-96759.webp"],
-    ["A.I. Artificial Intelligence", "(2001)", "https://cinephilecorner.com/wp-content/uploads/2026/06/ai-artificial-intelligence-movie-poster-200x300.webp"],
-    ["Time Trap", "(2017)", "https://media.upflix.pl/renditions/239213/v1/poster_detail@1.webp"],
-    ["Joker", "(2019)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Joker-768x1152.webp"],
+    ["Interstellar", "(2014)", "https://cdn.etiketti.app/niagara/poster/interstellar_1781694111403.webp", "9/10", "Completed", "Sci-fi, Space, Apocalyptic", ""],
+    ["Project Hail Mary", "(2026)", "https://anklerpundits.com/wp-content/uploads/2026/09/project_hail_mary.webp", "10/10", "Completed", "Sci-fi, Space, Apocalyptic", ""],
+    ["Annihilation", "(2018)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Annihilation-jpg.webp", "8/10", "Completed", "Sci-fi, Psychological, Apocalyptic", ""],
+    ["The Endless", "(2017)", "https://media.upflix.pl/renditions/79714/v0/poster_detail@1.webp", "9/10", "Completed", "Sci-fi, Psychological, Apocalyptic", ""],
+    ["D&D: Honor Among Thieves", "(2023)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Dungeons-Dragons-Honor-Among-Thieves-jpeg.webp", "9/10", "Completed", "Fantasy, Adventure, Comedy", ""],
+    ["The Thing", "(1982)", "https://img.podpage.com/hlPyWhMoFSfyLjSxLP7SAsneXanVhIeLaHdrh7H1PuI/rs:fit:960:0:1/dpr:1/q:75/aHR0cHM6Ly9tZWRpYS5wb2RwYWdlLmNvbS9wb2RjYXN0cy8xMzMyNTY2MDQ5MjYzNy90aW55bWNlLzBjNGQ5MDk3LWU3ZTctNDIzZi1iMDU2LTMxZGQ4NWEwMWExZi5qcGc.webp", "9/10", "Completed", "Sci-fi, Psychological, Mystery, Thriller", ""],
+    ["District 9", "(2009)", "https://www.onderhond.com/thumbs/img/posters/300xauto/district-9.webp", "8/10", "Completed", "Sci-fi", ""],
+    ["Galaxy Quest", "(1999)", "https://trailersfromhell.com/wp-content/uploads/2024/03/galaxy-quest-poster.jpeg", "8/10", "Completed", "Sci-fi, Comedy", ""],
+    ["The Hitchhiker's Guide to the Galaxy", "(2005)", "https://www.acmodasi.in/amdb/images/movie/w360/0/74/the-hitchhikers-guide-to-the-galaxy-2005-96759.webp", "8/10", "Completed", "Sci-fi, Comedy", ""],
+    ["A.I. Artificial Intelligence", "(2001)", "https://cinephilecorner.com/wp-content/uploads/2026/06/ai-artificial-intelligence-movie-poster-200x300.webp", "8/10", "Completed", "Sci-fi, Apocalyptic", "Tear jerker.\n\n"],
+    ["Time Trap", "(2017)", "https://media.upflix.pl/renditions/239213/v1/poster_detail@1.webp", "9/10", "Completed", "Sci-fi, Thriller, Suspense", ""],
+    ["Joker", "(2019)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Joker-768x1152.webp", "10/10", "Completed", "Mature, Psychological, Tragedy", ""],
     // ["Jurassic Park III", "(2001)"],
     // ["Ghostbusters", "(1984)", "https://thetexastheatre.com/sites/default/files/styles/poster/public/posters/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg.webp"],
-    ["Spiderman:Into the Spiderverse", "(2018)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Spider-Man-Into-the-Spider-Verse-jpg.webp"],
-    ["Barbie: Princess and the Pauper", "(2004)", "https://images.igdb.com/igdb/image/upload/t_original/co6t4p.webp"],
-    ["Barbie: 12 Dancing Princesses", "(2006)", "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/barbie_12_princesses.webp"],
-    ["Pride and Prejudice", "(2005)", "https://d39yyq6mebmxrn.cloudfront.net/legacy/tt0414387.webp"],
+    ["Spiderman:Into the Spiderverse", "(2018)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Spider-Man-Into-the-Spider-Verse-jpg.webp", "9/10", "Completed", "Superhero, Action", ""],
+    ["Barbie: Princess and the Pauper", "(2004)", "https://images.igdb.com/igdb/image/upload/t_original/co6t4p.webp", "9/10", "Completed", "Family, Romance, Adventure", ""],
+    ["Barbie: 12 Dancing Princesses", "(2006)", "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/barbie_12_princesses.webp", "9/10", "Completed", "Family, Romance, Adventure", ""],
+    ["Pride and Prejudice", "(2005)", "https://d39yyq6mebmxrn.cloudfront.net/legacy/tt0414387.webp", "9/10", "Completed", "Romance, Drama", ""],
 ];
 const moviesQ = [
     ["The Mist", "(2007)", "https://www.acmodasi.in/amdb/images/movie/w360/0/58/the-mist-2007-67503.webp"],
@@ -755,8 +635,8 @@ const moviesQ = [
 ];
 
 const musicalR = [
-    ["The Phantom of the Opera", "by A.L.Webber", "https://www.broadwaysd.com/wp-content/uploads/2026/03/PHANTOM-main.webp"],
-    ["Epic: The Musical", "by J.Rivera-Herrans", "https://smartbitchestrashybooks.com/WP/wp-content/uploads/2025/02/Epic_The_Musical_Album_Cover-300x300.webp"],
+    ["The Phantom of the Opera", "by A.L.Webber", "https://www.broadwaysd.com/wp-content/uploads/2026/03/PHANTOM-main.webp", "10/10", "Completed", "Romance, Action", ""],
+    ["Epic: The Musical", "by J.Rivera-Herrans", "https://smartbitchestrashybooks.com/WP/wp-content/uploads/2025/02/Epic_The_Musical_Album_Cover-300x300.webp", "9/10", "Completed", "Action, Adventure, Romance", ""],
     ["Hamilton", "by L.M.Miranda", "https://www.acmodasi.in/amdb/images/movie/w360/55/65/hamilton-2025-175877.webp"],
     ["Hadestown", "by A.Mitchell", "https://www.acmodasi.in/amdb/images/movie/w360/176/6/hadestown-west-end-cast-2024--1591061.webp"],
     ["The Hunchback of Notre Dame", "by A.Menken and S.Schwartz", "https://paragonstudios.org/wp-content/uploads/2024/06/hunchback.webp"],
@@ -765,6 +645,7 @@ const musicalR = [
     ["Death Becomes Her", "J.Mattison and N.Carey", "https://www.broadwaysd.com/wp-content/uploads/2026/02/DBH-main-1.webp"],
     ["The Guy Who Didn't Like Musicals", "by StarKid Productions", "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4f/TGWDLM_Poster.jpeg/250px-TGWDLM_Poster.jpeg"],
     ["Twisted", "by StarKid Productions", "https://upload.wikimedia.org/wikipedia/en/0/01/Twisted_dvd_cover.png"],
+    ["Next to Normal", "by B.Yorkey and T.Kitt", "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/e9/a2/6de9a281-fe79-1dea-d8d6-9141e646b1df/791558462111.jpg/2000x2000bb.webp"],
     ["36 Questions", "by C.Littler and E.Winter", "https://thumb.wikimedia.org/wikipedia/en/thumb/3/34/36_Questions_Podcast_Logo.webp/250px-36_Questions_Podcast_Logo.webp"],
     ["Les Misérables", "by CM.Schönberg and H.Kretzmer", "https://www.broadwaysd.com/wp-content/uploads/2025/04/Les-Mis-main.webp"],
     ["Into the Woods", "by S.Sondheim", "https://nhehs.gdst.net/wp-content/uploads/2025/10/into-the-woods-poster-jpg.webp"],
@@ -908,6 +789,135 @@ const showQ = [
 ];
 
 
+const floatingTitle = document.createElement("div");
+floatingTitle.className = "floatingTitle";
+
+document.body.appendChild(floatingTitle);
+
+function addFloatingTitle(element, title) {
+
+    element.addEventListener("mouseenter", () => {
+        floatingTitle.innerText = title;
+        floatingTitle.classList.add("visible");
+    });
+
+    element.addEventListener("mousemove", (e) => {
+        floatingTitle.style.left = `${e.clientX}px`;
+        floatingTitle.style.top = `${e.clientY - 50}px`;
+    });
+
+    element.addEventListener("mouseleave", () => {
+        floatingTitle.classList.remove("visible");
+    });
+}
+
+function mediaSection(section = 0) {
+    
+    document.getElementById("contentMatter").style.marginRight = "6.85vw";
+    document.getElementById("contentMatter").style.marginLeft = "6.5vw";
+
+    document.getElementById("contentMatter").style.width = "79.4vw";
+    document.getElementById("contentMatter").style.marginBottom = "10vh";
+    document.getElementById("topPage").style.marginTop = "12vh"; 
+    document.getElementById("topPage").style.display = "block"; 
+
+    document.getElementById("mediaChoices").style.display = "none";  
+    document.getElementById("mediaContent").style.display = "grid";     
+    document.getElementById("mediaOptionsContent").style.display = "grid";  
+    document.getElementById("backBtnMedia").style.display = "block";  
+
+    const mediaOption = document.getElementById("mediaOptionChoice");
+    inQueue.innerHTML = "";
+    reviewLinks.innerHTML = "";
+    reviewImage.innerHTML = "";
+    queueImage.innerHTML = "";
+
+    var mediaQ;
+    var mediaR;
+
+    switch (section) {
+        case 0: // Books
+            mediaOption.style.backgroundImage = "url(https://media4.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YzdoMDQyamZhMXRpeHNlcDZwd3ZrZnY2NDd2ODIxNWN2Y3A0b2drbSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/49rT83vImGrmKkMiMg/giphy.webp)";
+            mediaQ = bookQ;
+            mediaR = bookR;
+            break;
+
+        case 1: // Movies
+            mediaOption.style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmpoanVzODQ2NXpnaXJ5dHZiMXc3NXhhMm0zMnh6cWp5OWNnamQ4ayZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/HSzEKkRNHUQQrmVA5V/giphy.webp)";
+            mediaQ = moviesQ;
+            mediaR = moviesR;
+            break;
+
+        case 2: // Musicals
+            mediaOption.style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmJid2Q1MG5pejE2dHA5dHpiZzJhbjZiNnU0dW14cW10cGMzeDNjaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/l1TSG7JPiiKAwbR8px/giphy.webp)";
+            mediaQ = musicalQ;
+            mediaR = musicalR;
+            break;
+
+        case 3: // Comics
+            mediaOption.style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MWZ4dmZoODJvNWpzaXl2ZHk2dXZrajBxY2I4YTU1NGowNGplYWZweiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/pL8MgnJN9OyWIAeF8P/giphy.webp)";
+            mediaQ = comicsQ;
+            mediaR = comicsR;
+            break;
+
+        case 4: // Games
+            mediaOption.style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YmM1eWNjNnBrNXF5NTNoNzQ5dWxpejBmY3dxOHlobGFzZTZueWhiaiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/jgbx0QNbTZPQDbsxSx/200.webp)";
+            mediaQ = gameQ;
+            mediaR = gameR;
+            break;
+
+        case 5: // Shows
+            mediaOption.style.backgroundImage = "url(https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGkxeDdkOHR6NjQwZTNoYmFyaW0wN3VvcmRyZDV6enFraml2NHZmZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/E187hGSW3GK7iV75ty/giphy.gif)";
+            mediaQ = showQ;
+            mediaR = showR;
+            break;
+    }
+    
+    mediaQ.forEach((file, i) => {
+        const list = document.createElement("ul");
+
+        list.innerText = `> ${file[0]}`;
+
+        document.getElementById("inQueue").appendChild(list);
+
+        const img = document.createElement("img");
+        img.src = file[2];
+        
+        img.className = "rqImg";
+        img.id = `queueImg${i}`;
+        
+        addFloatingTitle(img, file[0]);
+
+        document.getElementById("queueImage").appendChild(img);
+    });
+    mediaR.forEach((file, i) => {
+        const list = document.createElement("ul");
+
+        list.innerText = `> ${file[0]}`;
+
+        list.addEventListener("click", () => {
+            mediaReview(file);
+        });
+
+        document.getElementById("reviewLinks").appendChild(list);
+
+        const img = document.createElement("img");
+        img.src = file[2];
+        
+        img.className = "rqImg";
+        img.id = `reviewImg${i}`;
+
+        addFloatingTitle(img, file[0]);
+        
+        img.addEventListener("click", () => {
+            mediaReview(file);
+        });
+
+        document.getElementById("reviewImage").appendChild(img);
+
+    });
+}
+
 
 // function backToAll(){ 
 //     document.getElementById("mediaOptionChoice").style.backgroundImage = "url(https://media2.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cm9rZG0zM2w1MnUzc3I0dnlubDM2eGQxaDN2aGc5OG5sa2RmNWV3bSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/e5Sm1mk2alacB3DuFZ/giphy.webp)"; 
@@ -924,3 +934,75 @@ const showQ = [
 // }
 
 // backToAll();
+
+
+
+function mediaReview(file) {
+    document.getElementById("contentMatter").style.width = "78vw";
+    document.getElementById("contentMatter").style.marginBottom = "10vh";
+    document.getElementById("topPage").style.display = "block"; 
+    document.getElementById("topPage").style.marginTop = "10vh";  
+    document.getElementById("review_content").style.display = "grid"; 
+
+    document.getElementById("mediaChoices").style.display = "none";  
+    document.getElementById("mediaContent").style.display = "none";     
+    document.getElementById("mediaOptionsContent").style.display = "grid";  
+    document.getElementById("backBtnMedia").style.display = "block";  
+    document.getElementById("contentTopic").style.fontSize = "16px"; 
+    // document.getElementById("navReviews").style.marginTop = "0.1vh"; 
+    
+    document.querySelectorAll('.betweenPgsBtn').forEach(button => {
+        button.style.fontSize = "0.75vw";
+        button.style.width = "8vw";
+    });
+
+    if (document.getElementById("same_button").innerText.trim().toLowerCase() === "books") {
+        document.getElementById("same_button").href = "/public/storyPages/reviews_books.html";
+        document.getElementById("back_button").href = "/public/storyPages/reviews_books.html";
+    }
+    else if (document.getElementById("same_button").innerText.trim().toLowerCase() === "movies") {
+        document.getElementById("same_button").href = "/public/storyPages/reviews_movies.html";
+        document.getElementById("back_button").href = "/public/storyPages/reviews_movies.html";
+    }
+    else if (document.getElementById("same_button").innerText.trim().toLowerCase() === "musicals") {
+        document.getElementById("same_button").href = "/public/storyPages/reviews_musicals.html";
+        document.getElementById("back_button").href = "/public/storyPages/reviews_musicals.html";
+    }
+    else if (document.getElementById("same_button").innerText.trim().toLowerCase() === "comics") {
+        document.getElementById("same_button").href = "/public/storyPages/reviews_comics.html";
+        document.getElementById("back_button").href = "/public/storyPages/reviews_comics.html";
+    }
+    else if (document.getElementById("same_button").innerText.trim().toLowerCase() === "games") {
+        document.getElementById("same_button").href = "/public/storyPages/reviews_games.html";
+        document.getElementById("back_button").href = "/public/storyPages/reviews_games.html";
+    }
+    else if (document.getElementById("same_button").innerText.trim().toLowerCase() === "shows") {
+        document.getElementById("same_button").href = "/public/storyPages/reviews_shows.html";
+        document.getElementById("back_button").href = "/public/storyPages/reviews_shows.html";
+    }
+
+    // if (file[6] == null) return;
+
+
+    // Third attribute: Image
+    document.getElementById("review_image").innerHTML =
+        `<img src="${file[2]}" class="review_img">`;
+
+    // First attribute: Title
+    document.getElementById("review_title").innerText = file[0] || "" ;
+
+    // Second attribute: Subtitle
+    document.getElementById("review_sub").innerText = file[1] || "" ;
+
+    // Fourth attribute: Grade
+    document.getElementById("review_grade").innerText = file[3] || "" ;
+    
+    // Fourth attribute: Status
+    document.getElementById("review_status").innerText = file[4] || "" ;
+
+    // Fourth attribute: Tags
+    document.getElementById("review_tags").innerText = file[5] || "" ;
+
+    // Fifth attribute: Text
+    document.getElementById("review_text").innerText = file[6] || "Review coming soon!";
+}

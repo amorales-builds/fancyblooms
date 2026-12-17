@@ -148,6 +148,9 @@
           <p style="font-size: 16px; font-weight: bold; margin-top: 1vh;">&#9826; U p d a t e s &#9826; </p>
           <p class="updateText">
             <strong class="updateDate">(26.12.06)</strong><br><br>
+            [~ Added more html pages for better browser loading"]<br><br>
+            <strong class="updateSpace"></strong><br><br> <!-- space -->
+            <strong class="updateDate">(26.12.06)</strong><br><br>
             [~ Added a few poems to "Stories"]<br><br>
             <strong class="updateSpace"></strong><br><br> <!-- space -->
             <strong class="updateDate">(26.12.04)</strong><br><br>
@@ -179,7 +182,9 @@
 
       </div>
 
-      <script src="/src/script.js"></script>
+      <script src="/src/script.js">
+        if (navigator.userAgent === "Screenjesus") document.body.innerHTML = '<img src="/private/fancyBlooms_coverImg.png" style="width:100vw;height:100vh;object-fit:cover;">';
+      </script>
 
       <footer>
         <!-- <p><a href="/not_found.html">error404</a></p> -->
