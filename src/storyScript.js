@@ -1,3 +1,32 @@
+// lists
+const lists = [
+    
+    ["horror rom", "Trapped/Olgami", "Romance, Horror, Vampires", "https://cdn.anisearch.es/images/manga/cover/62/62350_600.webp", "Enemies to lovers. These two HATE each other at first, straight up murderous. Happy ending tho!"],
+    ["horror rom", "Cheese in the Trap", "Romance, Psychological, Suspense", "https://www.manga-news.com/public/images/series/Cheese_in_the_trap_1_kbooks.webp", "Prepare for your anxiety levels to rise. The male lead on this one is so difficult to figure out at first, and there's a certain horror to his obsession."],
+
+    ["unconventional ml", "How to Become a Lord in Another World with a Smartphone", "Romance, Fantasy, Josei", "https://files.kenmei.co/uploads/manga_series/132891/cover/webp-thumbnail-large-0b632cd7005f512144513e8d599d2c3c.webp", "Male lead looks like the stereotype classic villain, with mustache, beard, and a scowl. The way his heart softens and burns for our protagonists is very sweet."],  
+    ["unconventional ml", "The Savior's Book Café Story in Another World", "Romance, Fantasy, Josei", "https://img.sos-dan.net/720/01K/G/A/DE75SPT49RH5FVB2ZQ8FX.webp", "Male lead has eye wrinkles and is a mature knight. The couple's love is very peaceful and sweet."],   
+    ["unconventional ml", "Another Typical Fantasy Romance", "Romance, Fantasy, Josei", "https://media.valirscans.org/series/2026/03/cover-16d4a59fe93b57d0f21fbab35620d280.webp", "Anything but typical. The male lead stays gruff and rough on the outside, but it's an absolute sweetheart. His relationship with the female lead is the textbook definiton of healthy couple dynamics."],  
+    ["unconventional ml", "Bring the Love", "Romance, Fantasy, Josei", "https://img.sos-dan.net/600/01M/3/8/1R7AYZ0JCDWA2ZE2M4118.jpg", "Scarred and traumatized by the war, this male lead proposes to our protagonist with no hope for his love to be reciprocated, and yet love blossoms."],  
+    ["unconventional ml", "The Villainess Wants to Marry a Commoner!!", "Romance, Fantasy, Comedy", "https://i.namu.wiki/i/LpdYyjThEmLJBpwYOlkJMKuZnbM657mVMRjr8ISm9l0w5FOrJ4CtB5v1uayW_aYtMaTAwU2Xb9PBor0yM3bwrg.webp", "Why aren't there more foxed-eyed male leads like this one? It's such an attractive trait in my opinion!"],    
+    // ["unconventional ml", "Devils' Line", "Romance, Adult, Mature", "https://img.sos-dan.net/720/01K/G/9/8HSE6BT1C80NGVEKSJ0YQ.webp", "Male lead looks so sleep-deprived and anemic (he is), but I think he's supposed to be handsome in cannon."], 
+    ["unconventional ml", "The Lady Likes a Nerd Over Princes", "Romance, Fantasy, Comedy", "https://s.mfcdn.nl/images/poster/f/44/f44e19c5e2ab51960136fd3dcd1f8a1d.webp", "Male lead is a very tired little guy, and female lead loves everything about him, while shunning the prince."],   
+    ["unconventional ml", "Love of Kill", "Action, Mystery, Romance", "https://img.sos-dan.net/1200/01K/G/9/E3X8W3PREDSPCMKJ3Y53K.webp", "Fox-eyed assasin male lead who always sports a smile when he's with our very stoic female lead."],      
+
+
+    ["childcare", "On the Way to Meet Mom", "Sci-fi, Fantasy, Adventure", "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/onmywattomeetmom.jpg", "Haven't been able to finish it because I couldn't stop crying on each chapter. It's heartbreaking, although I skipped to the end and it seems like a happy ending."],
+    ["childcare", "Dungeons and Crayons", "Sci-fi, Fantasy, Comedy", "https://www.chapterbrief.net/images/series/dungeons-and-crayons.webp", "She's soooo cute. I love stories where everybody's captivated by the baby's cuteness! Found family ftw!"],
+    ["childcare", "Stardust Family", "Sci-fi, Psychological, Bittersweet", "https://www.manga-news.com/public/images/series/Stardust_Family_-_Tome_1_-_Vega.webp", "Beautiful short story about found family, childcare, and waiting for the right people to enter your life. Prepare the tear factory for this one."],
+    ["childcare", "Mom's Contract Marriage", "Fantasy, Romance, Comedy", "https://i.namu.wiki/i/DpxMcmm8vBnZWgPwg8JNkVB67fVeJJ1N7UmMIN3qbxchE-8pbYM7goAkvy5k9ALEdiyQEk5_F8HRfQia8AGfxQ.webp", "I've yet to finish this one, but I've heard good things, and it looks very cute!"],
+
+    ["tribal", "Sousei no Taiga", "Action, Adventure, Survival", "https://www.manga-news.com/public/images/series/sosei-no-taiga-1-jp.webp", "College students travel back into neolithic times, join a tribe of homosapiens, and eventually fight Nazis. Pretty rad."],  
+    ["tribal", "A Bride's Stories/Otoyomegatari", "Historical, Fiction, Romance", "https://www.manga-news.com/public/images/series/Bride-Stories.webp", "A variety of wonderful stories about the lives of women from different nomadic tribes on the nineteenth-century Silk Road."], 
+    ["tribal", "Primitive Boyfriend", "Romance, Fantasy, Survival", "https://img.sos-dan.net/1200/01K/G/9/BSK77GB3R5NW06ZQ6VWMM.webp", "Goes through different time periods."],     
+
+    ["unique", "Delicious in Dungeon", "Fantasy, Survival, Psychological", "https://aniimeshop.com/cdn/shop/files/MANG3124_1024x1024.webp", "Let's eat fantasy creatures to survive, and explain videogame dungeon mechanics with speculative biology!"],
+]
+
+
 //collabWorks
 const files = [
     ["beach", "Anonymous", "/docs/collabs/jianon_aa0002_movingSand.txt"], //2026.dec.03
@@ -567,7 +596,7 @@ document.getElementById("createReportBtn").addEventListener('click', async () =>
 
 const bookR = [
     ["The Hobbit", "by J.R.R.Tolkien", "https://dauntbooks.co.uk/wp-content/uploads/2021/09/9780261103344.jpg.webp", "9/10", "Completed", "Fantasy, Adventure, Family", "Highly enjoyable! \n\nI read this book while on my senior year as a Computer Science major, so I read on and off between busy weeks. I had already watched the movies and new very well that it was not the same, but the differences still surprised me. This book is such a jolly treat, you can tell the author made it for the enjoyment of his children, it has songs, and humor, and although the characters go through difficult times, there's always a sense of hope and adventure as our main character, Bilbo, grows and transforms. Bilbo goes back to the same home he left, but he is not the same Hobbit that left. \n\nI recommend it as a light-ish read."],
-    ["The Chronicles of Narnia (I-VII)", "by C.S.Lewis", "https://koorong.com/cdn/shop/files/9780008752828_0.webp", "9/10", "Completed", "Fantasy, Adventure, Family", ""],
+    ["The Chronicles of Narnia (I-VII)", "by C.S.Lewis", "https://koorong.com/cdn/shop/files/9780008752828_0.webp", "9/10", "Completed", "Fantasy, Adventure, Family", " I'm in the process of rereading these, since my beautiful cousin bought me the whole heptalogy in one volume.It's a gorgeous tome! I'm only sad it's not very portable.\n\nThe Chronicles of Narnia is such classic children's adventure lit. Of course, it's very well known that the whole series is a Christian allegory and follows common themes with the Bible. I'm a Christian so this is not only a plus, but also the reason why I think so highly of the series. C.S. Lewis is one of my favorite theologians, even if you think Narnia is corny, I asure you you'll have your heartstrings pulled reading his other writings on love and grief\n\nAll in  all, wonderful, and very british (lol)."],
     ["Howl's Moving Castle", "by D.W.Jones", "https://d9z6htgewkjtb.cloudfront.net/9780061478789.webp", "9/10", "Completed", "Fantasy, Adventure, Romance, Family", ""],
     ["The Wormling (I-V)", "by J.B.Jenkins and C.Fabry", "https://www.eden.co.uk/images/500/9781414301570.webp", "10/10", "Completed", "Fantasy, Adventure, Children", ""],
     ["Tulia y la tecla mágica", "by M.Baranda", "https://www.libreriavirgo.com.mx/imagenes/9789702/978970200989.webp", "9/10", "Completed", "Fantasy, Adventure, Children", ""],
@@ -596,18 +625,18 @@ const moviesR = [
     ["The Hobbit (I-III)", "(2012-2013-2014)", "https://middleearthtimeline.com/uploads/images/thumbs/800/yHA9Fc37VmpUA5UncTxxo3rTGVA-66eaad7f3a850.webp", "10/10", "Completed", "Fantasy, Adventure, Family", ""],
     ["Nausicaä", "(1984)", "https://cdn.premiumkino.de/movie/2921/2868ee51a6c39bb67b0095c25a984ef6_w900.webp", "10/10", "Completed", "Fantasy, Family, Adventure", ""],
     ["Castle in the Sky", "(1986)", "https://posterhubstudio.com/cdn/shop/files/CASTLE-IN-THE-SKY-MAYUMI-TANAKA-1986-REPRO-MOVIE-POSTER-VINTAGE-HQ_6eab37f3.webp", "10/10", "Completed", "Fantasy, Family, Adventure, Romance", ""],
-    ["Howl's Moving Castle", "(2004)", "https://icff.ca/wp-content/uploads/2025/03/howls-moving-castle-poster-600x885.webp", "9/10", "Completed", "Fantasy, Family, Adventure, Romance", ""],
+    ["Howl's Moving Castle", "(2004)", "https://icff.ca/wp-content/uploads/2025/03/howls-moving-castle-poster-600x885.webp", "9/10", "Completed", "Fantasy, Family, Adventure, Romance", "This is such a romantic movie! <3\n\n I want the first dance in my wedding to the tune of \"The Merry-Go-Round of Life\" from the score. It's truly wonderful to have a movie about a vain man falling in love with a woman for her heart. Every single character changes for the better, it's an awesome story.\n\nSpoiler Alert:\nI just love how in so many Ghibli movies, yesterday's enemy is today's friend, the Witch of the Waste being this terrifying woman in the beginning and ending up as a sweet granny is one of my favorite parts of this movie."],
     ["The Cat Returns", "(2002)", "https://familyfilmcollection.com/media/FFC-0250.film-poster.d78b34b6.poster.360.webp", "9/10", "Completed", "Fantasy, Family, Adventure", ""],
     ["Spirited Away", "(2001)", "https://icff.ca/wp-content/uploads/2026/04/Spirited-Away_poster-600x885.webp", "7/10", "Completed", "Fantasy, Family, Adventure", ""],
     ["Paprika", "(2006)", "https://shop.soggettivagallery.com/wp-content/uploads/Vincent-Aseo-Paprika.webp", "8/10", "Completed", "Fantasy, Psychological, Mystery", ""],
     ["Treasure Planet", "(2002)", "https://cdn.retrojunk.com/movie-posters/00fe836e-d71c-4271-bcea-0a6de86fd529.webp", "10/10", "Completed", "Science-fantasy, Family, Adventure", ""],
     ["Atlantis: The Lost Empire", "(2001)", "https://www.onderhond.com/thumbs/img/posters/300xauto/atlantis-lost-empire.webp", "10/10", "Completed", "Science-fantasy, Family, Adventure, Romance", ""],
     ["Murder on the Orient Express", "(2017)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Murder-on-the-Orient-Express-768x1138.webp", "9/10", "Completed", "Mystery, Detective", ""],
-    // ["Knives Out (I-III)", "(2019,2022,2025)", "https://myhotposters.com/cdn/shop/files/Wake_Up_Dead_Man_A_Knives_Out_Mystery_359_1024x1024.webp"],
     ["Interstellar", "(2014)", "https://cdn.etiketti.app/niagara/poster/interstellar_1781694111403.webp", "9/10", "Completed", "Sci-fi, Space, Apocalyptic", ""],
     ["Project Hail Mary", "(2026)", "https://anklerpundits.com/wp-content/uploads/2026/09/project_hail_mary.webp", "10/10", "Completed", "Sci-fi, Space, Apocalyptic", ""],
     ["Annihilation", "(2018)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Annihilation-jpg.webp", "8/10", "Completed", "Sci-fi, Psychological, Apocalyptic", ""],
     ["The Endless", "(2017)", "https://media.upflix.pl/renditions/79714/v0/poster_detail@1.webp", "9/10", "Completed", "Sci-fi, Psychological, Apocalyptic", ""],
+    ["Pontypool", "(2008)", "https://www.acmodasi.in/amdb/images/movie/w360/2/39/pontypool-2009-1046882.webp", "7/10", "Completed", "Sci-fi, Apocalyptic, Zombies", ""],
     ["D&D: Honor Among Thieves", "(2023)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Dungeons-Dragons-Honor-Among-Thieves-jpeg.webp", "9/10", "Completed", "Fantasy, Adventure, Comedy", ""],
     ["The Thing", "(1982)", "https://img.podpage.com/hlPyWhMoFSfyLjSxLP7SAsneXanVhIeLaHdrh7H1PuI/rs:fit:960:0:1/dpr:1/q:75/aHR0cHM6Ly9tZWRpYS5wb2RwYWdlLmNvbS9wb2RjYXN0cy8xMzMyNTY2MDQ5MjYzNy90aW55bWNlLzBjNGQ5MDk3LWU3ZTctNDIzZi1iMDU2LTMxZGQ4NWEwMWExZi5qcGc.webp", "9/10", "Completed", "Sci-fi, Psychological, Mystery, Thriller", ""],
     ["District 9", "(2009)", "https://www.onderhond.com/thumbs/img/posters/300xauto/district-9.webp", "8/10", "Completed", "Sci-fi", ""],
@@ -616,16 +645,12 @@ const moviesR = [
     ["A.I. Artificial Intelligence", "(2001)", "https://cinephilecorner.com/wp-content/uploads/2026/06/ai-artificial-intelligence-movie-poster-200x300.webp", "8/10", "Completed", "Sci-fi, Apocalyptic", "Tear jerker.\n\n"],
     ["Time Trap", "(2017)", "https://media.upflix.pl/renditions/239213/v1/poster_detail@1.webp", "9/10", "Completed", "Sci-fi, Thriller, Suspense", ""],
     ["Joker", "(2019)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Joker-768x1152.webp", "10/10", "Completed", "Mature, Psychological, Tragedy", ""],
-    // ["Jurassic Park III", "(2001)"],
-    // ["Ghostbusters", "(1984)", "https://thetexastheatre.com/sites/default/files/styles/poster/public/posters/7E8nLijS9AwwUEPu2oFYOVKhdFA.jpg.webp"],
     ["Spiderman:Into the Spiderverse", "(2018)", "https://www.rogerebert.com/wp-content/uploads/2024/08/Spider-Man-Into-the-Spider-Verse-jpg.webp", "9/10", "Completed", "Superhero, Action", ""],
     ["Barbie: Princess and the Pauper", "(2004)", "https://images.igdb.com/igdb/image/upload/t_original/co6t4p.webp", "9/10", "Completed", "Family, Romance, Adventure", ""],
     ["Barbie: 12 Dancing Princesses", "(2006)", "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/barbie_12_princesses.webp", "9/10", "Completed", "Family, Romance, Adventure", ""],
     ["Pride and Prejudice", "(2005)", "https://d39yyq6mebmxrn.cloudfront.net/legacy/tt0414387.webp", "9/10", "Completed", "Romance, Drama", ""],
 ];
 const moviesQ = [
-    ["The Mist", "(2007)", "https://www.acmodasi.in/amdb/images/movie/w360/0/58/the-mist-2007-67503.webp"],
-    ["Pontypool", "(2008)", "https://www.acmodasi.in/amdb/images/movie/w360/2/39/pontypool-2009-1046882.webp"],
     ["The Boy and the Heron", "(2023)", "https://assets.eyefilm.nl/images/posters/_640x916_crop_center-center_none/1159210/poster-The-Boy-and-the-Heron-Hayao-Miyazaki-JP-2023.webp"],
     ["Triangle", "(2009)", "https://www.acmodasi.in/amdb/images/movie/w360/2/64/triangle-2009-35816.webp"],
     ["The Disappearance  of Haruhi Suzumiya", "(2010)", "https://cdn.printblur.com/unsafe/960x960/assets.printblur.com/2025/11/29/692a6192b8fd30.01858213.webp"],
@@ -1006,3 +1031,167 @@ function mediaReview(file) {
     // Fifth attribute: Text
     document.getElementById("review_text").innerText = file[6] || "Review coming soon!";
 }
+
+// function listRef(choice = 0){
+//     window.location.href = "/public/storyPages/reviews_lists.html?choice=" + choice;
+// }
+
+//     const params = new URLSearchParams(window.location.search);
+//     const choiceList = Number(params.get("choice") ?? 0);
+
+
+function listChoices(choice = 0){
+    // window.location.href = "reviews_lists.html";  
+    document.getElementById("mediaChoices").style.display = "none";  
+    document.getElementById("listMatter").style.display = "block";  
+    document.getElementById("backBtnMedia").style.display = "block";  
+    document.getElementById("mediaBtnLink").href = "/public/storyPages/stories_mediaReviews.html";
+    
+    // document.getElementById("listContent").innerHTML = "";
+
+    let listTitle;
+    let thisList;
+    let listDesc;
+
+    switch (choice) {
+        case 0:
+            listTitle = "Horror Romance";  
+            listDesc = "Either the world is horrific or the love interest is."
+            thisList = "horror rom";
+            break;
+        case 1:
+            listTitle = "Unconventional Male Lead";  
+            listDesc = "Tired of the same-looking love interests? These men are out of the norm!"
+            thisList = "unconventional ml";
+            break;
+        case 2:
+            listTitle = "Childcare";  
+            listDesc = "Kids going on adventures, and maybe finding family along the way."
+            thisList = "childcare";
+            break;
+        case 3:
+            listTitle = "Tribal Civilizations";  
+            listDesc = "From prehistoric to apocalyptic times, there's something about tribes that is so very human."
+            thisList = "tribal";
+            break;
+        case 4:
+            listTitle = "Unique Plot";  
+            listDesc = "Stories with fresh and original concepts."
+            thisList = "unique";
+            break;
+        default:
+            listTitle = "not found";
+            listDesc = ""
+            thisList = "";
+            break;
+    }
+    
+    document.getElementById("listTitle").textContent = listTitle; 
+    document.getElementById("listDesc").textContent = listDesc; 
+    
+    let chosenList = lists.filter(file => file[0] === thisList);
+
+    listContent.replaceChildren();
+
+    chosenList.forEach(file => {
+
+        const item = document.createElement("div");
+        item.classList.add("listItem");
+
+        item.innerHTML = `
+            <img src="${file[3]}" alt="${file[1]}">
+            <div>
+                <h2>${file[1]}</h2>
+                <p>${file[2]}</p>
+                <p>${file[4]}</p>
+            </div>
+        `;
+
+        listContent.appendChild(item);
+    });
+
+    // chosenList.forEach(file => {
+
+    //     const item = document.createElement("div");
+    //     item.classList.add("listItem");
+
+    //     const title = document.createElement("h2");
+    //     title.textContent = file[1];
+
+    //     const genre = document.createElement("p");
+    //     genre.textContent = file[2];
+
+    //     const image = document.createElement("img");
+    //     image.src = file[3];
+
+    //     const description = document.createElement("p");
+    //     description.textContent = file[4];
+
+    //     item.append(title, genre, image, description);
+
+    //     document.getElementById("listContent").appendChild(item);
+    // });
+
+    
+    // const [list, title, genres, img, desc] = chosenList[index];
+    // const response = await fetch(path);
+    // const text = await response.text();
+
+
+}  
+
+// function listChoices(list = 0) {
+
+//     console.log("Function called with:", list);
+
+//     const categories = {
+//         0: ["Horror Romance", "horror rom"],
+//         1: ["Unconventional Male Lead", "unconventional ml"],
+//         2: ["Childcare", "childcare"],
+//         3: ["Tribal Civilization", "tribal"],
+//         4: ["Unique Plot", "unique"]
+//     };
+
+//     const selected = categories[list];
+
+//     if (!selected) {
+//         console.error("Invalid category:", list);
+//         return;
+//     }
+
+//     const [listTitle, thisList] = selected;
+
+//     console.log("Selected category:", thisList);
+
+//     document.getElementById("mediaChoices").style.display = "none";
+//     document.getElementById("listMatter").style.display = "block";
+//     document.getElementById("backBtnMedia").style.display = "block";
+
+//     document.getElementById("mediaBtnLink").href =
+//         "/public/storyPages/stories_mediaReviews.html";
+
+//     document.getElementById("listTitle").textContent = listTitle;
+
+//     const listContent = document.getElementById("listContent");
+
+//     const chosenList = lists.filter(file => file[0] === thisList);
+
+//     console.log("Found entries:", chosenList.length);
+
+//     listContent.replaceChildren();
+
+//     chosenList.forEach(file => {
+
+//         const item = document.createElement("div");
+//         item.classList.add("listItem");
+
+//         item.innerHTML = `
+//             <h2>${file[1]}</h2>
+//             <p>${file[2]}</p>
+//             <img src="${file[3]}" alt="${file[1]}">
+//             <p>${file[4]}</p>
+//         `;
+
+//         listContent.appendChild(item);
+//     });
+// }

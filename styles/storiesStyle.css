@@ -445,6 +445,16 @@ ul:hover{
 #backBtnMedia{
     width: 100%;
 }
+.listBtns{
+    display: block;
+    text-align: center;
+    padding: 0.5vh 0.35vw;
+    margin-top: 0.8vh;
+    margin-left: -0.6vw;
+    font-size: 0.8vw;
+    width: 7.2vw;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+}
 
 .rqTitles{
     /* font-size: 30px; 
@@ -588,4 +598,44 @@ ul:hover{
     background-color: var(--colorLighterer);
     box-shadow: 0 0 0 3px var(--colorMain); 
     border-radius: 10px;
+}
+
+#listDesc{
+    margin: -1vh 0.5vw 3vh;
+    padding: 0.5vh 0.5vw;
+    font-style: italic;
+    border: 1px solid var(--colorMedium);
+    background-color: var(--colorLighter);
+    color: var(--colorWhite);
+    border-radius: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    width: fit-content;
+}
+.listItem {
+    display: grid;
+    grid-template-columns: 9vw auto; 
+    align-items: center; 
+    padding: 0 2vw;
+    border: 1px solid var(--colorMain);
+    background-color: var(--colorLighter);
+    border-radius: 5px;
+    margin-bottom: 1vh;
+}
+.listItem img {
+    border: 3px solid var(--colorMain);
+    /* border-radius: 5px; */
+    max-width: 6vw;
+    height: auto;
+    display: block;
+    margin: 10px 0;
+    /* margin-left: 20px; */
+}
+.listItem h2 {
+    margin-bottom: 2vh;
+    font-size: 26px;
+    letter-spacing: 1px;
+    /* color: var(--colorDark); */
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
 }
