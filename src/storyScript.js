@@ -2,6 +2,12 @@
 const lists = [
     
     ["horror rom", "Trapped/Olgami", "Romance, Horror, Vampires", "https://cdn.anisearch.es/images/manga/cover/62/62350_600.webp", "Enemies to lovers. These two HATE each other at first, straight up murderous. Happy ending tho!"],
+    ["horror rom", "Villains are Destined to Die", "Romance, Psychological, Horror", "https://img.sos-dan.net/720/01K/G/B/2WZ4J9GZ3W56B87MNHWD3.webp", "Green flag romance (trust), red flag EVERYTHING else. The horrifying part is how the world treats our female lead."],
+    ["horror rom", "One Husband is Enough", "Romance, Psychological, Horror", "https://s.mfcdn.nl/images/poster/2/60/2607a242ca694e9dad0696e86b9bb7c7.webp", "Do not make the mistake of thinking this is a harem, this woman is living a horror story. Imagine wishing to be loved by everyone, and having it come true in the worst way possible."],
+    ["horror rom", "Trapped With the Male Lead in a Horror Game", "Romance, Fantasy, Horror", "https://media.valirscans.org/series/2026/02/cover-8bcdc446fd4e91ddc5fe75fb0e34224b.webp", "Wake up trapped in a haunted mansion with no control over your evil actions, then enters the hero who could break the curse, but he's in danger of turning insane."],
+    ["horror rom", "How to Survive as a Maid in a Horror Game", "Romance, Psychological, Horror", "https://cdn.mangaupdates.com/image/i545217.jpg", "Not a fan of who the male lead is said to be, but a big fan of everything else. The horror in this one is so well done, and the romance is so intense."],
+    ["horror rom", "The Rules of Rose Ivy Manor", "Romance, Horror, Comedy", "https://cdn.thestorygraph.com/r4ugd4rdnx2lttv7ixnvj2514cvk", "If there's something I love more than romance horror, it's romance horror comedy. This female lead is so convinced she's in a romance novel that the lovecraftian horror just doesn't work on her. Hilarious."],
+    ["horror rom", "Dreaming Freedom", "Romance, Psychological, Suspense", "https://www.manga-news.com/public/images/series/Dreaming_Freedom_-_Webtoon.webp", "Horrific reality, nightmares, and unhealthy attatchments."],
     ["horror rom", "Cheese in the Trap", "Romance, Psychological, Suspense", "https://www.manga-news.com/public/images/series/Cheese_in_the_trap_1_kbooks.webp", "Prepare for your anxiety levels to rise. The male lead on this one is so difficult to figure out at first, and there's a certain horror to his obsession."],
 
     ["unconventional ml", "How to Become a Lord in Another World with a Smartphone", "Romance, Fantasy, Josei", "https://files.kenmei.co/uploads/manga_series/132891/cover/webp-thumbnail-large-0b632cd7005f512144513e8d599d2c3c.webp", "Male lead looks like the stereotype classic villain, with mustache, beard, and a scowl. The way his heart softens and burns for our protagonists is very sweet."],  
@@ -10,7 +16,7 @@ const lists = [
     ["unconventional ml", "Bring the Love", "Romance, Fantasy, Josei", "https://img.sos-dan.net/600/01M/3/8/1R7AYZ0JCDWA2ZE2M4118.jpg", "Scarred and traumatized by the war, this male lead proposes to our protagonist with no hope for his love to be reciprocated, and yet love blossoms."],  
     ["unconventional ml", "The Villainess Wants to Marry a Commoner!!", "Romance, Fantasy, Comedy", "https://i.namu.wiki/i/LpdYyjThEmLJBpwYOlkJMKuZnbM657mVMRjr8ISm9l0w5FOrJ4CtB5v1uayW_aYtMaTAwU2Xb9PBor0yM3bwrg.webp", "Why aren't there more foxed-eyed male leads like this one? It's such an attractive trait in my opinion!"],    
     // ["unconventional ml", "Devils' Line", "Romance, Adult, Mature", "https://img.sos-dan.net/720/01K/G/9/8HSE6BT1C80NGVEKSJ0YQ.webp", "Male lead looks so sleep-deprived and anemic (he is), but I think he's supposed to be handsome in cannon."], 
-    ["unconventional ml", "The Lady Likes a Nerd Over Princes", "Romance, Fantasy, Comedy", "https://s.mfcdn.nl/images/poster/f/44/f44e19c5e2ab51960136fd3dcd1f8a1d.webp", "Male lead is a very tired little guy, and female lead loves everything about him, while shunning the prince."],   
+    ["unconventional ml", "The Lady Likes a Nerd Over Princes", "Romance, Fantasy, Comedy", "https://s.mfcdn.nl/images/poster/f/44/f44e19c5e2ab51960136fd3dcd1f8a1d.webp", "Male lead is a very gloomy little guy, and female lead loves everything about him, while shunning the arrogant prince."],   
     ["unconventional ml", "Love of Kill", "Action, Mystery, Romance", "https://img.sos-dan.net/1200/01K/G/9/E3X8W3PREDSPCMKJ3Y53K.webp", "Fox-eyed assasin male lead who always sports a smile when he's with our very stoic female lead."],      
 
 
@@ -22,13 +28,22 @@ const lists = [
     ["tribal", "Sousei no Taiga", "Action, Adventure, Survival", "https://www.manga-news.com/public/images/series/sosei-no-taiga-1-jp.webp", "College students travel back into neolithic times, join a tribe of homosapiens, and eventually fight Nazis. Pretty rad."],  
     ["tribal", "A Bride's Stories/Otoyomegatari", "Historical, Fiction, Romance", "https://www.manga-news.com/public/images/series/Bride-Stories.webp", "A variety of wonderful stories about the lives of women from different nomadic tribes on the nineteenth-century Silk Road."], 
     ["tribal", "Primitive Boyfriend", "Romance, Fantasy, Survival", "https://img.sos-dan.net/1200/01K/G/9/BSK77GB3R5NW06ZQ6VWMM.webp", "Goes through different time periods."],     
+    ["tribal", "7 Seeds", "Sci-fi, Adventure, Survival", "https://www.manga-news.com/public/images/series/.7seeds-1-pika_large.webp", "Tribes, but after the apocalypse."],
+    ["tribal", "Basara", "Romance, Fantasy, Drama", "https://img.sos-dan.net/720/01K/G/B/BKTH55ZE091E9YJGAHVDW.webp", "Tribal woman takes the lead role in a world-changing prophecy."], 
 
     ["unique", "Delicious in Dungeon", "Fantasy, Survival, Psychological", "https://aniimeshop.com/cdn/shop/files/MANG3124_1024x1024.webp", "Let's eat fantasy creatures to survive, and explain videogame dungeon mechanics with speculative biology!"],
+    
+    ["hate love", "Pride and Prejudice", "Romance, Drama, Fiction", "https://d39yyq6mebmxrn.cloudfront.net/legacy/tt0414387.webp", "Classic in the hate-to-love trope. Horrible first impressions, and an intense confrontation, will love still bloom?"],
+    ["hate love", "Why Raeliana Ended Up at the Duke's Mansion", "Romance, Fantasy, Drama", "https://waltscomicshop.com/cdn/shop/files/why-raeliana-ended-up-at-the-dukes-mansion-gn-vol-08-3691649_grande.webp", "Joined in an arranged marriage for the female lead's survival, they're intellectual equals that do not trust each other."],
+    ["hate love", "I Found a Husband When I Picked Up the Male Lead", "Romance, Fantasy, Comedy", "https://i.namu.wiki/i/jTWgBPz3bU1uhe-k-qbNyaG08KjXVtNqUHDwn_be4rKXzvoRbyN2Q0jSoMCxTAxJQKK74EprfllJypDEV4Vm2Q.webp", "Female lead waking up in the body of a greedy noble woman makes it very difficult to confront the accusations of our very untrusting male lead."],
+    ["hate love", "For Better or For Worse", "Romance, Comedy, Drama", "https://covers.mangatime.net/9e1e6c69-4d22-463c-aebf-a80fbfde53ba/de6158cc0464ee9ddc74cab2e7a6b3d79aabba9a_360.webp", "She hates him, he thinks she's a bother, let's arrange a marriage."],
+    ["hate love", "Revenge Wedding", "Romance, Fantasy, Comedy", "https://d1ed0vta5mrb00.cloudfront.net/comics/204/thumbnails/134x194_3611e79a-c03f-4205-9cb5-12f4ae1e8d8e.jpg", "Take the two most hated people, marry them without their knowledge, and throw them on a deserted island for their honeymoon. What could go wrong?"],
 ]
 
 
 //collabWorks
 const files = [
+    ["hotel", "Management", "/docs/collabs/jgh_aa0003_grandReopening.txt"], //2026.dec.18
     ["beach", "Anonymous", "/docs/collabs/jianon_aa0002_movingSand.txt"], //2026.dec.03
     ["hospital", "Grigory Ivanov", "/docs/collabs/jih_aa0001_strangeHappenings.txt"], //2026.nov.21
 ];
@@ -75,7 +90,10 @@ async function navFiles(index = 0, filterChoice = 0, subChoice = 0, isAll = true
                         break;
                     case 1: 
                         y = "beach";  
-                        break;                
+                        break;   
+                    case 2: 
+                        y = "hotel";  
+                        break;               
                 }
                 break;
                 
@@ -86,7 +104,10 @@ async function navFiles(index = 0, filterChoice = 0, subChoice = 0, isAll = true
                         break;
                     case 1: 
                         y = "Anonymous";  
-                        break;                
+                        break;   
+                    case 2: 
+                        y = "Management";  
+                        break;                 
                 }
                 break;        
         }
@@ -1042,6 +1063,11 @@ function mediaReview(file) {
 
 function listChoices(choice = 0){
     // window.location.href = "reviews_lists.html";  
+    document.getElementById("contentMatter").style.marginRight = "6.85vw";
+    document.getElementById("contentMatter").style.marginLeft = "6.5vw";
+    document.getElementById("contentMatter").style.width = "79.4vw";
+    document.getElementById("contentMatter").style.marginBottom = "10vh";
+
     document.getElementById("mediaChoices").style.display = "none";  
     document.getElementById("listMatter").style.display = "block";  
     document.getElementById("backBtnMedia").style.display = "block";  
@@ -1056,12 +1082,12 @@ function listChoices(choice = 0){
     switch (choice) {
         case 0:
             listTitle = "Horror Romance";  
-            listDesc = "Either the world is horrific or the love interest is."
+            listDesc = "Either the world is horrific or the love interest is.";
             thisList = "horror rom";
             break;
         case 1:
             listTitle = "Unconventional Male Lead";  
-            listDesc = "Tired of the same-looking love interests? These men are out of the norm!"
+            listDesc = "Tired of the same-looking love interests? These men are out of the norm!";
             thisList = "unconventional ml";
             break;
         case 2:
@@ -1071,17 +1097,22 @@ function listChoices(choice = 0){
             break;
         case 3:
             listTitle = "Tribal Civilizations";  
-            listDesc = "From prehistoric to apocalyptic times, there's something about tribes that is so very human."
+            listDesc = "From prehistoric to apocalyptic times, there's something about tribes that is so very human.";
             thisList = "tribal";
             break;
         case 4:
             listTitle = "Unique Plot";  
-            listDesc = "Stories with fresh and original concepts."
+            listDesc = "Stories with fresh and original concepts.";
             thisList = "unique";
+            break;
+        case 5:
+            listTitle = "Hate-to-Love";  
+            listDesc = "Starts with the couple hating and bickering until love blooms.";
+            thisList = "hate love";
             break;
         default:
             listTitle = "not found";
-            listDesc = ""
+            listDesc = "";
             thisList = "";
             break;
     }
@@ -1109,89 +1140,8 @@ function listChoices(choice = 0){
 
         listContent.appendChild(item);
     });
-
-    // chosenList.forEach(file => {
-
-    //     const item = document.createElement("div");
-    //     item.classList.add("listItem");
-
-    //     const title = document.createElement("h2");
-    //     title.textContent = file[1];
-
-    //     const genre = document.createElement("p");
-    //     genre.textContent = file[2];
-
-    //     const image = document.createElement("img");
-    //     image.src = file[3];
-
-    //     const description = document.createElement("p");
-    //     description.textContent = file[4];
-
-    //     item.append(title, genre, image, description);
-
-    //     document.getElementById("listContent").appendChild(item);
-    // });
-
-    
-    // const [list, title, genres, img, desc] = chosenList[index];
-    // const response = await fetch(path);
-    // const text = await response.text();
-
-
 }  
 
-// function listChoices(list = 0) {
-
-//     console.log("Function called with:", list);
-
-//     const categories = {
-//         0: ["Horror Romance", "horror rom"],
-//         1: ["Unconventional Male Lead", "unconventional ml"],
-//         2: ["Childcare", "childcare"],
-//         3: ["Tribal Civilization", "tribal"],
-//         4: ["Unique Plot", "unique"]
-//     };
-
-//     const selected = categories[list];
-
-//     if (!selected) {
-//         console.error("Invalid category:", list);
-//         return;
-//     }
-
-//     const [listTitle, thisList] = selected;
-
-//     console.log("Selected category:", thisList);
-
-//     document.getElementById("mediaChoices").style.display = "none";
-//     document.getElementById("listMatter").style.display = "block";
-//     document.getElementById("backBtnMedia").style.display = "block";
-
-//     document.getElementById("mediaBtnLink").href =
-//         "/public/storyPages/stories_mediaReviews.html";
-
-//     document.getElementById("listTitle").textContent = listTitle;
-
-//     const listContent = document.getElementById("listContent");
-
-//     const chosenList = lists.filter(file => file[0] === thisList);
-
-//     console.log("Found entries:", chosenList.length);
-
-//     listContent.replaceChildren();
-
-//     chosenList.forEach(file => {
-
-//         const item = document.createElement("div");
-//         item.classList.add("listItem");
-
-//         item.innerHTML = `
-//             <h2>${file[1]}</h2>
-//             <p>${file[2]}</p>
-//             <img src="${file[3]}" alt="${file[1]}">
-//             <p>${file[4]}</p>
-//         `;
-
-//         listContent.appendChild(item);
-//     });
-// }
+function redirection(){
+    window.location.href = "/public/storyPages/stories_juniperArchives.html";  
+}

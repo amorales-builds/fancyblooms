@@ -281,7 +281,7 @@ h2{
 }
 
 .contentOverFlow, .contentOverFlow2{
-    height: 20vh;
+    height: 19vh;
     display: grid;
     grid-template-columns: auto;
     overflow-y: scroll;
@@ -449,7 +449,7 @@ ul:hover{
     display: block;
     text-align: center;
     padding: 0.5vh 0.35vw;
-    margin-top: 0.8vh;
+    margin: 1.8vh 0;
     margin-left: -0.6vw;
     font-size: 0.8vw;
     width: 7.2vw;
@@ -615,18 +615,18 @@ ul:hover{
 }
 .listItem {
     display: grid;
-    grid-template-columns: 9vw auto; 
+    grid-template-columns: 7vw auto; 
     align-items: center; 
-    padding: 0 2vw;
+    padding: 0.5vh 2.5vw;
     border: 1px solid var(--colorMain);
     background-color: var(--colorLighter);
-    border-radius: 5px;
+    border-radius: 50px;
     margin-bottom: 1vh;
 }
 .listItem img {
     border: 3px solid var(--colorMain);
-    /* border-radius: 5px; */
-    max-width: 6vw;
+    border-radius: 20px ;
+    max-width: 5vw;
     height: auto;
     display: block;
     margin: 10px 0;
