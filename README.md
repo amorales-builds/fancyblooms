@@ -104,12 +104,12 @@ Practice Web Design and JS.
             - [x] Short Stories   
             - [x] Novel Updates <!-- Teaser, Hook, Blurb (and where it's published) --> 
             - [x] Comics <!-- (button) redirects to Art Section -->
-        - [ ] Media Reviews 
-            - [ ] Books   
-            - [ ] Movies
-            - [ ] Comics   
-            - [ ] Musicals   
-            - [ ] \(Optional) "Best of each" Section
+        - [x] Media Reviews 
+            - [x] Books   
+            - [x] Movies
+            - [x] Comics   
+            - [x] Musicals   
+            - [x] \(Optional) "Trope" Section
 
 - [x] Guestbook <!-- (https://atabook.org/) -->
 
